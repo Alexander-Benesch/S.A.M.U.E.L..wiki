@@ -1,0 +1,20 @@
+{
+  "input_artifact_digest": "sha256:d2ea5ed6cc1111042e7a01fb2d54ec1603ab2f3da64593285f2694a359de1fdd",
+  "managed_files": [
+    "Architecture.md",
+    "Assurance.md",
+    "Components.md",
+    "Configuration.md",
+    "Decisions.md",
+    "Document-Status.md",
+    "Home.md",
+    "Operations.md",
+    "Pipeline.md",
+    "Security.md",
+    "_Footer.md",
+    "_Sidebar.md"
+  ],
+  "published_content_digest": "sha256:d5a12accd03ef3861cd07d8be6b6db68daf663094d61537322ed8a92cbf16713",
+  "schema_version": "1.0",
+  "source_head_sha": "f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a"
+}
