@@ -3,10 +3,10 @@
 
 > **Nicht autoritative Wiki-Projektion.** Code, ausgelieferte Konfiguration,
 > gebundene Resolver und aktive Quelldokumente bleiben maßgeblich.
-> Subject: `Alexander-Benesch/S.A.M.U.E.L.@f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a` · Buildstand: `2026-08-30T05:56:54Z`
-> Dokumentvertrag: `sha256:b0ca1294c486f55660c9fec1fd86a9396f77f7129c0989749bfc656ef9455688` · Quelldigest: `sha256:45fb4d776ec3e8cd654e741ec973a3f354503865fc13b15d5eea32d8f0138601`
+> Subject: `example-owner/S.A.M.U.E.L@6ffa017cc56e1d6f264b1507014d6e58e0d7482f` · Buildstand: `2026-09-29T20:46:06Z`
+> Dokumentvertrag: `sha256:b350c8c213c170543209cf9fa959139fd014e25ccf88c11fb61a1736df828405` · Quelldigest: `sha256:f4a3e2408632915b77095390a93f98cd2e0c17a4f2e2c2a87488321a8b4e2f3b`
 
-[Startseite](Home) · [Dokumentstatus](Document-Status) · [Quellenvertrag](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/capabilities/document-contract.json)
+[Startseite](Home) · [Dokumentstatus](Document-Status) · [Quellenvertrag](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/capabilities/document-contract.json)
 
 ## Aufgabe dieser Seite
 
@@ -16,7 +16,7 @@ Wirkung, Profile, Evidence, bekannte Grenzen und offene Restpunkte ohne Autorit�
 
 ## Kerninhalt
 
-> **Quellengebundener Abschnitt:** [`docs/README_technical.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/README_technical.md#9-pr-gates-13) · Runtime-Referenz · `wiki.assurance.pr-gates`
+> **Quellengebundener Abschnitt:** [`docs/README_technical.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/README_technical.md#9-pr-gates-13) · Runtime-Referenz · `wiki.assurance.pr-gates`
 
 ### 9. PR-Gates (13)
 
@@ -41,7 +41,8 @@ Acceptance-Contract-Hash und Gate-Policy-Version/-Digest. Dateiliste und
 vollständiger Diff stammen aus genau diesem Commit-Paar. Das Ressourcenlimit
 `parameters.max_diff_bytes` (Default 2.000.000 Bytes) blockiert bei
 Überschreitung als `not_evaluated`; der Prüfpfad kürzt nicht. Der tatsächliche
-PR-Head wird vor `PRCreated` und nochmals vor Auto-Merge abgeglichen (#515).
+PR-Head wird vor `PRCreated` und nach einem strukturierten Review-Pass nochmals
+vor dem Mergeintent abgeglichen (#515/#468).
 Gate 9 liest Candidate-Dateien über den SCM-Port aus genau diesem Head;
 `parameters.max_quality_file_bytes` (Default 1.000.000 Bytes je Datei) ist
 fail-closed und Teil des Policy-Digests.
@@ -76,11 +77,192 @@ Doppelbelegungen und Profilüberschneidungen werden fail-closed abgelehnt. Gate
 `docs/CAPABILITY_MATRIX.md`; der alte Pfad
 `docs/GATE_COMPLIANCE_MATRIX.md` verweist dorthin.
 
-**External-Gates** (`IExternalGate`, advisory, warn-only sofern nicht `block`):
-`path_risk` (riskante Pfade), `symbol_resolution` (erfundene Imports, OWASP LLM09),
-`coverage_diff` (Test-Coverage geaenderter Dateien). Findings landen im
-Reviewer-Briefing des PR-Bodys und — als Event mit `owasp_risk` — im SARIF-Export
-(`data/logs/findings.sarif`).
+**External-Gates** (`IExternalGate`): Der Bootstrap verdrahtet immer
+`diff_secret_scan`, `symbol_resolution` und `coverage_diff`; `path_risk` kommt
+bei auswertbarer `config/path_risk.json` hinzu. Der Handler behandelt
+Adapterfehler und `passed=false` als blockierend. `symbol_resolution` und
+`coverage_diff` sowie warn-Klassen des PathRisk-Adapters melden ihre Findings
+bewusst mit `passed=true` und bleiben dadurch advisory. `diff_secret_scan` und
+PathRisk-`block`-Klassen können den PR stoppen. Exakte Aktivierung,
+Positiv-/Negativbeispiele und Grenzen stehen in der
+[PR-Gate-Pipeline](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/technische%20Beschreibungen/pipeline_pr_gates.md#external-gates-im-detail).
+
+#### Review und erwarteter Head
+
+`ReviewHandler` erhält den vollständigen Diff und denselben
+`EvaluationSubject`, Acceptance Contract und GateResult-Satz aus `PRCreated`.
+Der Provider muss genau ein geschlossenes JSON-Dokument mit `pass`, `block`
+oder `indeterminate` liefern. Das Dokument wiederholt Subject, Diff-SHA-256,
+Policy, Toolvertrag und Prompt-SHA-256; unbekannte Felder, Freitext,
+unvollständige Bindungen und ein bloß erfolgreicher Call werden
+`ReviewBlocked`. `ReviewCompleted` ist nur Evidence für einen validierten
+Reviewentscheid und ersetzt keine Planfreigabe.
+
+`auto_merge_pr` ist default-off. Bei Aktivierung verlangt der Mergepfad nach
+einem Review-Pass erneut den aktiven unveränderten Plan, eine menschliche
+Approvalquelle, vollständig gebundene Required-Gates und das exakte PR-Paar.
+Nur Adapter mit `native_expected_head_merge` und eine Installation mit dem
+separaten default-off Nachweis `expected_head_merge_qualified` werden
+automatisch verwendet; Gitea sendet den erwarteten Head als `head_commit_id`.
+Vor dem Call wird ein deterministischer, an PR, Subject und Review-Digest
+gebundener `merge_pr`-Intent im bestehenden Authority-State angelegt.
+Erfolg, Head-Race und unbekannter Transportausgang werden genau einmal gegen
+Mergedstatus und Revision des realen PR reconciliert. `MergeOutcomeUnknown`
+bleibt terminal blockiert und wird nicht automatisch erneut gesendet.
+Profile ohne Reviewschritt schließen weiter bei `PRCreated`; bei
+`review_required=true` bleibt der Lauf bis `ReviewCompleted`, `ReviewBlocked`,
+`MergeOutcomeUnknown` oder `PRMerged` offen.
+
+---
+
+> **Quellengebundener Abschnitt:** [`technische Beschreibungen/pipeline_pr_gates.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/technische%20Beschreibungen/pipeline_pr_gates.md#gate-ausf%C3%BChrungsmodell-und-status) · Runtime-Referenz · `wiki.assurance.gate-status`
+
+### Gate-Ausführungsmodell und Status
+
+Die aktive Gate-Policy wird beim Bootstrap aus genau einem Profil geladen und
+als Version/Digest in den `EvaluationSubject` aufgenommen. `required` ist
+Freigabeautorität, `optional` ist advisory und `disabled` wird nicht
+ausgeführt. Es gibt keinen stillen Fallback auf ein anderes Profil.
+
+Der freigegebene Acceptance-Contract und Gate 11 verwenden dieselbe
+`[TEST]`-Grammatik: einen sicheren logischen Testnamen oder einen sicheren
+Pytest-Node-ID mit mindestens einem `::`-Segment. Ein bloßer Dateipfad ist
+kein runnerübergreifend ausführbarer Selektor und blockiert bereits vor
+`PlanPosted`; Gate 11 erfindet dafür weder einen Full-Suite- noch einen
+anderen Runner-Aufruf (#754).
+
+Vor dieser Candidate-Stufe löst Planning die eine Runner-Authority bereits
+auf: explizites Control-Plane-`test_cmd` vor Marker-Autodetection. Der
+gemeinsame Core-Resolver prüft Binary beziehungsweise Python-Modul und die
+bekannte Selektorgrammar, führt aber noch keinen Test aus. Ein Unittest-Runner
+akzeptiert nur gepunktete Python-Namen; eine Pytest-Node-ID ist ausschließlich
+mit einem Pytest-Runner kompatibel. Fehlende oder inkompatible Readiness
+blockiert nach dem einzigen Planning-Retry vor `PlanPosted`; Doctor nutzt
+dieselbe Auflösung. Es gibt kein Umschreiben, Installieren oder Fallback
+(#756).
+
+Die Preflight-Reihenfolge ist fest `7b → 8 → 9 → 13a → 13b`. Diese Gates
+verwenden Diff, SCM-Blobs und Policy, starten aber keinen Candidate-Prozess.
+Alle aktiven Preflights werden ausgewertet. Sobald danach mindestens ein
+**required** Preflight fehlgeschlagen ist, werden alle übrigen internen Gates
+und alle externen Gates als `executed=false`, `passed=null`,
+`status=skipped_precondition` protokolliert. Ein optionaler Preflight-Fehler
+allein stoppt die weitere Auswertung nicht.
+
+| Status | Bedeutung | Freigabewirkung |
+|---|---|---|
+| `passed` | ausgeführt und positiv | required erfüllt; optional nur Beobachtung |
+| `failed` | ausgeführt und fachlich negativ | required blockiert, optional nicht |
+| `error` | Verifier/Schema/Tool konnte kein fachliches Ergebnis liefern | required blockiert; wird nie als Erfolg umgedeutet |
+| `missing_evidence` | erforderliche, gebundene Evidence fehlt oder gehört zu anderem Subject | required blockiert |
+| `not_applicable` | ausgeführt, aber für diesen Candidate nicht anwendbar; trägt `passed=true` | erfüllt das Gate, ohne weitergehende Prüftiefe zu behaupten |
+| `manual_pending` | menschliche, subjectgebundene Evidence fehlt | required wartet fail-closed; weder Gate-Failure noch terminaler Workflowfehler |
+| `not_evaluated` | Voraussetzungen für eine belastbare Prüfung fehlen | required blockiert |
+| `skipped_precondition` | nicht ausgeführt, weil ein required Preflight bereits blockierte | niemals positive Evidence; ein required Eintrag bleibt Teil des blockierten Gesamtergebnisses |
+
+Ein ausschließlich durch erforderliche MANUAL-Kriterien blockierter Candidate
+behält seinen gebundenen Finalisierungscheckpoint. Weder `GateFailedEvent`
+noch `WorkflowBlocked` oder `status:failed` entstehen allein aus diesem
+Wartezustand. `samuel watch` liest den späteren menschlichen SCM-Kommentar
+und stößt bei exakter AC-/Contract-/Head-/Actor-/Zeitbindung die Reevaluation
+für dasselbe Subject an; Bootstrap-Resume startet dafür keine neue
+Implementation. Ein echter zusätzlicher Gatefehler bleibt dagegen Failure.
+Wenn dieser Wiedereintritt in einen
+budgetgeschützten Review führt, rekonstruiert der PR-Gate-Handler die bereits
+persistierte Admission ausschließlich über Repository, Issue, aktiven
+Planvertrag und Plan-Kommentar. Er erzeugt keine neue Admission und blockiert
+eine fehlende oder mitgegebene fremde Authority vor PR- und Providerwirkung.
+Subject-, Head-, Contract- und Receipt-Prüfungen bleiben davon unberührt.
+
+Die ursprüngliche menschliche Planfreigabe liegt getrennt davon als
+create-only `plan_approval.v1` im bestehenden Authority-State. Sie bindet
+Repository, Issue, Plan-Kommentar, Contract, Actor, Methode, Source-ID,
+Zeitpunkt, Transport und den vorhandenen Source Snapshot. Gate 11 und der
+Reviewpfad rekonstruieren denselben Record nach MANUAL-Wartezustand oder
+Restart und revalidieren das historische Timeline-Ereignis beziehungsweise
+den signierten Webhook-Receipt. Bei nativen Gitea-Labelwebhooks bindet der
+Receipt das eindeutig mit dem signierten Trigger korrelierte Timeline-ADD und
+die Delivery-ID; Timeline-Evidence ändert den Transport nicht zu Polling. Das
+aktuelle `status:approved`-Label ist dabei
+keine Existenzbedingung. Ein Labelwechsel auf `status:failed` widerruft keine
+Authority; explizites Replan, Subject-/Contract-/Source-Supersession sowie
+fehlende oder fremde Records blockieren weiterhin fail-closed. Ohne passenden
+Authority-Store werden Label und Kommentar nicht als alternative Authority
+verwendet. Sehen signierter Webhook und authentifiziertes Polling dieselbe
+Labelentscheidung, bleibt der zuerst materialisierte Receipt kanonisch; nur
+dieselbe Actor-/Zeit-/Plan-/Contractbindung ist idempotent replayfähig.
+
+Genau ein `GateEvaluationCompleted` bündelt alle GateResult-Einträge für das
+Subject. Scheitert schon der Subject-Aufbau, entsteht stattdessen
+`GateEvaluationUnavailable`; erfundene Ersatz-SHAs oder Teilresults sind
+unzulässig. `GateFailedEvent` ist Detaildiagnose, aber nicht allein der
+terminale Gesamtvertrag.
+
+---
+
+> **Quellengebundener Abschnitt:** [`technische Beschreibungen/pipeline_pr_gates.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/technische%20Beschreibungen/pipeline_pr_gates.md#acceptance-tags-im-detail) · Runtime-Referenz · `wiki.assurance.acceptance-tags`
+
+### Acceptance-Tags im Detail
+
+Planning behandelt Zielzustands-Tags (`IMPORT`, `GREP`, `GREP:NOT`, `TEST`,
+`MANUAL`) im Dry-Run als deferred. Für TEST ist dabei nur die oben
+beschriebene Runner-/Selektor-Readiness verpflichtend; sie erzeugt noch keine
+Test-Evidence. Die autoritative Ausführung findet nach
+positivem Required-Preflight im detached Worktree des exakten
+`subject.head_sha` statt. `DIFF` verwendet dagegen die immutable
+Base-/Head-Changed-Files. Alle Contract-Kriterien sind required; ein leerer
+oder partieller Contract kann Gate 11 nicht bestehen.
+
+Bei den pfadartigen Tags `DIFF` und `EXISTS` sowie beim Modul-Tag `IMPORT`
+darf der einzelne Argumenttoken als Markdown-Inline-Code geschrieben sein.
+Dasselbe gilt für das vollständige Suchmuster von `GREP` und `GREP:NOT`.
+Der Contract-Hash bindet weiterhin den exakten Plantext einschließlich der
+Backticks; ausschließlich der Verifier entfernt genau diese eine
+Darstellungshülle, bevor die unveränderte Pfad-, Traversal-, Modul- oder
+Suchvalidierung läuft.
+
+| Tag | Exakte Prüfung und Scope | Pass / Fail / fehlende Evidence | Positives / negatives Beispiel; Event/Evidence |
+|---|---|---|---|
+| `[DIFF] path` | kanonischer Pfad ist in den commitgebundenen `changed_files` | enthalten → pass; nicht enthalten → failed; unsicherer Pfad → error | `[DIFF] game/board.py` mit Änderung → `ACVerified`; ohne Änderung → `ACFailed`. Evidence: `path`, `changed`. |
+| `[EXISTS] path` | Pfad existiert im detached Candidate | vorhanden → pass; fehlt → failed; Traversal/ungültiger Pfad → error | neue `README.md` vorhanden/fehlend. Evidence: `path`, `exists`. Es beweist keinen Dateiinhalt. |
+| `[IMPORT] module.name` | frischer Python-Prozess im Candidate-Root unter `verifier-sterile.v1` importiert das Modul | Exit 0 → pass; Importfehler → failed; unzulässiger Modulname, Timeout oder Prozessfehler → error | `game.domain.board` importierbar/nicht importierbar; `os`, `sys` und weitere riskante Module sind als Kriterium gesperrt. Evidence: Modul, Exitcode, Umgebungsprofil. |
+| `[GREP] pattern` | literale Teilzeichenfolge über alle iterierten Code- und Config-Dateien | erster Fund → pass; kein Fund → failed | `[GREP] "-entry.score"` findet das Pattern irgendwo im Repository. **Kein Pfadargument.** Ein scheinbarer Suffix wird vom Contract-Parser blockiert (#713). Evidence nennt den ersten `matched_file`. |
+| `[GREP:NOT] pattern` | dieselbe repositoryweite Suche, Ergebnis invertiert | nirgends gefunden → pass; irgendein Fund → failed | `[GREP:NOT] 'token = "legacy"'` passt nur bei vollständiger Abwesenheit im Repository. Nicht verwenden, wenn nur eine Datei gemeint ist; dafür einen fokussierten TEST schreiben. |
+| `[TEST] test-id` | Runner-Policy aus Control-Plane-`eval.json`; sonst feste Marker-Templates für pytest/Jest/Go/Cargo/Maven; Planning prüft davor Installation und Selektorkompatibilität ohne Ausführung; Timeout standardmäßig 60 s | Readinessfehler blockiert vor `PlanPosted`; bei Candidate-Ausführung: Exit 0 → pass, anderer Exitcode → failed, Timeout/OS-Fehler → error | Pytest: `tests/test_board.py::TestLeaderboard::test_highest_score_first`; Unittest: `tests.test_board.TestLeaderboard.test_highest_score_first`. `TestRunCompleted` plus AC-Event; Evidence enthält Runner, Exitcode, Dauer, redigierten 500-Zeichen-Auszug und Policy-/Umgebungsprofil. |
+| `[MANUAL] Beschreibung` | authentifiziertes SCM-Receipt bindet Kriteriums-ID, Contract-Hash, Head-SHA, Actor und Source-ID | gültiges Receipt → pass; sonst `manual_pending` | „Dashboard visuell prüfen“ bleibt offen, bis genau dieser Candidate bestätigt wurde. Checkbox `[x]` allein hat keine Wirkung. `ACManualPending` oder `ACVerified`. |
+
+Die repositoryweite GREP-Familie nutzt die interne Python-Dateiiteration, nicht
+das Shellprogramm `grep`; Shell-/Toolrechte entstehen daraus nicht. Skeleton,
+TOC, Context-Grep und Acceptance-GREP sind unterschiedliche Funktionen:
+Skeleton/TOC bereiten LLM-Kontext vor, während AC-GREP nur einen literalen
+post-implementation Fakt für Gate 11 liefert.
+
+Der äußere Pattern-Delimiter darf doppelt, einfach oder genau eine vollständige
+Markdown-Inline-Code-Hülle sein. Ein Pattern mit doppelten Anführungszeichen
+wird außen einfach gequotet oder als Inline-Code geschrieben und umgekehrt;
+Backslash-Escapes für den äußeren Quote-Delimiter sind nicht unterstützt. Eine
+unvollständige oder von einem scheinbaren Pfadsuffix gefolgte Hülle wird
+abgelehnt. Enthält ein Pattern keine eindeutig darstellbare Hülle, wird
+stattdessen ein fokussiertes `[TEST]`-Kriterium verwendet.
+
+---
+
+> **Quellengebundener Abschnitt:** [`technische Beschreibungen/pipeline_pr_gates.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/technische%20Beschreibungen/pipeline_pr_gates.md#external-gates-im-detail) · Runtime-Referenz · `wiki.assurance.external-gates`
+
+### External Gates im Detail
+
+Der Bootstrap verdrahtet vier Referenzadapter. Der Handler markiert ihre
+GateResults als `authority=required`; Adapter mit warn-only Semantik liefern
+bei einem Finding bewusst `passed=true`. Eine Adapterexception wird redigiert
+als `status=error` behandelt und blockiert. Es gibt keinen versteckten
+Fallback auf einen anderen Provider.
+
+| Name | Aktivierung und tatsächliche Wirkung | Positives / negatives Beispiel; Grenzen |
+|---|---|---|
+| `diff_secret_scan` | immer verdrahtet; scannt nur hinzugefügte Zeilen des vollständigen Candidate-Diffs. Hochpräzise Regeln blockieren, JWT-/AWS-ID-Formsignale warnen mit `passed=true`. | normale Codezeile → pass; hinzugefügter PEM Private Key → fail; JWT-Form → pass plus `SecretRiskDetected`. Kein allgemeiner Scanner. |
+| `path_risk` | nur wenn `config/path_risk.json` Klassen liefert. `level=block` blockiert; `level=warn` liefert pass mit Risikohinweis. Bei Aktivierung delegiert Gate 7 seinen Fallback. | `src/app.py` → pass; `.env` → fail; `.gitea/workflows/ci.yml` → warn/pass. Pfadklassifikation, keine Inhaltsprüfung. |
+| `symbol_resolution` | immer verdrahteter Python-fokussierter Warnadapter; prüft neue Top-Level-Imports gegen Diff, Generatorpfade, Lockfiles, Stdlib und First-Party. | auflösbarer Import → pass; unbekannter Import → pass plus `UnresolvedSymbol`. Kein allgemeiner Sprach-/Dependency-Graph. |
+| `coverage_diff` | immer verdrahtet; liest optional `coverage.xml`. Fehlt/unlesbar: pass/No-op. Unabgedeckte geänderte Python-Dateien: warn/pass. | vorhandener Treffer → pass; fehlender Treffer → warn/pass. Keine Coverage-Freigabeautorität. |
 
 ---
 
@@ -124,26 +306,27 @@ Fact-Digest: `sha256:739846795201967fee15b82f85a8114f23bcba36ce75908b86a7e4a941b
 
 ### S.A.M.U.E.L. Capability-/Wirksamkeitsmatrix
 
-- **Quelle:** [`docs/CAPABILITY_MATRIX.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/CAPABILITY_MATRIX.md)
+- **Quelle:** [`docs/CAPABILITY_MATRIX.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/CAPABILITY_MATRIX.md)
 - **Klasse:** Runtime-Referenz
 - **Pflegemodus:** deterministisch generiert
 - **Rolle:** primäre Quelle dieser Wiki-Projektion; die Wiki-Seite ist nicht autoritativ
 
 **Inhaltsweg:**
 
-- [Statusmodell](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/CAPABILITY_MATRIX.md#statusmodell)
-- [First-Release-Baseline](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/CAPABILITY_MATRIX.md#first-release-baseline)
-- [Input und Kontext](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/CAPABILITY_MATRIX.md#input-und-kontext)
-- [Ausführung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/CAPABILITY_MATRIX.md#ausf%C3%BChrung)
-- [Artefakt und Commit](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/CAPABILITY_MATRIX.md#artefakt-und-commit)
-- [Prozess und Vertrag](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/CAPABILITY_MATRIX.md#prozess-und-vertrag)
-- [Evidenz und Telemetrie](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/CAPABILITY_MATRIX.md#evidenz-und-telemetrie)
-- [Einzelbefunde](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/CAPABILITY_MATRIX.md#einzelbefunde)
-- [Betriebsgrenze](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/CAPABILITY_MATRIX.md#betriebsgrenze)
+- [Statusmodell](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/CAPABILITY_MATRIX.md#statusmodell)
+- [Reale Referenzqualification](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/CAPABILITY_MATRIX.md#reale-referenzqualification)
+- [First-Release-Baseline](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/CAPABILITY_MATRIX.md#first-release-baseline)
+- [Input und Kontext](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/CAPABILITY_MATRIX.md#input-und-kontext)
+- [Ausführung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/CAPABILITY_MATRIX.md#ausf%C3%BChrung)
+- [Artefakt und Commit](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/CAPABILITY_MATRIX.md#artefakt-und-commit)
+- [Prozess und Vertrag](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/CAPABILITY_MATRIX.md#prozess-und-vertrag)
+- [Evidenz und Telemetrie](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/CAPABILITY_MATRIX.md#evidenz-und-telemetrie)
+- [Einzelbefunde](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/CAPABILITY_MATRIX.md#einzelbefunde)
+- [Betriebsgrenze](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/CAPABILITY_MATRIX.md#betriebsgrenze)
 
 ### Gate-/Compliance-Matrix — Kompatibilitätshinweis
 
-- **Quelle:** [`docs/GATE_COMPLIANCE_MATRIX.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/GATE_COMPLIANCE_MATRIX.md)
+- **Quelle:** [`docs/GATE_COMPLIANCE_MATRIX.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/GATE_COMPLIANCE_MATRIX.md)
 - **Klasse:** Runtime-Referenz
 - **Pflegemodus:** manuell gepflegt
 - **Rolle:** primäre Quelle dieser Wiki-Projektion; die Wiki-Seite ist nicht autoritativ

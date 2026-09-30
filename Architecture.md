@@ -3,10 +3,10 @@
 
 > **Nicht autoritative Wiki-Projektion.** Code, ausgelieferte Konfiguration,
 > gebundene Resolver und aktive Quelldokumente bleiben maßgeblich.
-> Subject: `Alexander-Benesch/S.A.M.U.E.L.@f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a` · Buildstand: `2026-08-30T05:56:54Z`
-> Dokumentvertrag: `sha256:b0ca1294c486f55660c9fec1fd86a9396f77f7129c0989749bfc656ef9455688` · Quelldigest: `sha256:45fb4d776ec3e8cd654e741ec973a3f354503865fc13b15d5eea32d8f0138601`
+> Subject: `example-owner/S.A.M.U.E.L@6ffa017cc56e1d6f264b1507014d6e58e0d7482f` · Buildstand: `2026-09-29T20:46:06Z`
+> Dokumentvertrag: `sha256:b350c8c213c170543209cf9fa959139fd014e25ccf88c11fb61a1736df828405` · Quelldigest: `sha256:f4a3e2408632915b77095390a93f98cd2e0c17a4f2e2c2a87488321a8b4e2f3b`
 
-[Startseite](Home) · [Dokumentstatus](Document-Status) · [Quellenvertrag](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/capabilities/document-contract.json)
+[Startseite](Home) · [Dokumentstatus](Document-Status) · [Quellenvertrag](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/capabilities/document-contract.json)
 
 ## Aufgabe dieser Seite
 
@@ -16,7 +16,7 @@ Zielarchitektur, Ist-Abgrenzung, Ports, Bus und Slice-Grenzen zusammenhängend e
 
 ## Kerninhalt
 
-> **Quellengebundener Abschnitt:** [`docs/README_technical.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/README_technical.md#1-architektur-prinzipien) · Runtime-Referenz · `wiki.architecture.runtime-principles`
+> **Quellengebundener Abschnitt:** [`docs/README_technical.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/README_technical.md#1-architektur-prinzipien) · Runtime-Referenz · `wiki.architecture.runtime-principles`
 
 ### 1. Architektur-Prinzipien
 
@@ -31,7 +31,7 @@ S.A.M.U.E.L. ist ein **Event-Driven Monolith mit Vertical Slices** und konsequen
 - **Shared Kernel = `samuel.core`** — Bus, Events, Commands, Config, Ports,
   Workflow-Engine, Domain-Typen sowie die gemeinsame Security-Policy. Slices
   duerfen nur den Kernel importieren, niemals einen Adapter direkt.
-- **Externe Systeme nur ueber Ports** — `samuel/core/ports.py` definiert 23
+- **Externe Systeme nur ueber Ports** — `samuel/core/ports.py` definiert 28
   abstrakte Interfaces. Adapter implementieren sie und werden im Bootstrap
   injiziert.
 - **Tests beim Slice** — `samuel/slices/<slice>/tests/test_*.py`. Uebergreifende
@@ -48,7 +48,7 @@ samuel/
 │   ├── events.py            82 Event-Typen
 │   ├── workflow.py          WorkflowEngine (JSON-Mapping Event→Command)
 │   ├── config.py            FileConfig + Pydantic-Schemas
-│   ├── ports.py             23 Interface-Definitionen
+│   ├── ports.py             30 Interface-Definitionen
 │   ├── state.py             State-Records + redigierte Fehler-Taxonomie
 │   ├── types.py             Issue, PR, LLMResponse, GateContext, …
 │   ├── errors.py            Error-Hierarchie
@@ -69,7 +69,7 @@ samuel/
 
 ---
 
-> **Quellengebundener Abschnitt:** [`docs/SAMUEL_ARCHITECTURE_V2.1.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/SAMUEL_ARCHITECTURE_V2.1.md#3-architektur-%C3%BCbersicht) · Zielarchitektur · `wiki.architecture.target-overview`
+> **Quellengebundener Abschnitt:** [`docs/SAMUEL_ARCHITECTURE_V2.1.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/SAMUEL_ARCHITECTURE_V2.1.md#3-architektur-%C3%BCbersicht) · Zielarchitektur · `wiki.architecture.target-overview`
 
 ### 3. Architektur-Übersicht
 
@@ -150,7 +150,7 @@ samuel/
 
 ---
 
-> **Quellengebundener Abschnitt:** [`docs/README_technical.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/README_technical.md#13-security-model) · Runtime-Referenz · `wiki.architecture.runtime-trust-boundaries`
+> **Quellengebundener Abschnitt:** [`docs/README_technical.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/README_technical.md#13-security-model) · Runtime-Referenz · `wiki.architecture.runtime-trust-boundaries`
 
 ### 13. Security-Model
 
@@ -192,7 +192,8 @@ und `AKIA…`-Access-Key-IDs sind advisory.
 `GatesPassed`/PR-Erstellung; advisory Treffer erzeugen wertfreie
 `SecretRiskDetected`-Evidence und dürfen passieren. Entfernte Secret-Zeilen
 dürfen bereinigt werden. Eine generische Entropie-Heuristik ist bewusst nicht
-eingebaut; breite Erkennung bleibt Aufgabe spezialisierter Scanner (#520).
+eingebaut; breite Erkennung bleibt Aufgabe spezialisierter Scanner. Der
+#520-Pfad liest SCM-Check-Facts und ist kein Scanner-/SARIF-Ingest.
 
 #### Command-Safety
 
@@ -230,31 +231,50 @@ belegen; echte Canaries sind davon getrennt zu behandeln.
 
 ### S.A.M.U.E.L. v2 — Zielarchitektur
 
-- **Quelle:** [`docs/SAMUEL_ARCHITECTURE_V2.1.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/SAMUEL_ARCHITECTURE_V2.1.md)
+- **Quelle:** [`docs/SAMUEL_ARCHITECTURE_V2.1.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/SAMUEL_ARCHITECTURE_V2.1.md)
 - **Klasse:** Zielarchitektur
 - **Pflegemodus:** manuell gepflegt
 - **Rolle:** primäre Quelle dieser Wiki-Projektion; die Wiki-Seite ist nicht autoritativ
 
 **Inhaltsweg:**
 
-- [1. Leitprinzip](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/SAMUEL_ARCHITECTURE_V2.1.md#1-leitprinzip)
-- [2. Sicherheitsarchitektur — Zero-Trust für LLMs](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/SAMUEL_ARCHITECTURE_V2.1.md#2-sicherheitsarchitektur--zero-trust-f%C3%BCr-llms)
-- [3. Architektur-Übersicht](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/SAMUEL_ARCHITECTURE_V2.1.md#3-architektur-%C3%BCbersicht)
-- [4. Shared Kernel](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/SAMUEL_ARCHITECTURE_V2.1.md#4-shared-kernel)
-- [5. Event Bus](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/SAMUEL_ARCHITECTURE_V2.1.md#5-event-bus)
-- [6. Ports (Interfaces)](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/SAMUEL_ARCHITECTURE_V2.1.md#6-ports-interfaces)
-- [7. Feature Slices — Verzeichnisstruktur](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/SAMUEL_ARCHITECTURE_V2.1.md#7-feature-slices--verzeichnisstruktur)
-- [8. Workflow, Modi & Feature-Flags](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/SAMUEL_ARCHITECTURE_V2.1.md#8-workflow-modi--feature-flags)
-- [9. Migrationsplan: Ist → Soll](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/SAMUEL_ARCHITECTURE_V2.1.md#9-migrationsplan-ist--soll)
-- [10. Migrationsrisiken & Vorbedingungen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/SAMUEL_ARCHITECTURE_V2.1.md#10-migrationsrisiken--vorbedingungen)
-- [11. Bridge-Pattern: Parallelbetrieb](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/SAMUEL_ARCHITECTURE_V2.1.md#11-bridge-pattern-parallelbetrieb)
-- [12. Architecture Tests (Guardrails)](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/SAMUEL_ARCHITECTURE_V2.1.md#12-architecture-tests-guardrails)
-- [13. Selbst-Entwicklung (Self-Modus)](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/SAMUEL_ARCHITECTURE_V2.1.md#13-selbst-entwicklung-self-modus)
-- [14. Entscheidungen & Trade-offs](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/SAMUEL_ARCHITECTURE_V2.1.md#14-entscheidungen--trade-offs)
-- [15. Sprach-Agnostik & Projekt-Flexibilität](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/SAMUEL_ARCHITECTURE_V2.1.md#15-sprach-agnostik--projekt-flexibilit%C3%A4t)
-- [16. Externe Integrationsfläche](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/SAMUEL_ARCHITECTURE_V2.1.md#16-externe-integrationsfl%C3%A4che)
-- [17. Enterprise-Fähigkeit](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/SAMUEL_ARCHITECTURE_V2.1.md#17-enterprise-f%C3%A4higkeit)
-- [18. Nicht-Ziele (bewusst ausgeklammert)](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/SAMUEL_ARCHITECTURE_V2.1.md#18-nicht-ziele-bewusst-ausgeklammert)
+- [1. Leitprinzip](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/SAMUEL_ARCHITECTURE_V2.1.md#1-leitprinzip)
+- [2. Sicherheitsarchitektur — Zero-Trust für LLMs](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/SAMUEL_ARCHITECTURE_V2.1.md#2-sicherheitsarchitektur--zero-trust-f%C3%BCr-llms)
+- [3. Architektur-Übersicht](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/SAMUEL_ARCHITECTURE_V2.1.md#3-architektur-%C3%BCbersicht)
+- [4. Shared Kernel](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/SAMUEL_ARCHITECTURE_V2.1.md#4-shared-kernel)
+- [5. Event Bus](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/SAMUEL_ARCHITECTURE_V2.1.md#5-event-bus)
+- [6. Ports (Interfaces)](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/SAMUEL_ARCHITECTURE_V2.1.md#6-ports-interfaces)
+- [7. Feature Slices — Verzeichnisstruktur](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/SAMUEL_ARCHITECTURE_V2.1.md#7-feature-slices--verzeichnisstruktur)
+- [8. Workflow, Modi & Feature-Flags](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/SAMUEL_ARCHITECTURE_V2.1.md#8-workflow-modi--feature-flags)
+- [9. Migrationsplan: Ist → Soll](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/SAMUEL_ARCHITECTURE_V2.1.md#9-migrationsplan-ist--soll)
+- [10. Migrationsrisiken & Vorbedingungen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/SAMUEL_ARCHITECTURE_V2.1.md#10-migrationsrisiken--vorbedingungen)
+- [11. Bridge-Pattern: Parallelbetrieb](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/SAMUEL_ARCHITECTURE_V2.1.md#11-bridge-pattern-parallelbetrieb)
+- [12. Architecture Tests (Guardrails)](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/SAMUEL_ARCHITECTURE_V2.1.md#12-architecture-tests-guardrails)
+- [13. Selbst-Entwicklung (Self-Modus)](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/SAMUEL_ARCHITECTURE_V2.1.md#13-selbst-entwicklung-self-modus)
+- [14. Entscheidungen & Trade-offs](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/SAMUEL_ARCHITECTURE_V2.1.md#14-entscheidungen--trade-offs)
+- [15. Sprach-Agnostik & Projekt-Flexibilität](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/SAMUEL_ARCHITECTURE_V2.1.md#15-sprach-agnostik--projekt-flexibilit%C3%A4t)
+- [16. Externe Integrationsfläche](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/SAMUEL_ARCHITECTURE_V2.1.md#16-externe-integrationsfl%C3%A4che)
+- [17. Enterprise-Fähigkeit](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/SAMUEL_ARCHITECTURE_V2.1.md#17-enterprise-f%C3%A4higkeit)
+- [18. Nicht-Ziele (bewusst ausgeklammert)](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/SAMUEL_ARCHITECTURE_V2.1.md#18-nicht-ziele-bewusst-ausgeklammert)
+
+### Prompt-Contract-Audit
+
+- **Quelle:** [`docs/PROMPT_CONTRACT_AUDIT.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/PROMPT_CONTRACT_AUDIT.md)
+- **Klasse:** Runtime-Referenz
+- **Pflegemodus:** manuell gepflegt
+- **Rolle:** primäre Quelle dieser Wiki-Projektion; die Wiki-Seite ist nicht autoritativ
+
+**Inhaltsweg:**
+
+- [Gemeinsamer Ladepfad](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/PROMPT_CONTRACT_AUDIT.md#gemeinsamer-ladepfad)
+- [1. planner.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/PROMPT_CONTRACT_AUDIT.md#1-plannermd)
+- [2. reviewer.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/PROMPT_CONTRACT_AUDIT.md#2-reviewermd)
+- [3. senior_python.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/PROMPT_CONTRACT_AUDIT.md#3-senior_pythonmd)
+- [4. healer.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/PROMPT_CONTRACT_AUDIT.md#4-healermd)
+- [5. analyst.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/PROMPT_CONTRACT_AUDIT.md#5-analystmd)
+- [6. docs_writer.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/PROMPT_CONTRACT_AUDIT.md#6-docs_writermd)
+- [7. log_analyst.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/PROMPT_CONTRACT_AUDIT.md#7-log_analystmd)
+- [Prozess- und Finding-Klassifikation](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/PROMPT_CONTRACT_AUDIT.md#prozess--und-finding-klassifikation)
 
 ## Aussagegrenze
 

@@ -3,10 +3,10 @@
 
 > **Nicht autoritative Wiki-Projektion.** Code, ausgelieferte Konfiguration,
 > gebundene Resolver und aktive Quelldokumente bleiben maßgeblich.
-> Subject: `Alexander-Benesch/S.A.M.U.E.L.@f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a` · Buildstand: `2026-08-30T05:56:54Z`
-> Dokumentvertrag: `sha256:b0ca1294c486f55660c9fec1fd86a9396f77f7129c0989749bfc656ef9455688` · Quelldigest: `sha256:45fb4d776ec3e8cd654e741ec973a3f354503865fc13b15d5eea32d8f0138601`
+> Subject: `example-owner/S.A.M.U.E.L@6ffa017cc56e1d6f264b1507014d6e58e0d7482f` · Buildstand: `2026-09-29T20:46:06Z`
+> Dokumentvertrag: `sha256:b350c8c213c170543209cf9fa959139fd014e25ccf88c11fb61a1736df828405` · Quelldigest: `sha256:f4a3e2408632915b77095390a93f98cd2e0c17a4f2e2c2a87488321a8b4e2f3b`
 
-[Startseite](Home) · [Dokumentstatus](Document-Status) · [Quellenvertrag](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/capabilities/document-contract.json)
+[Startseite](Home) · [Dokumentstatus](Document-Status) · [Quellenvertrag](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/capabilities/document-contract.json)
 
 ## Aufgabe dieser Seite
 
@@ -16,21 +16,21 @@ Commands, Events, Slices, Ports, Adapter, CLI und APIs an einer technischen Eins
 
 ## Kerninhalt
 
-> **Quellengebundener Abschnitt:** [`docs/README_technical.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/README_technical.md#4-events-82-und-commands-17) · Runtime-Referenz · `wiki.components.command-event-reference`
+> **Quellengebundener Abschnitt:** [`docs/README_technical.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/README_technical.md#4-events-104-und-commands-20) · Runtime-Referenz · `wiki.components.command-event-reference`
 
-### 4. Events (82) und Commands (17)
+### 4. Events (104) und Commands (20)
 
 #### Commands (imperative Typdefinitionen)
 
-`ScanIssuesCommand`, `PlanIssueCommand`, `ImplementCommand`, `CreatePRCommand`,
-`ScoreCommand`, `EvaluateCommand`, `HealCommand`, `ReviewCommand`,
+`ScanIssuesCommand`, `PlanIssueCommand`, `ReplanIssueCommand`, `ImplementCommand`, `CreatePRCommand`,
+`SubmitCandidateCommand`, `RequestCandidateVerificationCommand`, `ScoreCommand`, `EvaluateCommand`, `HealCommand`, `ReviewCommand`,
 `HealthCheckCommand`, `ReloadConfigCommand`, `ShutdownCommand`,
 `BuildContextCommand`, `RunQualityCommand`, `VerifyACCommand`,
 `ChangelogCommand`, `CheckRetentionCommand`, `ResumePendingCommand`.
 
 Definitionen in `samuel/core/commands.py`. Jeder Command ist ein
 `@dataclass(frozen=True)` mit `payload: dict`. Der Bootstrap registriert davon
-12 Runtime-Handler. `ScoreCommand`, `EvaluateCommand` und `HealCommand` bleiben
+13 Runtime-Handler. `ScoreCommand`, `EvaluateCommand` und `HealCommand` bleiben
 für direkte Kompatibilitätsaufrufe lesbar, sind aber weder registriert noch in
 einem ausgelieferten Workflow verdrahtet. `ReloadConfigCommand` und
 `ShutdownCommand` sind ebenfalls keine Bootstrap-Command-Handler.
@@ -42,7 +42,9 @@ Kategorisiert (Auswahl):
 - **Lifecycle:** `IssueReady`, `WorkflowBlocked`, `WorkflowAborted`,
   `IssueSkipped`, `ConfigReloaded`, `StartupBlocked`
 - **Plan:** `PlanCreated`, `PlanValidated`, `PlanBlocked`, `PlanPosted`,
-  `PlanApproved`, `PlanFeedbackReceived`, `PlanRetry`, `PlanRevised`,
+  `PlanReplanRejected`, `PlanRevoked`, `PlanApproved`, `PlanFeedbackReceived`,
+  `PlanRetry`, `PlanRetryEvaluated`, `PlanRevised`, `ClarificationRequested`,
+  `ClarificationWaiting`, `ClarificationAccepted`, `ClarificationSuperseded`,
   `PlanContextLoaded`, `PlanPreCheckCompleted`, `PlanComplexityWarn`
 - **Code:** `CodeGenerated`, `BranchCreated`, `BranchDeleted`,
   `SkeletonRebuilt`, `ImplementationFailed`
@@ -53,8 +55,16 @@ Kategorisiert (Auswahl):
   als historische Event-Schemata lesbar, lösen im aktiven Pfad aber nichts aus
 - **PR:** `GateEvaluationCompleted`, `GateEvaluationUnavailable`, `GatesPassed`, `GateFailedEvent`,
   `PRCreated`, `PRCreationFailed`, `EvaluationSubjectInvalidated`, `PRMerged`
+- **Passive Candidate:** `CandidateVerificationPending`,
+  `CandidateEvaluationCompleted`, `CandidateEvaluationFailed`,
+  `CandidateSubmissionRejected`
+- **Execution Provider:** `ProviderVerificationRequested`,
+  `ProviderVerificationPending`, `ProviderVerificationBlocked`,
+  `ProviderGateEvaluationCompleted`
 - **LLM/Routing:** `LLMCallCompleted`, `LLMUnavailable`, `TokenLimitHit`,
-  `ProviderCircuitOpen`, `ProviderFallbackUsed`
+  `WorkflowBudgetAdmitted`, `LLMBudgetAttemptReserved`,
+  `LLMBudgetAttemptSettled`, `LLMBudgetBlocked`, `ProviderCircuitOpen`,
+  `ProviderFallbackUsed`
 - **Healing:** `HealingSuggested`, `HealingClassified`, `HealingAttemptStarted`,
   `HealingAttemptCompleted`, `HealingAborted`, `HealingFailed`
 - **Resume:** `ResumeAttempted`, `ResumeCompleted`, `ResumeBlocked`
@@ -66,16 +76,16 @@ Definitionen in `samuel/core/events.py`.
 
 ---
 
-> **Quellengebundener Abschnitt:** [`docs/README_technical.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/README_technical.md#6-slice-katalog-29-slices) · Runtime-Referenz · `wiki.components.slice-catalog`
+> **Quellengebundener Abschnitt:** [`docs/README_technical.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/README_technical.md#6-slice-katalog-31-slices) · Runtime-Referenz · `wiki.components.slice-catalog`
 
-### 6. Slice-Katalog (29 Slices)
+### 6. Slice-Katalog (31 Slices)
 
 Jeder Slice hat einen Handler (`handler.py`), der Events/Commands subscribed,
 und eigene Tests. Slices sind isoliert — kein Cross-Slice-Import.
 
 | Slice | Aufgabe |
 |-------|---------|
-| `planning` | Issue → LLM-Plan; `validate_plan()`-Score, Retry bei 50-80%, Plan als Issue-Kommentar |
+| `planning` | Deterministische Issue-Readiness; bei expliziten Lücken höchstens zwei revisionsgebundene Klärungsrunden mit endlicher Operatorfrist, sonst Issue → LLM-Plan; Score <50 blockiert, Score <80 oder negativer Pre-Check erhält genau einen Retry, danach nur `overall_pass=true` → `PlanValidated`; Plan als Issue-Kommentar |
 | `implementation` | Plan → Code via Multi-Round LLM-Loop (5 Runden), Patch-Parsing, Branch-Push |
 | `context` | Code-Skeleton + File-Slices fuer LLM-Kontext, TOC-Mode bei grossen Files |
 | `pr_gates` | 13 registrierte Gates pruefen (siehe §9) und PR erstellen |
@@ -84,26 +94,31 @@ und eigene Tests. Slices sind isoliert — kein Cross-Slice-Import.
 | `ac_verification` | Akzeptanzkriterien-Verifier (siehe §10) |
 | `healing` | Genau ein kriteriumsweiser Healing-Versuch aus gebundener Gate-11-Evidence am fehlgeschlagenen Head; alter Score-Healing-Handler ist nicht verdrahtet |
 | `resume` | Busgebundener Koordinator für restartfähige Commit-/Push-/Gate-/PR-Finalisierung; klassifiziert Worktrees, dispatcht bestehende Commands und bietet Status/Operatoraktionen ohne eigene Git-/SCM-Kopplung |
+| `state_reconcile` | Portgebundener Restore-Abgleich: inventarisiert persistierte Autorität, Workspaces und bekannte SCM-Wirkungen, persistiert vier Klassifikationen und autorisiert selbst weder Healing noch Resume |
 | `review` | LLM-basiertes Code-Review (separates Modell moeglich) |
 | `quality` | Plugin-basierte Quality-Checks pro Datei-Extension |
 | `quality_metrics` | Gemessene LLM-Qualitaet pro (Provider, Modell, Task): korreliert den letzten LLMCallCompleted eines Issues mit vollständig gekennzeichnetem `ScoreObserved`; alte `EvalCompleted`-Events werden ignoriert; EWMA-Reihen und Dashboard-Calls sind nach Herkunft, Scoring-Policy und Formel getrennt, unattribuierte/andere Serien werden separat ausgewiesen (#153/#589) |
-| `run_projection` | Passiver Wildcard-Subscriber; materialisiert redigierte, idempotente Issue-/Run-Ereignisse in SQLite. Fehler bleiben nicht freigabeblockierend und landen über Bus/DLQ/Health in der Diagnose (#627) |
+| `run_projection` | Passiver Wildcard-Subscriber; materialisiert redigierte, idempotente Issue-/Run-Ereignisse in SQLite. Workflowgebundene LLM-Telemetrie übernimmt über den Core-Kontext dieselbe Korrelation; Standalone-Aufrufe kennzeichnen die fehlende Bindung. Fehler bleiben nicht freigabeblockierend und landen über Bus/DLQ/Health in der Diagnose (#627/#675) |
 | `path_risk` | Konfigurierbarer Pfad-Risiko-Classifier als External-Gate (secrets=block, workflow/container/iac=warn), `config/path_risk.json` (#368) |
 | `symbol_resolution` | Halluzinations-Erkennung: neue Imports gegen 5 Quellen (Diff/Generator/Lockfile/Stdlib/First-Party), warn-only, OWASP LLM09 (#368) |
 | `coverage_gate` | Coverage-Diff-Gate auf `coverage.py`-XML: modifizierte Datei ohne Test-Treffer → warn (#368) |
 | `security` | Advisory Injection-Signal vor Planning; commitgebundener, blockierender Diff-Secret-Gate; gemeinsame aktionsnahe Command-Policy für den Core-Git-Pfad |
-| `privacy` | PII-Scrubber, DSGVO-Drittland-Transfer-Check, AI-Act-Codes |
+| `privacy` | PII-Scrubber, Retention-Katalog/Dry-Run, deaktiviert ausgeliefertes operatorgeführtes 5c-Fundament, Managed Backups, DSGVO-Drittland-Transfer-Check |
 | `audit_trail` | Audit-Bridge + OWASP-Mapping |
 | `architecture` | Konfig-getriebene Scope-Regeln (`config/architecture.json`) |
 | `code_analysis` | Statische Code-Analyse (Imports, Dependencies) |
 | `changelog` | Changelog-Generierung aus Kategorien-Labels |
 | `dashboard` | Status-, Metrik- und Health-Aggregation fuer das HTTP-Frontend |
-| `health` | System-Health-Checks: Python, Config, versionierter State, Authority/Reconcile, SCM (inkl. Live-Probe), LLM; keine Disk-/Audit-Pruefung |
+| `health` | Aktiver technischer Check für Python, Git-Runtime, Config, versionierten State, Authority/Reconcile/Retention-Notabschaltung, SCM und effektive LLM-Taskrouten. Er projiziert getrennt technische Gesundheit und zweckgebundene Workflow-Readiness; ohne LLM-Liveprobe bleibt Readiness `unknown`. Instanzgebundene Doctor-/Audit-Qualification wird separat aus ihren Fachprüfungen projiziert. Passive Dashboard-/Viewerpfade führen keine Providerprobe aus. |
 | `session` | Token-/Zeit-Budget pro Run + Workflow-Checkpoints |
 | `sequence` | Event-Sequenz-Tracking + Muster-Analyse (warn/block/off) |
 | `setup` | Verzeichnisse anlegen, Env-Var-Validierung, Label-Sync |
 | `labels` | Workflow-Label-Transitionen; erfolgreicher Healing-PR räumt `status:failed` nur mit exakt passender Issue-/Korrelations-/Origin-Evidence auf |
 | `watch` | Sequenzielles Issue-Polling mit einem prozesslokalen, per `try/finally` freigegebenen Slot |
+
+Der produktive Vertrag aller sieben Promptdateien einschließlich der drei
+Prompt-Library-Einträge ohne Runtime-Consumer ist im
+[`Prompt-Contract-Audit`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/PROMPT_CONTRACT_AUDIT.md) festgehalten.
 
 ---
 
@@ -123,8 +138,14 @@ fremden Fehlerstatus nicht löschen.
 Die Workflow-Stages des Dashboards werden getrennt aus der persistenten
 SQLite-Run-Projektion abgeleitet,
 nicht aus diesen SCM-Labels. Dabei ist ein Command-Dispatch kein Erfolg:
-`CreatePR` allein bleibt `pending`, nur `PRCreated` schließt die PR- und
-Review-Stufe als `done` ab. Blockiert `GateEvaluationCompleted` den Candidate
+`PlanReplanRejected` beendet den abgelehnten Run als `blocked`, löst im
+Labels-Slice aber bewusst keine Transition aus, weil der bestehende Plan samt
+Workflowlabels weiterhin autoritativ bleibt. `PlanRevoked` gehört zum
+expliziten Ersatzlauf und bleibt nichtterminal.
+`CreatePR` allein bleibt `pending`. `PRCreated` schließt die PR-Stufe; in einem
+Workflow mit `review_required=true` bleibt die Review-Stufe bis
+`ReviewCompleted`, `ReviewBlocked`, `MergeOutcomeUnknown` oder `PRMerged`
+offen. Blockiert `GateEvaluationCompleted` den Candidate
 ohne PR-Outcome, bleibt die Gates-Stufe `failed` und die PR-Stufe ist `blocked`;
 das vollständige terminale Gate-Event kann einen vorherigen `GateFailed`-Eintrag
 nicht als Erfolg übermalen. Die Healing-Stufe zählt nur
@@ -134,6 +155,16 @@ erscheint als `not_attempted` mit Zähler 0 und nicht als fehlgeschlagener
 Heilungsversuch (#578). Diese Gate-, PR- und Healing-Outcomes werden bei
 vorhandener Korrelation nur innerhalb des jeweiligen Workflow-Laufs
 ausgewertet.
+
+Auch der zusammenfassende Issue-Status in Listen- und Detailansicht wird aus
+dem neuesten korrelierten Lauf gemeinsam abgeleitet. Maßgeblich sind die
+fachlichen Ereignisse und ihre Eventzeit, nicht die physische JSONL-
+Schreibreihenfolge: Bei synchron verschachteltem Dispatch darf ein außen erst
+nach `PlanPosted`/`PlanValidated` persistiertes `IssueReady` den erreichten
+Planstatus nicht auf `ready` zurückstufen. `last_event` und sein Zeitstempel
+benennen deshalb die Evidence, die den sichtbaren Status begründet. Ein neuer,
+noch unvollständiger Lauf bleibt `unknown` und erbt weder PR-Erfolg noch einen
+anderen optimistischen Zustand aus einem älteren Lauf (#738).
 
 `attempts_used` folgt derselben fachlichen Grenze: Vor
 `HealingAttemptStarted` sind null Versuche verbraucht, danach genau einer,
@@ -151,6 +182,17 @@ maschinenlesbaren Fehlerkennung und ausschließlich inhaltsfreier Diagnose
 Block der Implementierungsstufe zu; der LLM-Antworttext ist kein Bestandteil
 dieser Terminaldiagnose (#588).
 
+Lehnt der Applier einen gültig geparsten und sicher aufgelösten Patch ab,
+führt der Loop die konkrete Ursache bis zum terminalen Ergebnis. Bei
+`no_progress` und `partial_failure` enthält `diagnostic` pro betroffenem Patch
+einen stabilen Fehlercode, das kanonische relative Ziel und eine auf 500
+Zeichen begrenzte, secret-bereinigte Detailmeldung. Der frühe
+`WorkflowBlocked`-Pfad für `no_progress` übernimmt diese Diagnose mit derselben
+Workflow-Korrelation. Modellantwort und unredigierte Appliermeldung werden
+nicht in die terminale Evidence kopiert; der historische Blockgrund
+`self_mode_no_progress` bleibt aus Kompatibilitätsgründen auch im Standardmodus
+unverändert (#828).
+
 Der Implementation-LLM-Loop behandelt alle von ihm erstmals berührten Pfade
 als eine prozesslokale Transaktion. Nur `success=true` übernimmt die Änderungen.
 Tokenlimit, `no_parseable_patches`, `no_progress`, `partial_failure` und eine
@@ -160,8 +202,8 @@ Die inhaltsfreie Rollback-Evidence nennt Status und Anzahlen. Ein nicht
 vollständig möglicher Restore wird nicht als ursprünglicher Fehler kaschiert,
 sondern blockiert als `workspace_rollback_failed` mit `trigger_reason`. Das ist
 weder ein Git-Reset noch ein restart-fähiger Checkpoint: abrupter Prozessverlust
-(#482), die spätere Git-Finalisierung und das kumulative Budget (#549) liegen
-außerhalb dieser Loop-Grenze (#598). Die mutationsfreie fachliche
+(#482), die spätere Git-Finalisierung und die vorgelagerte kumulative
+Tokenzulassung (#549) liegen außerhalb dieser Loop-Grenze (#598). Die mutationsfreie fachliche
 Patchablehnung (#601) und die zulässige Zielmenge einschließlich
 Git-Control-Plane (#600, #603) sind eigene vorgelagerte Controls.
 
@@ -226,15 +268,43 @@ Ein frischer Baum übernimmt keine `.env`, `data/`, `.venv`, HOME- oder
 Cachedateien. Die Referenzmessung ergab für gleichzeitig vorhandenen Run- und
 Verifikationsbaum 36.760 KiB sowie 179 ms und 114 ms Erzeugungszeit; das ist
 Hardware-Evidence, kein globales Kapazitätsversprechen. Ein Worktree ist keine
-Prozess-, Hostdatei-, Netzwerk- oder Ressourcensandbox; diese Grenze bleibt
-#619.
+Prozess-, Hostdatei-, Netzwerk- oder Ressourcensandbox. Der aktuelle lokale
+Verifier bleibt bis zum atomaren Provider-Cutover als Legacy-Risiko sichtbar;
+das Ziel ist externe Candidate-Ausführung mit gebundener Evidence nach #679,
+nicht ein eigener S.A.M.U.E.L.-Sandboxbau.
 
 Nach dem Staging bindet der Commit-Intent `workspace_id`, Parent und
 `git write-tree`. `git commit-tree` erzeugt den Commit ohne geerbte Hooks;
 unmittelbar vor `git update-ref --stdin` wird der Index-Tree erneut geprüft.
 Der Ref-Move verwendet CAS und Reflog. `agent.git.signing_required=true`
 verlangt einen expliziten `signing_key` und blockiert sonst fail-closed.
-Formatierung durch fremde Hooks findet nicht mehr still statt.
+Formatierung durch fremde Hooks findet nicht mehr still statt. Author und
+Committer stammen aus einem vollständigen
+`SAMUEL_GIT_AUTHOR_NAME`/`SAMUEL_GIT_AUTHOR_EMAIL`-Paar. Fehlt das Paar
+vollständig, verwendet die Referenzimplementation stabil
+`S.A.M.U.E.L. Reference Agent <samuel-reference@localhost.invalid>`; ein
+partielles Paar blockiert. Diese Metadaten sind Attribution, keine Authority,
+und werden weder in globale noch lokale Git-Konfiguration geschrieben.
+Netzwerk-Git verwendet zusätzlich genau einen `IGitTransportAuth`-Port für
+die Fetch-Pfade des Managers und die Fetch-/Push-Pfade aus `core/git.py`.
+Der ausgelieferte HTTP-Adapter autorisiert ausschließlich die konfigurierte
+Repository-URL und `fetch` beziehungsweise `push`. Er delegiert Benutzername
+und Token über den installierten absoluten `samuel-git-askpass`-Helper nur an
+den jeweiligen Netzwerk-Git-Kindprozess. Token in Argv (`http.extraHeader`),
+Remote-URL oder Git-Konfiguration sind verboten; interaktive und globale
+Credential-Fallbacks sind deaktiviert. Lokale Git- und Candidateprozesse
+erhalten diese Werte nicht. Bei Gitea muss `SCM_USER` das zum Token gehörende
+Konto nennen; GitHub verwendet den providerspezifischen Token-Benutzer
+`x-access-token`.
+
+Der Token steht während des Netzwerkaufrufs weiterhin im Environment des
+Git-Kindprozesses; seine bestehende `IAuthProvider`-Quelle verbleibt außerdem
+in der vertrauenswürdigen Runtime und kann beim Env-Provider als `SCM_TOKEN`
+vorliegen. Ein anderer Prozess desselben Service-Accounts kann Runtime- oder
+Kindprozessdaten auf Systemen mit entsprechend lesbarem
+`/proc/<pid>/environ` möglicherweise beobachten. Nachgewiesen sind daher Argv-, URL-, Config-, Log- und
+Candidate-Redaktion im Single-Service-Account-Profil, keine vollständige
+Mehrbenutzer- oder Prozesssandbox.
 Quarantänen speichern eine ausgelieferte Operatorfrist von 168 Stunden in der
 Registry. Die Frist löscht nichts automatisch; erst ein begründetes
 `workspace discard` terminalisiert geprüfte Evidence, danach darf `prune`
@@ -256,16 +326,16 @@ samuel workspace prune --json
 
 | Artefaktklasse | Anzahl |
 |---|---:|
-| Commands | 17 |
-| Events | 82 |
-| Ports | 23 |
-| Slices | 29 |
-| Adapter-Gruppen | 12 |
-| Core-Module | 32 |
+| Commands | 20 |
+| Events | 104 |
+| Ports | 31 |
+| Slices | 31 |
+| Adapter-Gruppen | 13 |
+| Core-Module | 41 |
 
-Fact-Digest: `sha256:cc6f4941c718f6420818c4c92c5b57ab2474cd1ad5ed046e1ce26434e5f4101f`
+Fact-Digest: `sha256:c280e249e398628642e7cd6440435972b9ecc452c5b21b77b27eca727709190b`
 
-> **Quellengebundener Abschnitt:** [`docs/README_technical.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/README_technical.md#7-adapter-katalog) · Runtime-Referenz · `wiki.components.adapters-and-ports`
+> **Quellengebundener Abschnitt:** [`docs/README_technical.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/README_technical.md#7-adapter-katalog) · Runtime-Referenz · `wiki.components.adapters-and-ports`
 
 ### 7. Adapter-Katalog
 
@@ -277,29 +347,42 @@ Bootstrap injiziert und sind die einzige Bruecke zur Aussenwelt.
 | `adapters/api/` | `IExternalEventSink`, `IExternalTrigger` | REST-API + Webhook-Ingress mit Signatur-Validierung |
 | `adapters/audit/` | `IAuditSink` | `JSONLAuditSink` (Volltranskript, HMAC-Chain) + `AsyncAuditSink` + `SARIFAuditSink` (nur Findings, #368) + `FanOutAuditSink` (parallele Sinks) |
 | `adapters/auth/` | `IAuthProvider` | `StaticTokenAuth` |
-| `adapters/gitea/` | `IVersionControl` | Issue/Comment/PR/Label/Branch via Gitea-REST |
+| `adapters/git_transport/` | `IGitTransportAuth` | repository- und operationsgebundene HTTP-Authentisierung über installierten Askpass-Helper; keine Credential-Plattform |
+| `adapters/gitea/` | `IVersionControl`, `ISCMCheckEvidenceReader`, `IExecutionProvider` | Issue/Comment/PR/Label/Branch, begrenzter Pull-only-Actions-Check-Read sowie der deaktiviert ausgelieferte requestgebundene Gitea-Actions-Referenzprovider |
 | `adapters/github/` | `IVersionControl` | inkl. `GitHubAppAuth` (JWT mit RS256) |
 | `adapters/llm/` | `ILLMProvider` | 8 Provider (siehe §8) + `FixedResponseAdapter` (deterministisch, fuer reproduzierbare E2E-Runs, #368) |
 | `adapters/notifications/` | `INotificationSink` | Slack, Teams, Generic Webhook |
 | `adapters/quality/` | `IQualityCheck` | Pylint/Mypy/Ruff via `config/hooks.json`; der File-EWMA-Adapter bleibt nur als Legacyformat lesbar |
 | `adapters/secrets/` | `ISecretsProvider` | `EnvSecretsProvider` |
 | `adapters/skeleton/` | `ISkeletonBuilder` (Registry) | 5 Builder: Python, TypeScript, Go, SQL, Config |
-| `adapters/state/` | `IObservationStore`, `IRunProjectionStore`, `IQualityMetricsRegistry`, `IAuthorityStateStore`, `IStateDiagnostics` | lokales SQLite-Schema v3; Evaluation-/Quality-/Run-Projektion sowie transaktionale Claims, gebundene Checkpoints/Intents/Leases, Epoch/Witness, Reconcile und Finalisierungs-Resume |
+| `adapters/state/` | `IObservationStore`, `IRunProjectionStore`, `IQualityMetricsRegistry`, `IAuthorityStateStore`, `IIdentityStateStore`, `IRetentionStateStore`, `IRetentionExecutionStore`, `IStateDiagnostics` | lokales SQLite-Schema v10; Evaluation-/Quality-/Run-Projektion, Autoritäts-, Workflow-Budget-, Planning-Klärungs- und Identityzustand, Restore/Reconcile, Retention-Katalog, Kategorie-Autorität, Ausführungsbelege und Managed-Backup-Registry |
 | `adapters/workspace/` | `IWorkspaceManager` | gemeinsamer Git-Worktree-Lifecycle für mutierbare Run- und detached Verifikationsprofile; Registry/Locks/Quarantäne/Prune, ausdrücklich keine Prozesssandbox |
 
 #### Ports im Detail
 
+`IExecutionProvider` hält nur `dispatch`, `reconcile` und `read_evidence`.
+Scheduling, Runner, Queue und providerinterner Lifecycle bleiben beim Provider.
+Der Core-Vertrag bindet Request, Run/Attempt und kriteriumsweise Evidence; er
+ist keine allgemeine Jobplattform.
+
 `IVersionControl` (Auszug): `get_issue`, `get_comments`, `post_comment`,
 `create_pr`, `swap_label`, `list_labels`, `create_label`, `list_issues`,
-`close_issue`, `merge_pr`, `issue_url`, `pr_url`, `branch_url`, `capabilities`.
+`close_issue`, `merge_pr`, `merge_pr_expected`, `issue_url`, `pr_url`,
+`branch_url`, `capabilities`.
 
-Die 23 Ports gesamt: `IVersionControl`, `ILLMProvider`, `IAuthProvider`,
+Die 31 Ports gesamt: `IVersionControl`, `ISCMCheckEvidenceReader`,
+`IExecutionProvider`,
+`IProviderVerificationRecovery`, `IProviderVerificationCoordinator`,
+`ILLMProvider`, `IAuthProvider`,
+`IGitTransportAuth`,
 `IAuditLog`, `IConfig`, `IAuditSink`, `ISecretsProvider`, `ISkeletonBuilder`,
 `IPatchApplier`, `INotificationSink`, `IQualityCheck`, `IExternalGate`,
 `IQualityMetricsRegistry`, `IExternalEventSink`, `IExternalTrigger`,
 `IDashboardRenderer`, `IProjectRegistry`, `IPromptRiskAnalyzer`,
 `IObservationStore`, `IRunProjectionStore`, `IAuthorityStateStore`,
-`IStateDiagnostics`, `IWorkspaceManager`.
+`IIdentityStateStore`,
+`IRetentionStateStore`, `IRetentionExecutionStore`, `IStateDiagnostics`,
+`IWorkspaceManager`.
 
 ---
 
@@ -313,38 +396,55 @@ Die 23 Ports gesamt: `IVersionControl`, `ILLMProvider`, `IAuthProvider`,
 
 ### S.A.M.U.E.L. v2 — Technische Dokumentation
 
-- **Quelle:** [`docs/README_technical.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/README_technical.md)
+- **Quelle:** [`docs/README_technical.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/README_technical.md)
 - **Klasse:** Runtime-Referenz
 - **Pflegemodus:** manuell gepflegt
 - **Rolle:** primäre Quelle dieser Wiki-Projektion; die Wiki-Seite ist nicht autoritativ
 
 **Inhaltsweg:**
 
-- [1. Architektur-Prinzipien](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/README_technical.md#1-architektur-prinzipien)
-- [2. Bus + Middleware-Pipeline](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/README_technical.md#2-bus--middleware-pipeline)
-- [3. Bootstrap (12-Step Startup-Sequenz)](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/README_technical.md#3-bootstrap-12-step-startup-sequenz)
-- [4. Events (82) und Commands (17)](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/README_technical.md#4-events-82-und-commands-17)
-- [5. Workflow-Engine](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/README_technical.md#5-workflow-engine)
-- [6. Slice-Katalog (29 Slices)](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/README_technical.md#6-slice-katalog-29-slices)
-- [7. Adapter-Katalog](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/README_technical.md#7-adapter-katalog)
-- [8. LLM-Stack](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/README_technical.md#8-llm-stack)
-- [9. PR-Gates (13)](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/README_technical.md#9-pr-gates-13)
-- [10. Akzeptanzkriterien-Verifier](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/README_technical.md#10-akzeptanzkriterien-verifier)
-- [11. Self-Mode](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/README_technical.md#11-self-mode)
-- [12. Routing, Schedules und Budgets](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/README_technical.md#12-routing-schedules-und-budgets)
-- [13. Security-Model](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/README_technical.md#13-security-model)
-- [14. Audit-Trail](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/README_technical.md#14-audit-trail)
-- [15. Persistenz](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/README_technical.md#15-persistenz)
-- [16. CLI-Reference](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/README_technical.md#16-cli-reference)
-- [17. Dashboard-Reference](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/README_technical.md#17-dashboard-reference)
-- [18. API-Endpoints](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/README_technical.md#18-api-endpoints)
-- [19. Konfigurations-Dateien](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/README_technical.md#19-konfigurations-dateien)
-- [20. Deployment](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/README_technical.md#20-deployment)
-- [21. Entwicklung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/README_technical.md#21-entwicklung)
-- [22. Erweiterung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/README_technical.md#22-erweiterung)
-- [23. Deterministischer Wiki-Build](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/README_technical.md#23-deterministischer-wiki-build)
-- [24. Providerneutraler Git-Wiki-Publisher](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/README_technical.md#24-providerneutraler-git-wiki-publisher)
-- [Lizenz](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/README_technical.md#lizenz)
+- [1. Architektur-Prinzipien](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/README_technical.md#1-architektur-prinzipien)
+- [2. Bus + Middleware-Pipeline](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/README_technical.md#2-bus--middleware-pipeline)
+- [3. Bootstrap (12-Step Startup-Sequenz)](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/README_technical.md#3-bootstrap-12-step-startup-sequenz)
+- [4. Events (104) und Commands (20)](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/README_technical.md#4-events-104-und-commands-20)
+- [5. Workflow-Engine](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/README_technical.md#5-workflow-engine)
+- [6. Slice-Katalog (31 Slices)](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/README_technical.md#6-slice-katalog-31-slices)
+- [7. Adapter-Katalog](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/README_technical.md#7-adapter-katalog)
+- [8. LLM-Stack](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/README_technical.md#8-llm-stack)
+- [9. PR-Gates (13)](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/README_technical.md#9-pr-gates-13)
+- [10. Akzeptanzkriterien-Verifier](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/README_technical.md#10-akzeptanzkriterien-verifier)
+- [11. Self-Mode](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/README_technical.md#11-self-mode)
+- [12. Routing, Schedules und Budgets](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/README_technical.md#12-routing-schedules-und-budgets)
+- [13. Security-Model](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/README_technical.md#13-security-model)
+- [14. Audit-Trail](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/README_technical.md#14-audit-trail)
+- [15. Persistenz](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/README_technical.md#15-persistenz)
+- [16. CLI-Reference](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/README_technical.md#16-cli-reference)
+- [17. Dashboard-Reference](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/README_technical.md#17-dashboard-reference)
+- [18. API-Endpoints](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/README_technical.md#18-api-endpoints)
+- [19. Konfigurations-Dateien](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/README_technical.md#19-konfigurations-dateien)
+- [20. Deployment](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/README_technical.md#20-deployment)
+- [21. Entwicklung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/README_technical.md#21-entwicklung)
+- [22. Erweiterung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/README_technical.md#22-erweiterung)
+- [23. Deterministischer Wiki-Build](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/README_technical.md#23-deterministischer-wiki-build)
+- [24. Providerneutraler Git-Wiki-Publisher](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/README_technical.md#24-providerneutraler-git-wiki-publisher)
+- [Lizenz](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/README_technical.md#lizenz)
+
+### Öffentlicher Extension-Datenvertrag
+
+- **Quelle:** [`docs/EXTENSION_CONTRACT.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/EXTENSION_CONTRACT.md)
+- **Klasse:** Runtime-Referenz
+- **Pflegemodus:** manuell gepflegt
+- **Rolle:** primäre Quelle dieser Wiki-Projektion; die Wiki-Seite ist nicht autoritativ
+
+**Inhaltsweg:**
+
+- [Zweck und Produktgrenze](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/EXTENSION_CONTRACT.md#zweck-und-produktgrenze)
+- [Öffentliche Artefakte](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/EXTENSION_CONTRACT.md#%C3%B6ffentliche-artefakte)
+- [Konkrete Claimfamilie documentation.inventory.v1](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/EXTENSION_CONTRACT.md#konkrete-claimfamilie-documentationinventoryv1)
+- [Operatorwahl und D08](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/EXTENSION_CONTRACT.md#operatorwahl-und-d08)
+- [Eingangs- und Datengrenzen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/EXTENSION_CONTRACT.md#eingangs--und-datengrenzen)
+- [Kompatibilität, Veröffentlichung und Lizenz](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/EXTENSION_CONTRACT.md#kompatibilit%C3%A4t-ver%C3%B6ffentlichung-und-lizenz)
+- [Qualificationgrenze](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/EXTENSION_CONTRACT.md#qualificationgrenze)
 
 ## Aussagegrenze
 

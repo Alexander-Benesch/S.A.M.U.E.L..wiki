@@ -3,10 +3,10 @@
 
 > **Nicht autoritative Wiki-Projektion.** Code, ausgelieferte Konfiguration,
 > gebundene Resolver und aktive Quelldokumente bleiben maßgeblich.
-> Subject: `Alexander-Benesch/S.A.M.U.E.L.@f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a` · Buildstand: `2026-08-30T05:56:54Z`
-> Dokumentvertrag: `sha256:b0ca1294c486f55660c9fec1fd86a9396f77f7129c0989749bfc656ef9455688` · Quelldigest: `sha256:45fb4d776ec3e8cd654e741ec973a3f354503865fc13b15d5eea32d8f0138601`
+> Subject: `example-owner/S.A.M.U.E.L@6ffa017cc56e1d6f264b1507014d6e58e0d7482f` · Buildstand: `2026-09-29T20:46:06Z`
+> Dokumentvertrag: `sha256:b350c8c213c170543209cf9fa959139fd014e25ccf88c11fb61a1736df828405` · Quelldigest: `sha256:f4a3e2408632915b77095390a93f98cd2e0c17a4f2e2c2a87488321a8b4e2f3b`
 
-[Startseite](Home) · [Dokumentstatus](Document-Status) · [Quellenvertrag](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/capabilities/document-contract.json)
+[Startseite](Home) · [Dokumentstatus](Document-Status) · [Quellenvertrag](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/capabilities/document-contract.json)
 
 ## Aufgabe dieser Seite
 
@@ -16,7 +16,7 @@ Architekturentscheidungen, Supersession, Herkunft und zugehörige Umsetzungsissu
 
 ## Kerninhalt
 
-> **Quellengebundener Abschnitt:** [`docs/SAMUEL_DESIGN_DECISIONS.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/SAMUEL_DESIGN_DECISIONS.md#kernaussage) · ADR / Entscheidung · `wiki.decisions.core-statement`
+> **Quellengebundener Abschnitt:** [`docs/SAMUEL_DESIGN_DECISIONS.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/SAMUEL_DESIGN_DECISIONS.md#kernaussage) · ADR / Entscheidung · `wiki.decisions.core-statement`
 
 ### Kernaussage
 
@@ -38,7 +38,7 @@ Komfort des Referenz-Workers klassifiziert.
 
 ---
 
-> **Quellengebundener Abschnitt:** [`docs/SAMUEL_DESIGN_DECISIONS.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/SAMUEL_DESIGN_DECISIONS.md#entscheidungs%C3%BCbersicht) · ADR / Entscheidung · `wiki.decisions.overview`
+> **Quellengebundener Abschnitt:** [`docs/SAMUEL_DESIGN_DECISIONS.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/SAMUEL_DESIGN_DECISIONS.md#entscheidungs%C3%BCbersicht) · ADR / Entscheidung · `wiki.decisions.overview`
 
 ### Entscheidungsübersicht
 
@@ -60,15 +60,20 @@ Komfort des Referenz-Workers klassifiziert.
 | E14 | **Atomarer Implementation-Loop** | Erfolg übernimmt alle Loop-Patches; jeder kontrollierte Fehlschlag restauriert den exakten Pfad-Vorzustand ohne Git-Reset |
 | E15 | **Projektwurzel-gebundene Patchziele** | Alle Ziele einer LLM-Antwort werden vor dem ersten Apply kanonisch gebunden; absolute, traversierende und externe Symlink-Ziele blockieren fail-closed |
 | E16 | **Versionierter Runtime-State** | Lokales SQLite für queryfähige Historie und transaktionale Autorität; getrennte Ports, Diagnose und stufenweise Migration |
+| E17 | **Bedarfsgebundene Capability-Ebenen und Providergrenze** | Für austauschbare Nicht-Core-Capabilities nur benötigte Ebenen; Standards zuerst, Candidate-Ausführung außerhalb des Core und realer Referenzlauf als Release-Qualification |
+| E18 | **Unveränderliche lokale Releases** | Neue manifestgebundene Geschwister-venv, atomarer `current`-Zeiger und disjunkte Betreiberpersistenz; Aktivierung bleibt Operatorautorität |
+| E19 | **Health-/Readiness-Trennung** | Technische Gesundheit, zweckgebundene Betriebsbereitschaft und instanzgebundene Fach-Qualification ohne neue Authority getrennt projizieren |
 
-E10 und E11 binden die übrigen Entscheidungen; E12 ergänzt den
+E10, E11 und E17 binden die übrigen Entscheidungen; E12 ergänzt den
 registry-neutralen Containervertrag, E13 die vorgelagerte Prozessherkunft und
 E14 die Transaktionsgrenze, E15 die Dateisystem-Zielgrenze des
-Referenz-Workers vor dem Candidate-Commit und E16 die lokale Persistenzgrenze.
+Referenz-Workers vor dem Candidate-Commit, E16 die lokale Persistenzgrenze und
+E18 die lokale Release-/Updategrenze und E19 die Status-/Diagnosegrenze. E17
+bindet diese Ebenen an den realen Bedarf und die Produktgrenze.
 
 ---
 
-> **Quellengebundener Abschnitt:** [`docs/adr/README.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/adr/README.md#architecture-decision-records) · ADR / Entscheidung · `wiki.decisions.active-adrs`
+> **Quellengebundener Abschnitt:** [`docs/adr/README.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/README.md#architecture-decision-records) · ADR / Entscheidung · `wiki.decisions.active-adrs`
 
 ### Architecture Decision Records
 
@@ -78,15 +83,19 @@ Referenz-Workers vor dem Candidate-Commit und E16 die lokale Persistenzgrenze.
 
 | ADR | Entscheidung | Status | Issue | Datum |
 |---|---|---|---:|---|
-| [`ADR-0399`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/adr/0399-score-authority.md) | Freigabeautorität an gebundene Gates, Score als Beobachtung | `accepted` | #399 | 2026-08-28 |
-| [`ADR-0482`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/adr/0482-runtime-state-store.md) | Versionierter SQLite-State für Beobachtungen, Projektionen und Resume-Autorität | `accepted` | #482 | 2026-08-29 |
-| [`ADR-0583`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/adr/0583-installed-cli-entrypoint.md) | Installierter Console-Entry-Point als einzige Betriebsgrenze | `accepted` | #583 | 2026-08-28 |
-| [`ADR-0618`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/adr/0618-worktree-manager.md) | Gemeinsamer Worktree-Manager mit Run- und Verifikationsprofil | `accepted` | #618 | 2026-08-29 |
-| [`ADR-0619`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/adr/0619-candidate-sandbox.md) | Fail-closed Sandboxvertrag für kandidatenkontrollierte Ausführung | `proposed` | #619 | 2026-08-29 |
-| [`ADR-0620`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/adr/0620-preflight-gate-state.md) | Statische Preflight-Gates und expliziter Nichtausführungszustand | `accepted` | #620 | 2026-08-29 |
-| [`ADR-0635`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/adr/0635-wiki-pilot.md) | Deterministischer Wiki-Pilot auf vorhandener Dokumentations-Governance | `accepted` | #635 | 2026-08-29 |
-| [`ADR-0643`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/adr/0643-repository-wiki-materialization.md) | Repository-lokale Wiki-Materialisierung und providerneutrale Publikation | `accepted` | #643 | 2026-08-29 |
-| [`ADR-0649`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/adr/0649-wiki-content-projection.md) | Einquellige Content-Blöcke für eigenständig lesbare Wiki-Seiten | `accepted` | #649 | 2026-08-29 |
+| [`ADR-0399`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0399-score-authority.md) | Freigabeautorität an gebundene Gates, Score als Beobachtung | `accepted` | #399 | 2026-08-28 |
+| [`ADR-0422`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0422-local-dashboard-identity.md) | Lokaler Dashboard-Identity-Provider und expliziter Legacy-Cutover | `accepted` | #422 | 2026-09-18 |
+| [`ADR-0482`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0482-runtime-state-store.md) | Versionierter SQLite-State für Beobachtungen, Projektionen und Workflow-Autorität | `accepted` | #482 | 2026-08-29 |
+| [`ADR-0583`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0583-installed-cli-entrypoint.md) | Installierter Console-Entry-Point als einzige Betriebsgrenze | `accepted` | #583 | 2026-08-28 |
+| [`ADR-0618`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0618-worktree-manager.md) | Gemeinsamer Worktree-Manager mit Run- und Verifikationsprofil | `accepted` | #618 | 2026-08-29 |
+| [`ADR-0619`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0619-candidate-sandbox.md) | Fail-closed Sandboxvertrag für kandidatenkontrollierte Ausführung | `superseded` | #619 | 2026-08-29 |
+| [`ADR-0620`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0620-preflight-gate-state.md) | Statische Preflight-Gates und expliziter Nichtausführungszustand | `accepted` | #620 | 2026-08-29 |
+| [`ADR-0635`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0635-wiki-pilot.md) | Deterministischer Wiki-Pilot auf vorhandener Dokumentations-Governance | `accepted` | #635 | 2026-08-29 |
+| [`ADR-0643`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0643-repository-wiki-materialization.md) | Repository-lokale Wiki-Materialisierung und providerneutrale Publikation | `accepted` | #643 | 2026-08-29 |
+| [`ADR-0649`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0649-wiki-content-projection.md) | Einquellige Content-Blöcke für eigenständig lesbare Wiki-Seiten | `accepted` | #649 | 2026-08-29 |
+| [`ADR-0678`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0678-product-boundary-and-integration-profile.md) | Produktgrenze, Standard-Integrationsprofil und Referenzbetrieb | `accepted` | #678 | 2026-08-30 |
+| [`ADR-0693`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0693-health-readiness-qualification.md) | Technische Gesundheit, Betriebsbereitschaft und Qualification getrennt projizieren | `accepted` | #693 | 2026-09-18 |
+| [`ADR-0706`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0706-atomic-release-layout.md) | Unveränderliche lokale Releases mit atomarem Aktivierungszeiger | `accepted` | #706 | 2026-09-02 |
 
 #### Quellenbindung
 
@@ -103,208 +112,313 @@ Referenz-Workers vor dem Candidate-Commit und E16 die lokale Persistenzgrenze.
 
 ### S.A.M.U.E.L. — Designentscheidungen
 
-- **Quelle:** [`docs/SAMUEL_DESIGN_DECISIONS.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/SAMUEL_DESIGN_DECISIONS.md)
+- **Quelle:** [`docs/SAMUEL_DESIGN_DECISIONS.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/SAMUEL_DESIGN_DECISIONS.md)
 - **Klasse:** ADR / Entscheidung
 - **Pflegemodus:** manuell gepflegt
 - **Rolle:** primäre Quelle dieser Wiki-Projektion; die Wiki-Seite ist nicht autoritativ
 
 **Inhaltsweg:**
 
-- [Zweck und Geltung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/SAMUEL_DESIGN_DECISIONS.md#zweck-und-geltung)
-- [Kernaussage](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/SAMUEL_DESIGN_DECISIONS.md#kernaussage)
-- [Entscheidungsübersicht](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/SAMUEL_DESIGN_DECISIONS.md#entscheidungs%C3%BCbersicht)
-- [E1 — Positionierung: Prüf- und Nachweisschicht](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/SAMUEL_DESIGN_DECISIONS.md#e1--positionierung-pr%C3%BCf--und-nachweisschicht)
-- [E2 — Fünf Kontrollklassen und nachgewiesene Wirksamkeit](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/SAMUEL_DESIGN_DECISIONS.md#e2--f%C3%BCnf-kontrollklassen-und-nachgewiesene-wirksamkeit)
-- [E3 — Freigegebener Acceptance Contract vor ImplementationPort](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/SAMUEL_DESIGN_DECISIONS.md#e3--freigegebener-acceptance-contract-vor-implementationport)
-- [E4 — Zusage: geprüfter Merge](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/SAMUEL_DESIGN_DECISIONS.md#e4--zusage-gepr%C3%BCfter-merge)
-- [E5 — Eigener Worker im Maintenance- und Referenzmodus](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/SAMUEL_DESIGN_DECISIONS.md#e5--eigener-worker-im-maintenance--und-referenzmodus)
-- [E6 — Premium entfernen, in zwei getrennten Schritten](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/SAMUEL_DESIGN_DECISIONS.md#e6--premium-entfernen-in-zwei-getrennten-schritten)
-- [E7 — Prompt-Injection-Erkennung als Signal](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/SAMUEL_DESIGN_DECISIONS.md#e7--prompt-injection-erkennung-als-signal)
-- [E8 — README aus verifizierter Capability-Matrix ableiten](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/SAMUEL_DESIGN_DECISIONS.md#e8--readme-aus-verifizierter-capability-matrix-ableiten)
-- [E9 — Claims-to-Code-Audit als Release-Gate](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/SAMUEL_DESIGN_DECISIONS.md#e9--claims-to-code-audit-als-release-gate)
-- [E10 — Integration statt Nachbau: Framework in the Middle](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/SAMUEL_DESIGN_DECISIONS.md#e10--integration-statt-nachbau-framework-in-the-middle)
-- [E11 — Fähigkeitsabsicht erhalten, Produktionscode bewusst kuratieren](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/SAMUEL_DESIGN_DECISIONS.md#e11--f%C3%A4higkeitsabsicht-erhalten-produktionscode-bewusst-kuratieren)
-- [E12 — Container-Artefakt registry-neutral, Release-Identität gemeinsam](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/SAMUEL_DESIGN_DECISIONS.md#e12--container-artefakt-registry-neutral-release-identit%C3%A4t-gemeinsam)
-- [E13 — Installierter Console-Entry-Point als Betriebsgrenze](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/SAMUEL_DESIGN_DECISIONS.md#e13--installierter-console-entry-point-als-betriebsgrenze)
-- [E14 — Atomare Workspace-Transaktion des Implementation-LLM-Loops](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/SAMUEL_DESIGN_DECISIONS.md#e14--atomare-workspace-transaktion-des-implementation-llm-loops)
-- [E15 — Projektwurzel-gebundene Patchziele vor dem Apply](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/SAMUEL_DESIGN_DECISIONS.md#e15--projektwurzel-gebundene-patchziele-vor-dem-apply)
-- [E16 — Versionierter lokaler Runtime-State](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/SAMUEL_DESIGN_DECISIONS.md#e16--versionierter-lokaler-runtime-state)
-- [EU AI Act, Stand 24. August 2026](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/SAMUEL_DESIGN_DECISIONS.md#eu-ai-act-stand-24-august-2026)
-- [Wettbewerb](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/SAMUEL_DESIGN_DECISIONS.md#wettbewerb)
-- [Übernahmen aus Sicherheits- und Supply-Chain-Praxis](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/SAMUEL_DESIGN_DECISIONS.md#%C3%BCbernahmen-aus-sicherheits--und-supply-chain-praxis)
-- [Scope v1](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/SAMUEL_DESIGN_DECISIONS.md#scope-v1)
-- [Reihenfolge](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/SAMUEL_DESIGN_DECISIONS.md#reihenfolge)
-- [Fertig-Kriterien v1](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/SAMUEL_DESIGN_DECISIONS.md#fertig-kriterien-v1)
-- [Fertig-Kriterium für die workerunabhängige Positionierung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/SAMUEL_DESIGN_DECISIONS.md#fertig-kriterium-f%C3%BCr-die-workerunabh%C3%A4ngige-positionierung)
-- [Fertig-Kriterium für die Integrationspositionierung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/SAMUEL_DESIGN_DECISIONS.md#fertig-kriterium-f%C3%BCr-die-integrationspositionierung)
-- [Bestehende Issues im Fokus](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/SAMUEL_DESIGN_DECISIONS.md#bestehende-issues-im-fokus)
-- [Was gegenüber der ersten Fassung gestrichen wurde](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/SAMUEL_DESIGN_DECISIONS.md#was-gegen%C3%BCber-der-ersten-fassung-gestrichen-wurde)
-- [Quellen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/SAMUEL_DESIGN_DECISIONS.md#quellen)
+- [Zweck und Geltung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/SAMUEL_DESIGN_DECISIONS.md#zweck-und-geltung)
+- [Kernaussage](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/SAMUEL_DESIGN_DECISIONS.md#kernaussage)
+- [Entscheidungsübersicht](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/SAMUEL_DESIGN_DECISIONS.md#entscheidungs%C3%BCbersicht)
+- [E1 — Positionierung: Prüf- und Nachweisschicht](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/SAMUEL_DESIGN_DECISIONS.md#e1--positionierung-pr%C3%BCf--und-nachweisschicht)
+- [E2 — Fünf Kontrollklassen und nachgewiesene Wirksamkeit](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/SAMUEL_DESIGN_DECISIONS.md#e2--f%C3%BCnf-kontrollklassen-und-nachgewiesene-wirksamkeit)
+- [E3 — Freigegebener Acceptance Contract vor ImplementationPort](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/SAMUEL_DESIGN_DECISIONS.md#e3--freigegebener-acceptance-contract-vor-implementationport)
+- [E4 — Zusage: geprüfter Merge](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/SAMUEL_DESIGN_DECISIONS.md#e4--zusage-gepr%C3%BCfter-merge)
+- [E5 — Eigener Worker im Maintenance- und Referenzmodus](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/SAMUEL_DESIGN_DECISIONS.md#e5--eigener-worker-im-maintenance--und-referenzmodus)
+- [E6 — Premium entfernen, in zwei getrennten Schritten](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/SAMUEL_DESIGN_DECISIONS.md#e6--premium-entfernen-in-zwei-getrennten-schritten)
+- [E7 — Prompt-Injection-Erkennung als Signal](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/SAMUEL_DESIGN_DECISIONS.md#e7--prompt-injection-erkennung-als-signal)
+- [E8 — README aus verifizierter Capability-Matrix ableiten](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/SAMUEL_DESIGN_DECISIONS.md#e8--readme-aus-verifizierter-capability-matrix-ableiten)
+- [E9 — Claims-to-Code-Audit als Release-Gate](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/SAMUEL_DESIGN_DECISIONS.md#e9--claims-to-code-audit-als-release-gate)
+- [E10 — Integration statt Nachbau: Framework in the Middle](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/SAMUEL_DESIGN_DECISIONS.md#e10--integration-statt-nachbau-framework-in-the-middle)
+- [E11 — Fähigkeitsabsicht erhalten, Produktionscode bewusst kuratieren](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/SAMUEL_DESIGN_DECISIONS.md#e11--f%C3%A4higkeitsabsicht-erhalten-produktionscode-bewusst-kuratieren)
+- [E12 — Container-Artefakt registry-neutral, Release-Identität gemeinsam](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/SAMUEL_DESIGN_DECISIONS.md#e12--container-artefakt-registry-neutral-release-identit%C3%A4t-gemeinsam)
+- [E13 — Installierter Console-Entry-Point als Betriebsgrenze](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/SAMUEL_DESIGN_DECISIONS.md#e13--installierter-console-entry-point-als-betriebsgrenze)
+- [E14 — Atomare Workspace-Transaktion des Implementation-LLM-Loops](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/SAMUEL_DESIGN_DECISIONS.md#e14--atomare-workspace-transaktion-des-implementation-llm-loops)
+- [E15 — Projektwurzel-gebundene Patchziele vor dem Apply](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/SAMUEL_DESIGN_DECISIONS.md#e15--projektwurzel-gebundene-patchziele-vor-dem-apply)
+- [E16 — Versionierter lokaler Runtime-State](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/SAMUEL_DESIGN_DECISIONS.md#e16--versionierter-lokaler-runtime-state)
+- [E17 — Benötigte Capability-Ebenen, Providergrenze und Referenzbetrieb](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/SAMUEL_DESIGN_DECISIONS.md#e17--ben%C3%B6tigte-capability-ebenen-providergrenze-und-referenzbetrieb)
+- [E18 — Unveränderlicher Core und atomare lokale Releaseaktivierung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/SAMUEL_DESIGN_DECISIONS.md#e18--unver%C3%A4nderlicher-core-und-atomare-lokale-releaseaktivierung)
+- [EU AI Act, Stand 24. August 2026](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/SAMUEL_DESIGN_DECISIONS.md#eu-ai-act-stand-24-august-2026)
+- [Wettbewerb](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/SAMUEL_DESIGN_DECISIONS.md#wettbewerb)
+- [Übernahmen aus Sicherheits- und Supply-Chain-Praxis](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/SAMUEL_DESIGN_DECISIONS.md#%C3%BCbernahmen-aus-sicherheits--und-supply-chain-praxis)
+- [Scope v1](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/SAMUEL_DESIGN_DECISIONS.md#scope-v1)
+- [Reihenfolge](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/SAMUEL_DESIGN_DECISIONS.md#reihenfolge)
+- [Fertig-Kriterien v1](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/SAMUEL_DESIGN_DECISIONS.md#fertig-kriterien-v1)
+- [Fertig-Kriterium für die workerunabhängige Positionierung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/SAMUEL_DESIGN_DECISIONS.md#fertig-kriterium-f%C3%BCr-die-workerunabh%C3%A4ngige-positionierung)
+- [Fertig-Kriterium für die Integrationspositionierung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/SAMUEL_DESIGN_DECISIONS.md#fertig-kriterium-f%C3%BCr-die-integrationspositionierung)
+- [Bestehende Issues im Fokus](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/SAMUEL_DESIGN_DECISIONS.md#bestehende-issues-im-fokus)
+- [E19 — Getrennte technische Gesundheit, Readiness und Qualification](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/SAMUEL_DESIGN_DECISIONS.md#e19--getrennte-technische-gesundheit-readiness-und-qualification)
+- [Was gegenüber der ersten Fassung gestrichen wurde](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/SAMUEL_DESIGN_DECISIONS.md#was-gegen%C3%BCber-der-ersten-fassung-gestrichen-wurde)
+- [Quellen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/SAMUEL_DESIGN_DECISIONS.md#quellen)
+
+### Lokaler Dashboard-Identity-Provider und expliziter Legacy-Cutover
+
+- **Quelle:** [`docs/adr/0422-local-dashboard-identity.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0422-local-dashboard-identity.md)
+- **Klasse:** ADR / Entscheidung
+- **Pflegemodus:** manuell gepflegt
+- **Rolle:** primäre Quelle dieser Wiki-Projektion; die Wiki-Seite ist nicht autoritativ
+
+**Inhaltsweg:**
+
+- [Kontext](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0422-local-dashboard-identity.md#kontext)
+- [Entscheidung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0422-local-dashboard-identity.md#entscheidung)
+- [Konsequenzen und Grenzen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0422-local-dashboard-identity.md#konsequenzen-und-grenzen)
+- [Verworfene Alternativen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0422-local-dashboard-identity.md#verworfene-alternativen)
 
 ### Freigabeautorität an gebundene Gates, Score als Beobachtung
 
-- **Quelle:** [`docs/adr/0399-score-authority.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/adr/0399-score-authority.md)
+- **Quelle:** [`docs/adr/0399-score-authority.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0399-score-authority.md)
 - **Klasse:** ADR / Entscheidung
 - **Pflegemodus:** manuell gepflegt
 - **Rolle:** primäre Quelle dieser Wiki-Projektion; die Wiki-Seite ist nicht autoritativ
 
 **Inhaltsweg:**
 
-- [Kontext](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/adr/0399-score-authority.md#kontext)
-- [Entscheidung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/adr/0399-score-authority.md#entscheidung)
-- [Bindungsvertrag](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/adr/0399-score-authority.md#bindungsvertrag)
-- [Konsequenzen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/adr/0399-score-authority.md#konsequenzen)
-- [Fehlerklasse](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/adr/0399-score-authority.md#fehlerklasse)
+- [Kontext](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0399-score-authority.md#kontext)
+- [Entscheidung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0399-score-authority.md#entscheidung)
+- [Bindungsvertrag](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0399-score-authority.md#bindungsvertrag)
+- [Konsequenzen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0399-score-authority.md#konsequenzen)
+- [Fehlerklasse](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0399-score-authority.md#fehlerklasse)
 
-### Versionierter SQLite-State für Beobachtungen, Projektionen und Resume-Autorität
+### Versionierter SQLite-State für Beobachtungen, Projektionen und Workflow-Autorität
 
-- **Quelle:** [`docs/adr/0482-runtime-state-store.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/adr/0482-runtime-state-store.md)
+- **Quelle:** [`docs/adr/0482-runtime-state-store.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0482-runtime-state-store.md)
 - **Klasse:** ADR / Entscheidung
 - **Pflegemodus:** manuell gepflegt
 - **Rolle:** primäre Quelle dieser Wiki-Projektion; die Wiki-Seite ist nicht autoritativ
 
 **Inhaltsweg:**
 
-- [Kontext](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/adr/0482-runtime-state-store.md#kontext)
-- [Entscheidung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/adr/0482-runtime-state-store.md#entscheidung)
-- [Speicher- und Schemavertrag](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/adr/0482-runtime-state-store.md#speicher--und-schemavertrag)
-- [Beobachtungs- und Ableitungsidentität](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/adr/0482-runtime-state-store.md#beobachtungs--und-ableitungsidentit%C3%A4t)
-- [Autoritätszustand und externe Wirkungen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/adr/0482-runtime-state-store.md#autorit%C3%A4tszustand-und-externe-wirkungen)
-- [Authority-Epoch und Reconcile](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/adr/0482-runtime-state-store.md#authority-epoch-und-reconcile)
-- [Resume-Vertrag](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/adr/0482-runtime-state-store.md#resume-vertrag)
-- [Retention](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/adr/0482-runtime-state-store.md#retention)
-- [Umsetzungskette](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/adr/0482-runtime-state-store.md#umsetzungskette)
-- [Konsequenzen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/adr/0482-runtime-state-store.md#konsequenzen)
-- [Implementierungsstand](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/adr/0482-runtime-state-store.md#implementierungsstand)
+- [Kontext](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0482-runtime-state-store.md#kontext)
+- [Entscheidung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0482-runtime-state-store.md#entscheidung)
+- [Speicher- und Schemavertrag](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0482-runtime-state-store.md#speicher--und-schemavertrag)
+- [Beobachtungs- und Ableitungsidentität](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0482-runtime-state-store.md#beobachtungs--und-ableitungsidentit%C3%A4t)
+- [Autoritätszustand und externe Wirkungen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0482-runtime-state-store.md#autorit%C3%A4tszustand-und-externe-wirkungen)
+- [Workflow-Tokenzulassung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0482-runtime-state-store.md#workflow-tokenzulassung)
+- [Gebundene Planning-Klärung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0482-runtime-state-store.md#gebundene-planning-kl%C3%A4rung)
+- [Authority-Epoch und Reconcile](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0482-runtime-state-store.md#authority-epoch-und-reconcile)
+- [Resume-Vertrag](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0482-runtime-state-store.md#resume-vertrag)
+- [Retention](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0482-runtime-state-store.md#retention)
+- [Umsetzungskette](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0482-runtime-state-store.md#umsetzungskette)
+- [Konsequenzen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0482-runtime-state-store.md#konsequenzen)
+- [Implementierungsstand](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0482-runtime-state-store.md#implementierungsstand)
+- [Nachtrag 2026-08-30 — Stufe 5: Restore-Autorität und Retention](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0482-runtime-state-store.md#nachtrag-2026-08-30--stufe-5-restore-autorit%C3%A4t-und-retention)
 
 ### Installierter Console-Entry-Point als einzige Betriebsgrenze
 
-- **Quelle:** [`docs/adr/0583-installed-cli-entrypoint.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/adr/0583-installed-cli-entrypoint.md)
+- **Quelle:** [`docs/adr/0583-installed-cli-entrypoint.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0583-installed-cli-entrypoint.md)
 - **Klasse:** ADR / Entscheidung
 - **Pflegemodus:** manuell gepflegt
 - **Rolle:** primäre Quelle dieser Wiki-Projektion; die Wiki-Seite ist nicht autoritativ
 
 **Inhaltsweg:**
 
-- [Kontext](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/adr/0583-installed-cli-entrypoint.md#kontext)
-- [Entscheidung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/adr/0583-installed-cli-entrypoint.md#entscheidung)
-- [Bindungsvertrag](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/adr/0583-installed-cli-entrypoint.md#bindungsvertrag)
-- [Grenzen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/adr/0583-installed-cli-entrypoint.md#grenzen)
-- [Konsequenzen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/adr/0583-installed-cli-entrypoint.md#konsequenzen)
+- [Kontext](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0583-installed-cli-entrypoint.md#kontext)
+- [Entscheidung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0583-installed-cli-entrypoint.md#entscheidung)
+- [Bindungsvertrag](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0583-installed-cli-entrypoint.md#bindungsvertrag)
+- [Grenzen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0583-installed-cli-entrypoint.md#grenzen)
+- [Konsequenzen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0583-installed-cli-entrypoint.md#konsequenzen)
 
 ### Gemeinsamer Worktree-Manager mit Run- und Verifikationsprofil
 
-- **Quelle:** [`docs/adr/0618-worktree-manager.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/adr/0618-worktree-manager.md)
+- **Quelle:** [`docs/adr/0618-worktree-manager.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0618-worktree-manager.md)
 - **Klasse:** ADR / Entscheidung
 - **Pflegemodus:** manuell gepflegt
 - **Rolle:** primäre Quelle dieser Wiki-Projektion; die Wiki-Seite ist nicht autoritativ
 
 **Inhaltsweg:**
 
-- [Kontext](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/adr/0618-worktree-manager.md#kontext)
-- [Entscheidung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/adr/0618-worktree-manager.md#entscheidung)
-- [Control-Plane- und Inputgrenze](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/adr/0618-worktree-manager.md#control-plane--und-inputgrenze)
-- [Commit- und Recovery-Identität](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/adr/0618-worktree-manager.md#commit--und-recovery-identit%C3%A4t)
-- [Ownership, Speicher und Aufräumen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/adr/0618-worktree-manager.md#ownership-speicher-und-aufr%C3%A4umen)
-- [Konsequenzen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/adr/0618-worktree-manager.md#konsequenzen)
-- [Rollout-Grenze](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/adr/0618-worktree-manager.md#rollout-grenze)
+- [Kontext](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0618-worktree-manager.md#kontext)
+- [Entscheidung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0618-worktree-manager.md#entscheidung)
+- [Control-Plane- und Inputgrenze](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0618-worktree-manager.md#control-plane--und-inputgrenze)
+- [Commit- und Recovery-Identität](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0618-worktree-manager.md#commit--und-recovery-identit%C3%A4t)
+- [Ownership, Speicher und Aufräumen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0618-worktree-manager.md#ownership-speicher-und-aufr%C3%A4umen)
+- [Konsequenzen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0618-worktree-manager.md#konsequenzen)
+- [Rollout-Grenze](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0618-worktree-manager.md#rollout-grenze)
 
 ### Fail-closed Sandboxvertrag für kandidatenkontrollierte Ausführung
 
-- **Quelle:** [`docs/adr/0619-candidate-sandbox.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/adr/0619-candidate-sandbox.md)
+- **Quelle:** [`docs/adr/0619-candidate-sandbox.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0619-candidate-sandbox.md)
 - **Klasse:** ADR / Entscheidung
 - **Pflegemodus:** manuell gepflegt
 - **Rolle:** primäre Quelle dieser Wiki-Projektion; die Wiki-Seite ist nicht autoritativ
 
 **Inhaltsweg:**
 
-- [Kontext](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/adr/0619-candidate-sandbox.md#kontext)
-- [Vorgeschlagene Entscheidung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/adr/0619-candidate-sandbox.md#vorgeschlagene-entscheidung)
-- [Vertrauensgrenze](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/adr/0619-candidate-sandbox.md#vertrauensgrenze)
-- [Mindestfähigkeiten](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/adr/0619-candidate-sandbox.md#mindestf%C3%A4higkeiten)
-- [Plattform- und Betriebsvertrag](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/adr/0619-candidate-sandbox.md#plattform--und-betriebsvertrag)
-- [Konsequenzen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/adr/0619-candidate-sandbox.md#konsequenzen)
-- [Annahmekriterium](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/adr/0619-candidate-sandbox.md#annahmekriterium)
+- [Kontext](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0619-candidate-sandbox.md#kontext)
+- [Vorgeschlagene Entscheidung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0619-candidate-sandbox.md#vorgeschlagene-entscheidung)
+- [Vertrauensgrenze](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0619-candidate-sandbox.md#vertrauensgrenze)
+- [Mindestfähigkeiten](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0619-candidate-sandbox.md#mindestf%C3%A4higkeiten)
+- [Plattform- und Betriebsvertrag](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0619-candidate-sandbox.md#plattform--und-betriebsvertrag)
+- [Konsequenzen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0619-candidate-sandbox.md#konsequenzen)
+- [Annahmekriterium](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0619-candidate-sandbox.md#annahmekriterium)
 
 ### Statische Preflight-Gates und expliziter Nichtausführungszustand
 
-- **Quelle:** [`docs/adr/0620-preflight-gate-state.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/adr/0620-preflight-gate-state.md)
+- **Quelle:** [`docs/adr/0620-preflight-gate-state.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0620-preflight-gate-state.md)
 - **Klasse:** ADR / Entscheidung
 - **Pflegemodus:** manuell gepflegt
 - **Rolle:** primäre Quelle dieser Wiki-Projektion; die Wiki-Seite ist nicht autoritativ
 
 **Inhaltsweg:**
 
-- [Kontext](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/adr/0620-preflight-gate-state.md#kontext)
-- [Entscheidung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/adr/0620-preflight-gate-state.md#entscheidung)
-- [GateResult vNext](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/adr/0620-preflight-gate-state.md#gateresult-vnext)
-- [Observation- und Scorevertrag](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/adr/0620-preflight-gate-state.md#observation--und-scorevertrag)
-- [Healingvertrag](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/adr/0620-preflight-gate-state.md#healingvertrag)
-- [Konsequenzen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/adr/0620-preflight-gate-state.md#konsequenzen)
-- [Rollout-Grenze](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/adr/0620-preflight-gate-state.md#rollout-grenze)
+- [Kontext](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0620-preflight-gate-state.md#kontext)
+- [Entscheidung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0620-preflight-gate-state.md#entscheidung)
+- [GateResult vNext](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0620-preflight-gate-state.md#gateresult-vnext)
+- [Observation- und Scorevertrag](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0620-preflight-gate-state.md#observation--und-scorevertrag)
+- [Healingvertrag](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0620-preflight-gate-state.md#healingvertrag)
+- [Konsequenzen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0620-preflight-gate-state.md#konsequenzen)
+- [Rollout-Grenze](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0620-preflight-gate-state.md#rollout-grenze)
 
 ### Deterministischer Wiki-Pilot auf vorhandener Dokumentations-Governance
 
-- **Quelle:** [`docs/adr/0635-wiki-pilot.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/adr/0635-wiki-pilot.md)
+- **Quelle:** [`docs/adr/0635-wiki-pilot.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0635-wiki-pilot.md)
 - **Klasse:** ADR / Entscheidung
 - **Pflegemodus:** manuell gepflegt
 - **Rolle:** primäre Quelle dieser Wiki-Projektion; die Wiki-Seite ist nicht autoritativ
 
 **Inhaltsweg:**
 
-- [Kontext](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/adr/0635-wiki-pilot.md#kontext)
-- [Entscheidung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/adr/0635-wiki-pilot.md#entscheidung)
-- [Quellen- und Autoritätshierarchie](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/adr/0635-wiki-pilot.md#quellen--und-autorit%C3%A4tshierarchie)
-- [Coverage-Baseline des ersten Builds](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/adr/0635-wiki-pilot.md#coverage-baseline-des-ersten-builds)
-- [Build- und Receipt-Vertrag](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/adr/0635-wiki-pilot.md#build--und-receipt-vertrag)
-- [Rendering-Regeln](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/adr/0635-wiki-pilot.md#rendering-regeln)
-- [Build-versus-Adapter-Regel](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/adr/0635-wiki-pilot.md#build-versus-adapter-regel)
-- [Security- und Betriebsgrenze](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/adr/0635-wiki-pilot.md#security--und-betriebsgrenze)
-- [Konsequenzen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/adr/0635-wiki-pilot.md#konsequenzen)
-- [Rollout-Grenze](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/adr/0635-wiki-pilot.md#rollout-grenze)
+- [Kontext](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0635-wiki-pilot.md#kontext)
+- [Entscheidung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0635-wiki-pilot.md#entscheidung)
+- [Quellen- und Autoritätshierarchie](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0635-wiki-pilot.md#quellen--und-autorit%C3%A4tshierarchie)
+- [Coverage-Baseline des ersten Builds](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0635-wiki-pilot.md#coverage-baseline-des-ersten-builds)
+- [Build- und Receipt-Vertrag](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0635-wiki-pilot.md#build--und-receipt-vertrag)
+- [Rendering-Regeln](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0635-wiki-pilot.md#rendering-regeln)
+- [Build-versus-Adapter-Regel](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0635-wiki-pilot.md#build-versus-adapter-regel)
+- [Security- und Betriebsgrenze](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0635-wiki-pilot.md#security--und-betriebsgrenze)
+- [Konsequenzen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0635-wiki-pilot.md#konsequenzen)
+- [Rollout-Grenze](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0635-wiki-pilot.md#rollout-grenze)
 
 ### Repository-lokale Wiki-Materialisierung und providerneutrale Publikation
 
-- **Quelle:** [`docs/adr/0643-repository-wiki-materialization.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/adr/0643-repository-wiki-materialization.md)
+- **Quelle:** [`docs/adr/0643-repository-wiki-materialization.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0643-repository-wiki-materialization.md)
 - **Klasse:** ADR / Entscheidung
 - **Pflegemodus:** manuell gepflegt
 - **Rolle:** primäre Quelle dieser Wiki-Projektion; die Wiki-Seite ist nicht autoritativ
 
 **Inhaltsweg:**
 
-- [Kontext](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/adr/0643-repository-wiki-materialization.md#kontext)
-- [Entscheidung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/adr/0643-repository-wiki-materialization.md#entscheidung)
-- [Publisher-Grenze](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/adr/0643-repository-wiki-materialization.md#publisher-grenze)
-- [Konsequenzen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/adr/0643-repository-wiki-materialization.md#konsequenzen)
-- [Rollout-Grenze](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/adr/0643-repository-wiki-materialization.md#rollout-grenze)
+- [Kontext](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0643-repository-wiki-materialization.md#kontext)
+- [Entscheidung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0643-repository-wiki-materialization.md#entscheidung)
+- [Publisher-Grenze](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0643-repository-wiki-materialization.md#publisher-grenze)
+- [Konsequenzen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0643-repository-wiki-materialization.md#konsequenzen)
+- [Rollout-Grenze](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0643-repository-wiki-materialization.md#rollout-grenze)
 
 ### Einquellige Content-Blöcke für eigenständig lesbare Wiki-Seiten
 
-- **Quelle:** [`docs/adr/0649-wiki-content-projection.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/adr/0649-wiki-content-projection.md)
+- **Quelle:** [`docs/adr/0649-wiki-content-projection.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0649-wiki-content-projection.md)
 - **Klasse:** ADR / Entscheidung
 - **Pflegemodus:** manuell gepflegt
 - **Rolle:** primäre Quelle dieser Wiki-Projektion; die Wiki-Seite ist nicht autoritativ
 
 **Inhaltsweg:**
 
-- [Kontext](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/adr/0649-wiki-content-projection.md#kontext)
-- [Entscheidung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/adr/0649-wiki-content-projection.md#entscheidung)
-- [Fail-closed-Bindung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/adr/0649-wiki-content-projection.md#fail-closed-bindung)
-- [Rendering](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/adr/0649-wiki-content-projection.md#rendering)
-- [Verworfene Alternativen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/adr/0649-wiki-content-projection.md#verworfene-alternativen)
-- [Konsequenzen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/adr/0649-wiki-content-projection.md#konsequenzen)
-- [Rollout-Grenze](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/adr/0649-wiki-content-projection.md#rollout-grenze)
+- [Kontext](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0649-wiki-content-projection.md#kontext)
+- [Entscheidung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0649-wiki-content-projection.md#entscheidung)
+- [Fail-closed-Bindung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0649-wiki-content-projection.md#fail-closed-bindung)
+- [Rendering](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0649-wiki-content-projection.md#rendering)
+- [Verworfene Alternativen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0649-wiki-content-projection.md#verworfene-alternativen)
+- [Konsequenzen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0649-wiki-content-projection.md#konsequenzen)
+- [Rollout-Grenze](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0649-wiki-content-projection.md#rollout-grenze)
+
+### Produktgrenze, Standard-Integrationsprofil und Referenzbetrieb
+
+- **Quelle:** [`docs/adr/0678-product-boundary-and-integration-profile.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0678-product-boundary-and-integration-profile.md)
+- **Klasse:** ADR / Entscheidung
+- **Pflegemodus:** manuell gepflegt
+- **Rolle:** primäre Quelle dieser Wiki-Projektion; die Wiki-Seite ist nicht autoritativ
+
+**Inhaltsweg:**
+
+- [Kontext](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0678-product-boundary-and-integration-profile.md#kontext)
+- [Entscheidung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0678-product-boundary-and-integration-profile.md#entscheidung)
+- [Driftregeln](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0678-product-boundary-and-integration-profile.md#driftregeln)
+- [Konsequenzen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0678-product-boundary-and-integration-profile.md#konsequenzen)
+- [Verworfene Alternativen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0678-product-boundary-and-integration-profile.md#verworfene-alternativen)
+- [Klarstellungsnachtrag vom 30. August 2026 (#681)](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0678-product-boundary-and-integration-profile.md#klarstellungsnachtrag-vom-30-august-2026-681)
+
+### Technische Gesundheit, Betriebsbereitschaft und Qualification getrennt projizieren
+
+- **Quelle:** [`docs/adr/0693-health-readiness-qualification.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0693-health-readiness-qualification.md)
+- **Klasse:** ADR / Entscheidung
+- **Pflegemodus:** manuell gepflegt
+- **Rolle:** primäre Quelle dieser Wiki-Projektion; die Wiki-Seite ist nicht autoritativ
+
+**Inhaltsweg:**
+
+- [Kontext](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0693-health-readiness-qualification.md#kontext)
+- [Entscheidung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0693-health-readiness-qualification.md#entscheidung)
+- [Konsequenzen und Grenzen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0693-health-readiness-qualification.md#konsequenzen-und-grenzen)
+- [Verworfene Alternativen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0693-health-readiness-qualification.md#verworfene-alternativen)
+
+### Unveränderliche lokale Releases mit atomarem Aktivierungszeiger
+
+- **Quelle:** [`docs/adr/0706-atomic-release-layout.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0706-atomic-release-layout.md)
+- **Klasse:** ADR / Entscheidung
+- **Pflegemodus:** manuell gepflegt
+- **Rolle:** primäre Quelle dieser Wiki-Projektion; die Wiki-Seite ist nicht autoritativ
+
+**Inhaltsweg:**
+
+- [Kontext](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0706-atomic-release-layout.md#kontext)
+- [Entscheidung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0706-atomic-release-layout.md#entscheidung)
+- [Self-Mode und Erweiterungen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0706-atomic-release-layout.md#self-mode-und-erweiterungen)
+- [OCI-Entsprechung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0706-atomic-release-layout.md#oci-entsprechung)
+- [Konsequenzen und Grenzen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0706-atomic-release-layout.md#konsequenzen-und-grenzen)
+- [Verworfene Alternativen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/0706-atomic-release-layout.md#verworfene-alternativen)
 
 ### Architecture Decision Records
 
-- **Quelle:** [`docs/adr/README.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/adr/README.md)
+- **Quelle:** [`docs/adr/README.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/README.md)
 - **Klasse:** ADR / Entscheidung
 - **Pflegemodus:** deterministisch generiert
 - **Rolle:** primäre Quelle dieser Wiki-Projektion; die Wiki-Seite ist nicht autoritativ
 
 **Inhaltsweg:**
 
-- [Quellenbindung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f1fa875c1e05138ecda9cb2e618e4f56e8ecf32a/docs/adr/README.md#quellenbindung)
+- [Quellenbindung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/adr/README.md#quellenbindung)
+
+### Issue Implementation Matrix
+
+- **Quelle:** [`docs/status/ISSUE_IMPLEMENTATION_MATRIX.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/status/ISSUE_IMPLEMENTATION_MATRIX.md)
+- **Klasse:** Betrieb
+- **Pflegemodus:** manuell gepflegt
+- **Rolle:** primäre Quelle dieser Wiki-Projektion; die Wiki-Seite ist nicht autoritativ
+
+**Inhaltsweg:**
+
+- [Remote-Reconciliation-Readback](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/status/ISSUE_IMPLEMENTATION_MATRIX.md#remote-reconciliation-readback)
+
+### Issue Workstream Map
+
+- **Quelle:** [`docs/status/ISSUE_WORKSTREAM_MAP.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/status/ISSUE_WORKSTREAM_MAP.md)
+- **Klasse:** Betrieb
+- **Pflegemodus:** manuell gepflegt
+- **Rolle:** primäre Quelle dieser Wiki-Projektion; die Wiki-Seite ist nicht autoritativ
+
+**Inhaltsweg:**
+
+- [P0 — Positive-E2E- und Authority-Blocker](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/status/ISSUE_WORKSTREAM_MAP.md#p0--positive-e2e--und-authority-blocker)
+- [P1 — Recovery, Operability und Self-Check](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/status/ISSUE_WORKSTREAM_MAP.md#p1--recovery-operability-und-self-check)
+- [P1 — Determinismus, Contract und Prompt/Parser](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/status/ISSUE_WORKSTREAM_MAP.md#p1--determinismus-contract-und-promptparser)
+- [P2 — Observability, UX und Statusprojektion](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/status/ISSUE_WORKSTREAM_MAP.md#p2--observability-ux-und-statusprojektion)
+- [P2 — Dokumentation, Release und Statusdrift](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/status/ISSUE_WORKSTREAM_MAP.md#p2--dokumentation-release-und-statusdrift)
+- [P3 — Features und Post-Golden](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/status/ISSUE_WORKSTREAM_MAP.md#p3--features-und-post-golden)
+- [Gemeinsam oder nacheinander](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/status/ISSUE_WORKSTREAM_MAP.md#gemeinsam-oder-nacheinander)
+
+### Working Decisions to Issues
+
+- **Quelle:** [`docs/status/WORKING_DECISIONS_TO_ISSUES.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/status/WORKING_DECISIONS_TO_ISSUES.md)
+- **Klasse:** Historie
+- **Pflegemodus:** manuell gepflegt
+- **Rolle:** primäre Quelle dieser Wiki-Projektion; die Wiki-Seite ist nicht autoritativ
+
+**Inhaltsweg:**
+
+- Kein weiterführender Markdown-Abschnitt ausgewiesen.
 
 ## Aussagegrenze
 
