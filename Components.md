@@ -3,10 +3,10 @@
 
 > **Nicht autoritative Wiki-Projektion.** Code, ausgelieferte Konfiguration,
 > gebundene Resolver und aktive Quelldokumente bleiben maßgeblich.
-> Subject: `example-owner/S.A.M.U.E.L@6ffa017cc56e1d6f264b1507014d6e58e0d7482f` · Buildstand: `2026-09-29T20:46:06Z`
-> Dokumentvertrag: `sha256:b350c8c213c170543209cf9fa959139fd014e25ccf88c11fb61a1736df828405` · Quelldigest: `sha256:f4a3e2408632915b77095390a93f98cd2e0c17a4f2e2c2a87488321a8b4e2f3b`
+> Subject: `example-owner/S.A.M.U.E.L@36bb183732303c97a1e81532001e41029efa7aab` · Buildstand: `2026-10-06T11:17:04Z`
+> Dokumentvertrag: `sha256:e57ff3d1a749c83a61a14b09ac319b07cf52d5ced3f8ddba849dd3e852800780` · Quelldigest: `sha256:3e482dd7d12543b01e56ab2e31e0a8dee129334d164c7092e61b9377e21f58d4`
 
-[Startseite](Home) · [Dokumentstatus](Document-Status) · [Quellenvertrag](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/capabilities/document-contract.json)
+[Startseite](Home) · [Dokumentstatus](Document-Status) · [Quellenvertrag](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/36bb183732303c97a1e81532001e41029efa7aab/docs/capabilities/document-contract.json)
 
 ## Aufgabe dieser Seite
 
@@ -16,7 +16,7 @@ Commands, Events, Slices, Ports, Adapter, CLI und APIs an einer technischen Eins
 
 ## Kerninhalt
 
-> **Quellengebundener Abschnitt:** [`docs/README_technical.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/README_technical.md#4-events-104-und-commands-20) · Runtime-Referenz · `wiki.components.command-event-reference`
+> **Quellengebundener Abschnitt:** [`docs/README_technical.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/36bb183732303c97a1e81532001e41029efa7aab/docs/README_technical.md#4-events-104-und-commands-20) · Runtime-Referenz · `wiki.components.command-event-reference`
 
 ### 4. Events (104) und Commands (20)
 
@@ -76,7 +76,7 @@ Definitionen in `samuel/core/events.py`.
 
 ---
 
-> **Quellengebundener Abschnitt:** [`docs/README_technical.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/README_technical.md#6-slice-katalog-31-slices) · Runtime-Referenz · `wiki.components.slice-catalog`
+> **Quellengebundener Abschnitt:** [`docs/README_technical.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/36bb183732303c97a1e81532001e41029efa7aab/docs/README_technical.md#6-slice-katalog-31-slices) · Runtime-Referenz · `wiki.components.slice-catalog`
 
 ### 6. Slice-Katalog (31 Slices)
 
@@ -116,9 +116,11 @@ und eigene Tests. Slices sind isoliert — kein Cross-Slice-Import.
 | `labels` | Workflow-Label-Transitionen; erfolgreicher Healing-PR räumt `status:failed` nur mit exakt passender Issue-/Korrelations-/Origin-Evidence auf |
 | `watch` | Sequenzielles Issue-Polling mit einem prozesslokalen, per `try/finally` freigegebenen Slot |
 
-Der produktive Vertrag aller sieben Promptdateien einschließlich der drei
-Prompt-Library-Einträge ohne Runtime-Consumer ist im
-[`Prompt-Contract-Audit`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/PROMPT_CONTRACT_AUDIT.md) festgehalten.
+Der historische [`Prompt-Contract-Audit`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/36bb183732303c97a1e81532001e41029efa7aab/docs/PROMPT_CONTRACT_AUDIT.md) hält den
+datierten Consumerabgleich vom 24.09.2026 fest. Aktuelle Promptauflösung,
+Operator-Overrides und die Grenze der drei Library-Einträge ohne
+Runtime-Consumer beschreibt die
+[Prompt-/Operatoranleitung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/36bb183732303c97a1e81532001e41029efa7aab/docs/agents/AGENT_PROMPTS_AND_INSTRUCTIONS.md).
 
 ---
 
@@ -134,6 +136,15 @@ Fehlerstatus; das Endbild ist `status:wip` plus `needs-review`. Ein Gate-Re-Fail
 verwirft diese Recovery-Berechtigung und behält `status:failed`. Ein PR aus
 einer anderen Korrelation oder ohne passende Origin-Evidence darf einen
 fremden Fehlerstatus nicht löschen.
+
+Dashboard-Zeitdarstellung (#944) konsumiert die bereits vom Setup gespeicherte
+`agent.timezone` aus der effektiven `IConfig`. Die öffentliche HTML-Shell und
+Status-API binden dieselbe Zone; die UI zeigt absolute Zeitpunkte mit Offset
+und IANA-Zone statt Roh-UTC oder der zufälligen Browserzone. Fehlende/ungültige
+Konfiguration fällt sichtbar auf UTC zurück. Ein Browser ohne die konfigurierte
+Zone zeigt UTC mit ausdrücklichem Fallbackhinweis; ältere Werte ohne Offset
+bleiben unverändert und als „Zeitzone unbekannt“ markiert. Backend-/Audit-/API-
+Zeitwerte und Freshness-/Workflowauthority werden nicht umgerechnet.
 
 Die Workflow-Stages des Dashboards werden getrennt aus der persistenten
 SQLite-Run-Projektion abgeleitet,
@@ -223,6 +234,13 @@ einmal pro Loop die effektiven absoluten Git-/Common-/Index-/Object-Pfade;
 dadurch sind auch linked worktrees, separate Git-Dirs und von Git wirksam
 aufgelöste `GIT_*`-Overrides vor Excerpt-Read, Snapshot und Write geschützt.
 Normale Dotfiles außerhalb dieser Verwaltungspfade bleiben zulässig (#603).
+
+SEARCH/REPLACE erhält den vorhandenen EOF-Zeilenumbruch und terminale
+Leerzeilen der Ausgangsdatei; eine Datei ohne EOF-Abschluss erhält keinen
+künstlich erzwungenen Abschluss (#937). Dies gilt für die gemeinsame
+Line-/Python-/JSON-/YAML-Kandidatenfunktion. WRITE und REPLACE-LINES behalten
+ihre bisherigen Operationen; Syntax-/JSON-Prüfung und Rollbackgrenzen bleiben
+unverändert.
 
 Für JSON-SEARCH/REPLACE und -REPLACE-LINES berechnet der Applier den
 vollständigen Kandidaten schreibfrei, validiert ihn mit `json.loads()` und
@@ -335,7 +353,7 @@ samuel workspace prune --json
 
 Fact-Digest: `sha256:c280e249e398628642e7cd6440435972b9ecc452c5b21b77b27eca727709190b`
 
-> **Quellengebundener Abschnitt:** [`docs/README_technical.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/README_technical.md#7-adapter-katalog) · Runtime-Referenz · `wiki.components.adapters-and-ports`
+> **Quellengebundener Abschnitt:** [`docs/README_technical.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/36bb183732303c97a1e81532001e41029efa7aab/docs/README_technical.md#7-adapter-katalog) · Runtime-Referenz · `wiki.components.adapters-and-ports`
 
 ### 7. Adapter-Katalog
 
@@ -396,55 +414,55 @@ Die 31 Ports gesamt: `IVersionControl`, `ISCMCheckEvidenceReader`,
 
 ### S.A.M.U.E.L. v2 — Technische Dokumentation
 
-- **Quelle:** [`docs/README_technical.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/README_technical.md)
+- **Quelle:** [`docs/README_technical.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/36bb183732303c97a1e81532001e41029efa7aab/docs/README_technical.md)
 - **Klasse:** Runtime-Referenz
 - **Pflegemodus:** manuell gepflegt
 - **Rolle:** primäre Quelle dieser Wiki-Projektion; die Wiki-Seite ist nicht autoritativ
 
 **Inhaltsweg:**
 
-- [1. Architektur-Prinzipien](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/README_technical.md#1-architektur-prinzipien)
-- [2. Bus + Middleware-Pipeline](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/README_technical.md#2-bus--middleware-pipeline)
-- [3. Bootstrap (12-Step Startup-Sequenz)](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/README_technical.md#3-bootstrap-12-step-startup-sequenz)
-- [4. Events (104) und Commands (20)](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/README_technical.md#4-events-104-und-commands-20)
-- [5. Workflow-Engine](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/README_technical.md#5-workflow-engine)
-- [6. Slice-Katalog (31 Slices)](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/README_technical.md#6-slice-katalog-31-slices)
-- [7. Adapter-Katalog](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/README_technical.md#7-adapter-katalog)
-- [8. LLM-Stack](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/README_technical.md#8-llm-stack)
-- [9. PR-Gates (13)](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/README_technical.md#9-pr-gates-13)
-- [10. Akzeptanzkriterien-Verifier](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/README_technical.md#10-akzeptanzkriterien-verifier)
-- [11. Self-Mode](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/README_technical.md#11-self-mode)
-- [12. Routing, Schedules und Budgets](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/README_technical.md#12-routing-schedules-und-budgets)
-- [13. Security-Model](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/README_technical.md#13-security-model)
-- [14. Audit-Trail](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/README_technical.md#14-audit-trail)
-- [15. Persistenz](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/README_technical.md#15-persistenz)
-- [16. CLI-Reference](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/README_technical.md#16-cli-reference)
-- [17. Dashboard-Reference](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/README_technical.md#17-dashboard-reference)
-- [18. API-Endpoints](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/README_technical.md#18-api-endpoints)
-- [19. Konfigurations-Dateien](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/README_technical.md#19-konfigurations-dateien)
-- [20. Deployment](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/README_technical.md#20-deployment)
-- [21. Entwicklung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/README_technical.md#21-entwicklung)
-- [22. Erweiterung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/README_technical.md#22-erweiterung)
-- [23. Deterministischer Wiki-Build](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/README_technical.md#23-deterministischer-wiki-build)
-- [24. Providerneutraler Git-Wiki-Publisher](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/README_technical.md#24-providerneutraler-git-wiki-publisher)
-- [Lizenz](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/README_technical.md#lizenz)
+- [1. Architektur-Prinzipien](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/36bb183732303c97a1e81532001e41029efa7aab/docs/README_technical.md#1-architektur-prinzipien)
+- [2. Bus + Middleware-Pipeline](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/36bb183732303c97a1e81532001e41029efa7aab/docs/README_technical.md#2-bus--middleware-pipeline)
+- [3. Bootstrap (12-Step Startup-Sequenz)](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/36bb183732303c97a1e81532001e41029efa7aab/docs/README_technical.md#3-bootstrap-12-step-startup-sequenz)
+- [4. Events (104) und Commands (20)](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/36bb183732303c97a1e81532001e41029efa7aab/docs/README_technical.md#4-events-104-und-commands-20)
+- [5. Workflow-Engine](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/36bb183732303c97a1e81532001e41029efa7aab/docs/README_technical.md#5-workflow-engine)
+- [6. Slice-Katalog (31 Slices)](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/36bb183732303c97a1e81532001e41029efa7aab/docs/README_technical.md#6-slice-katalog-31-slices)
+- [7. Adapter-Katalog](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/36bb183732303c97a1e81532001e41029efa7aab/docs/README_technical.md#7-adapter-katalog)
+- [8. LLM-Stack](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/36bb183732303c97a1e81532001e41029efa7aab/docs/README_technical.md#8-llm-stack)
+- [9. PR-Gates (13)](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/36bb183732303c97a1e81532001e41029efa7aab/docs/README_technical.md#9-pr-gates-13)
+- [10. Akzeptanzkriterien-Verifier](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/36bb183732303c97a1e81532001e41029efa7aab/docs/README_technical.md#10-akzeptanzkriterien-verifier)
+- [11. Self-Mode](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/36bb183732303c97a1e81532001e41029efa7aab/docs/README_technical.md#11-self-mode)
+- [12. Routing, Schedules und Budgets](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/36bb183732303c97a1e81532001e41029efa7aab/docs/README_technical.md#12-routing-schedules-und-budgets)
+- [13. Security-Model](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/36bb183732303c97a1e81532001e41029efa7aab/docs/README_technical.md#13-security-model)
+- [14. Audit-Trail](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/36bb183732303c97a1e81532001e41029efa7aab/docs/README_technical.md#14-audit-trail)
+- [15. Persistenz](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/36bb183732303c97a1e81532001e41029efa7aab/docs/README_technical.md#15-persistenz)
+- [16. CLI-Reference](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/36bb183732303c97a1e81532001e41029efa7aab/docs/README_technical.md#16-cli-reference)
+- [17. Dashboard-Reference](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/36bb183732303c97a1e81532001e41029efa7aab/docs/README_technical.md#17-dashboard-reference)
+- [18. API-Endpoints](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/36bb183732303c97a1e81532001e41029efa7aab/docs/README_technical.md#18-api-endpoints)
+- [19. Konfigurations-Dateien](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/36bb183732303c97a1e81532001e41029efa7aab/docs/README_technical.md#19-konfigurations-dateien)
+- [20. Deployment](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/36bb183732303c97a1e81532001e41029efa7aab/docs/README_technical.md#20-deployment)
+- [21. Entwicklung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/36bb183732303c97a1e81532001e41029efa7aab/docs/README_technical.md#21-entwicklung)
+- [22. Erweiterung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/36bb183732303c97a1e81532001e41029efa7aab/docs/README_technical.md#22-erweiterung)
+- [23. Deterministischer Wiki-Build](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/36bb183732303c97a1e81532001e41029efa7aab/docs/README_technical.md#23-deterministischer-wiki-build)
+- [24. Providerneutraler Git-Wiki-Publisher](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/36bb183732303c97a1e81532001e41029efa7aab/docs/README_technical.md#24-providerneutraler-git-wiki-publisher)
+- [Lizenz](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/36bb183732303c97a1e81532001e41029efa7aab/docs/README_technical.md#lizenz)
 
 ### Öffentlicher Extension-Datenvertrag
 
-- **Quelle:** [`docs/EXTENSION_CONTRACT.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/EXTENSION_CONTRACT.md)
+- **Quelle:** [`docs/EXTENSION_CONTRACT.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/36bb183732303c97a1e81532001e41029efa7aab/docs/EXTENSION_CONTRACT.md)
 - **Klasse:** Runtime-Referenz
 - **Pflegemodus:** manuell gepflegt
 - **Rolle:** primäre Quelle dieser Wiki-Projektion; die Wiki-Seite ist nicht autoritativ
 
 **Inhaltsweg:**
 
-- [Zweck und Produktgrenze](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/EXTENSION_CONTRACT.md#zweck-und-produktgrenze)
-- [Öffentliche Artefakte](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/EXTENSION_CONTRACT.md#%C3%B6ffentliche-artefakte)
-- [Konkrete Claimfamilie documentation.inventory.v1](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/EXTENSION_CONTRACT.md#konkrete-claimfamilie-documentationinventoryv1)
-- [Operatorwahl und D08](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/EXTENSION_CONTRACT.md#operatorwahl-und-d08)
-- [Eingangs- und Datengrenzen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/EXTENSION_CONTRACT.md#eingangs--und-datengrenzen)
-- [Kompatibilität, Veröffentlichung und Lizenz](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/EXTENSION_CONTRACT.md#kompatibilit%C3%A4t-ver%C3%B6ffentlichung-und-lizenz)
-- [Qualificationgrenze](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/EXTENSION_CONTRACT.md#qualificationgrenze)
+- [Zweck und Produktgrenze](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/36bb183732303c97a1e81532001e41029efa7aab/docs/EXTENSION_CONTRACT.md#zweck-und-produktgrenze)
+- [Öffentliche Artefakte](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/36bb183732303c97a1e81532001e41029efa7aab/docs/EXTENSION_CONTRACT.md#%C3%B6ffentliche-artefakte)
+- [Konkrete Claimfamilie documentation.inventory.v1](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/36bb183732303c97a1e81532001e41029efa7aab/docs/EXTENSION_CONTRACT.md#konkrete-claimfamilie-documentationinventoryv1)
+- [Operatorwahl und D08](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/36bb183732303c97a1e81532001e41029efa7aab/docs/EXTENSION_CONTRACT.md#operatorwahl-und-d08)
+- [Eingangs- und Datengrenzen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/36bb183732303c97a1e81532001e41029efa7aab/docs/EXTENSION_CONTRACT.md#eingangs--und-datengrenzen)
+- [Kompatibilität, Veröffentlichung und Lizenz](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/36bb183732303c97a1e81532001e41029efa7aab/docs/EXTENSION_CONTRACT.md#kompatibilit%C3%A4t-ver%C3%B6ffentlichung-und-lizenz)
+- [Qualificationgrenze](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/36bb183732303c97a1e81532001e41029efa7aab/docs/EXTENSION_CONTRACT.md#qualificationgrenze)
 
 ## Aussagegrenze
 

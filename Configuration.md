@@ -3,10 +3,10 @@
 
 > **Nicht autoritative Wiki-Projektion.** Code, ausgelieferte Konfiguration,
 > gebundene Resolver und aktive Quelldokumente bleiben maßgeblich.
-> Subject: `example-owner/S.A.M.U.E.L@6ffa017cc56e1d6f264b1507014d6e58e0d7482f` · Buildstand: `2026-09-29T20:46:06Z`
-> Dokumentvertrag: `sha256:b350c8c213c170543209cf9fa959139fd014e25ccf88c11fb61a1736df828405` · Quelldigest: `sha256:f4a3e2408632915b77095390a93f98cd2e0c17a4f2e2c2a87488321a8b4e2f3b`
+> Subject: `example-owner/S.A.M.U.E.L@36bb183732303c97a1e81532001e41029efa7aab` · Buildstand: `2026-10-06T11:17:04Z`
+> Dokumentvertrag: `sha256:e57ff3d1a749c83a61a14b09ac319b07cf52d5ced3f8ddba849dd3e852800780` · Quelldigest: `sha256:3e482dd7d12543b01e56ab2e31e0a8dee129334d164c7092e61b9377e21f58d4`
 
-[Startseite](Home) · [Dokumentstatus](Document-Status) · [Quellenvertrag](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/capabilities/document-contract.json)
+[Startseite](Home) · [Dokumentstatus](Document-Status) · [Quellenvertrag](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/36bb183732303c97a1e81532001e41029efa7aab/docs/capabilities/document-contract.json)
 
 ## Aufgabe dieser Seite
 
@@ -16,7 +16,7 @@ Verfügbare, ausgelieferte und effektiv aktive Werte samt ihrer Code- und Config
 
 ## Kerninhalt
 
-> **Quellengebundener Abschnitt:** [`docs/RUNTIME_REFERENCE.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/RUNTIME_REFERENCE.md#quellen--und-statusmodell) · Runtime-Referenz · `wiki.configuration.status-model`
+> **Quellengebundener Abschnitt:** [`docs/RUNTIME_REFERENCE.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/36bb183732303c97a1e81532001e41029efa7aab/docs/RUNTIME_REFERENCE.md#quellen--und-statusmodell) · Runtime-Referenz · `wiki.configuration.status-model`
 
 ### Quellen- und Statusmodell
 
@@ -47,7 +47,7 @@ effektiv aktiver Wert ausgegeben.
 
 Fact-Digest: `sha256:7a3c5fe224cb75893dd0bf810e366b7db4e62090d125422772e54bcaba1e8e1d`
 
-> **Quellengebundener Abschnitt:** [`docs/README_technical.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/README_technical.md#llm-konfiguration-zustaendigkeit-und-prioritaet) · Runtime-Referenz · `wiki.configuration.llm-priority`
+> **Quellengebundener Abschnitt:** [`docs/README_technical.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/36bb183732303c97a1e81532001e41029efa7aab/docs/README_technical.md#llm-konfiguration-zustaendigkeit-und-prioritaet) · Runtime-Referenz · `wiki.configuration.llm-priority`
 
 ### LLM-Konfiguration: Zustaendigkeit und Prioritaet
 
@@ -82,6 +82,18 @@ Aufrufparameter werden pro Feld aus `tasks.<task>` und danach aus
 Fallback-Reihenfolge stammt ausschliesslich aus
 `llm.json::default.fallbacks`.
 
+Die Metadatenquellen `llm.json::openrouter.models_url` und
+`openrouter.benchmarks_url` haben getrennte stabile Defaults
+(`https://openrouter.ai/api/v1/models` beziehungsweise `/api/v1/benchmarks`).
+Sie ändern weder Completion-URL noch Provider, Modell oder Taskroute.
+Factory, `refresh-pricing` und Dashboard-Refresh verwenden dieselbe vorhandene
+Config. Ungültige HTTP(S)-URLs mit Credentials, Query, Fragment oder
+Steuerzeichen werden vor Netzwerkzugriff abgelehnt. Der Cache bindet seine
+Quellen zusätzlich zur bisherigen TTL; ein Quellenwechsel verwirft die alte
+Generation. Ältere Caches ohne Quellenbindung bleiben nur mit den historischen
+Defaultquellen lesbar. Fehler zeigen sichere Klassen statt Response- oder
+Exceptiontext; fehlende Benchmarks bleiben ausdrücklich advisory.
+
 Vor einem Operator-Freeze werden die fünf effektiven Routen samt Provider,
 Modell, Fallback, Timeout, Outputlimit, Workflowbudget und Promptdatei
 secretfrei ausgelesen und an den Config-Digest gebunden. Änderungen erfordern
@@ -105,24 +117,24 @@ und Ollama-Adapter. Ohne Override verwenden beide weiterhin 120 Sekunden.
 
 ### S.A.M.U.E.L. — Generierte Runtime-Referenz
 
-- **Quelle:** [`docs/RUNTIME_REFERENCE.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/RUNTIME_REFERENCE.md)
+- **Quelle:** [`docs/RUNTIME_REFERENCE.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/36bb183732303c97a1e81532001e41029efa7aab/docs/RUNTIME_REFERENCE.md)
 - **Klasse:** Runtime-Referenz
 - **Pflegemodus:** deterministisch generiert
 - **Rolle:** primäre Quelle dieser Wiki-Projektion; die Wiki-Seite ist nicht autoritativ
 
 **Inhaltsweg:**
 
-- [Quellen- und Statusmodell](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/RUNTIME_REFERENCE.md#quellen--und-statusmodell)
-- [Runtime-Inventar](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/RUNTIME_REFERENCE.md#runtime-inventar)
-- [AC-Tags](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/RUNTIME_REFERENCE.md#ac-tags)
-- [Gates und ausgelieferte Profile](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/RUNTIME_REFERENCE.md#gates-und-ausgelieferte-profile)
-- [Schwellen und Gewichtungen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/RUNTIME_REFERENCE.md#schwellen-und-gewichtungen)
-- [Worktree-Lifecycle](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/RUNTIME_REFERENCE.md#worktree-lifecycle)
-- [Persistente Laufzeitartefakte](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/RUNTIME_REFERENCE.md#persistente-laufzeitartefakte)
-- [Retention Stufe 5b und deaktiviertes 5c-Fundament](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/RUNTIME_REFERENCE.md#retention-stufe-5b-und-deaktiviertes-5c-fundament)
-- [Workflowübergänge](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/RUNTIME_REFERENCE.md#workflow%C3%BCberg%C3%A4nge)
-- [Watch-Concurrency](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/RUNTIME_REFERENCE.md#watch-concurrency)
-- [Quellenbindung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/6ffa017cc56e1d6f264b1507014d6e58e0d7482f/docs/RUNTIME_REFERENCE.md#quellenbindung)
+- [Quellen- und Statusmodell](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/36bb183732303c97a1e81532001e41029efa7aab/docs/RUNTIME_REFERENCE.md#quellen--und-statusmodell)
+- [Runtime-Inventar](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/36bb183732303c97a1e81532001e41029efa7aab/docs/RUNTIME_REFERENCE.md#runtime-inventar)
+- [AC-Tags](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/36bb183732303c97a1e81532001e41029efa7aab/docs/RUNTIME_REFERENCE.md#ac-tags)
+- [Gates und ausgelieferte Profile](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/36bb183732303c97a1e81532001e41029efa7aab/docs/RUNTIME_REFERENCE.md#gates-und-ausgelieferte-profile)
+- [Schwellen und Gewichtungen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/36bb183732303c97a1e81532001e41029efa7aab/docs/RUNTIME_REFERENCE.md#schwellen-und-gewichtungen)
+- [Worktree-Lifecycle](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/36bb183732303c97a1e81532001e41029efa7aab/docs/RUNTIME_REFERENCE.md#worktree-lifecycle)
+- [Persistente Laufzeitartefakte](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/36bb183732303c97a1e81532001e41029efa7aab/docs/RUNTIME_REFERENCE.md#persistente-laufzeitartefakte)
+- [Retention Stufe 5b und deaktiviertes 5c-Fundament](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/36bb183732303c97a1e81532001e41029efa7aab/docs/RUNTIME_REFERENCE.md#retention-stufe-5b-und-deaktiviertes-5c-fundament)
+- [Workflowübergänge](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/36bb183732303c97a1e81532001e41029efa7aab/docs/RUNTIME_REFERENCE.md#workflow%C3%BCberg%C3%A4nge)
+- [Watch-Concurrency](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/36bb183732303c97a1e81532001e41029efa7aab/docs/RUNTIME_REFERENCE.md#watch-concurrency)
+- [Quellenbindung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/36bb183732303c97a1e81532001e41029efa7aab/docs/RUNTIME_REFERENCE.md#quellenbindung)
 
 ## Aussagegrenze
 
