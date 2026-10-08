@@ -3,10 +3,10 @@
 
 > **Nicht autoritative Wiki-Projektion.** Code, ausgelieferte Konfiguration,
 > gebundene Resolver und aktive Quelldokumente bleiben maßgeblich.
-> Subject: `example-owner/S.A.M.U.E.L@03461557df4b78cec1b86f6302396ed0a5cba675` · Buildstand: `2026-10-07T04:44:51Z`
-> Dokumentvertrag: `sha256:e00dd9041d395b0cdd08fffbd9f44c1e6ede286ae63b7c4ec4e10bd772dd1da4` · Quelldigest: `sha256:9cea692225f4f0cfa4a71921021264ef3470dd188e17406b2e195c432974a0a0`
+> Subject: `example-owner/S.A.M.U.E.L@e41ce383be5a6c97e9cdf89d5ab1e069777295d6` · Buildstand: `2026-10-08T11:44:17Z`
+> Dokumentvertrag: `sha256:eca7d3fa7dd0172fd831415ca055bd606169fbd18deaea8307afcb5f5cb132a2` · Quelldigest: `sha256:84f04c7f4be47b27dba4503f8a646e2af6e38bc54cfa752d76a41828f5d427d6`
 
-[Startseite](Home) · [Dokumentstatus](Document-Status) · [Quellenvertrag](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/03461557df4b78cec1b86f6302396ed0a5cba675/docs/capabilities/document-contract.json)
+[Startseite](Home) · [Dokumentstatus](Document-Status) · [Quellenvertrag](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/e41ce383be5a6c97e9cdf89d5ab1e069777295d6/docs/capabilities/document-contract.json)
 
 ## Aufgabe dieser Seite
 
@@ -16,7 +16,7 @@ Wirkung, Profile, Evidence, bekannte Grenzen und offene Restpunkte ohne Autorit�
 
 ## Kerninhalt
 
-> **Quellengebundener Abschnitt:** [`docs/README_technical.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/03461557df4b78cec1b86f6302396ed0a5cba675/docs/README_technical.md#9-pr-gates-13) · Runtime-Referenz · `wiki.assurance.pr-gates`
+> **Quellengebundener Abschnitt:** [`docs/README_technical.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/e41ce383be5a6c97e9cdf89d5ab1e069777295d6/docs/README_technical.md#9-pr-gates-13) · Runtime-Referenz · `wiki.assurance.pr-gates`
 
 ### 9. PR-Gates (13)
 
@@ -85,7 +85,7 @@ Adapterfehler und `passed=false` als blockierend. `symbol_resolution` und
 bewusst mit `passed=true` und bleiben dadurch advisory. `diff_secret_scan` und
 PathRisk-`block`-Klassen können den PR stoppen. Exakte Aktivierung,
 Positiv-/Negativbeispiele und Grenzen stehen in der
-[PR-Gate-Pipeline](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/03461557df4b78cec1b86f6302396ed0a5cba675/technische%20Beschreibungen/pipeline_pr_gates.md#external-gates-im-detail).
+[PR-Gate-Pipeline](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/e41ce383be5a6c97e9cdf89d5ab1e069777295d6/technische%20Beschreibungen/pipeline_pr_gates.md#external-gates-im-detail).
 
 #### Review und erwarteter Head
 
@@ -115,7 +115,7 @@ Profile ohne Reviewschritt schließen weiter bei `PRCreated`; bei
 
 ---
 
-> **Quellengebundener Abschnitt:** [`technische Beschreibungen/pipeline_pr_gates.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/03461557df4b78cec1b86f6302396ed0a5cba675/technische%20Beschreibungen/pipeline_pr_gates.md#gate-ausf%C3%BChrungsmodell-und-status) · Runtime-Referenz · `wiki.assurance.gate-status`
+> **Quellengebundener Abschnitt:** [`technische Beschreibungen/pipeline_pr_gates.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/e41ce383be5a6c97e9cdf89d5ab1e069777295d6/technische%20Beschreibungen/pipeline_pr_gates.md#gate-ausf%C3%BChrungsmodell-und-status) · Runtime-Referenz · `wiki.assurance.gate-status`
 
 ### Gate-Ausführungsmodell und Status
 
@@ -140,6 +140,16 @@ mit einem Pytest-Runner kompatibel. Fehlende oder inkompatible Readiness
 blockiert nach dem einzigen Planning-Retry vor `PlanPosted`; Doctor nutzt
 dieselbe Auflösung. Es gibt kein Umschreiben, Installieren oder Fallback
 (#756).
+
+Die optionale Python/Pytest-Toolchain (#978) erweitert dieselbe
+Control-Plane-Runnerpolicy um Manifestpfad und SHA-256; sie erzeugt keinen
+zweiten Verifier. Doctor/Planning validieren die registrierten Paket-/Lockbytes,
+Python-/Plattform-/Releaseidentität und eine sterile Versionprobe außerhalb des
+Candidates. TEST validiert diese Bindung erneut und startet den bisherigen
+Prozesspfad mit isoliertem Interpreter und read-only Paketen. Der Digest
+ergänzt den bestehenden Gate-Policy-Digest; alte Evidence passt bei Wechsel
+nicht zum neuen Subject. Gate 11 konsumiert weiterhin die eine gebundene
+Acceptance-Evidence; kein Zusatztestlauf und keine Candidate-Installation.
 
 Die Preflight-Reihenfolge ist fest `7b → 8 → 9 → 13a → 13b`. Diese Gates
 verwenden Diff, SCM-Blobs und Policy, starten aber keinen Candidate-Prozess.
@@ -204,7 +214,7 @@ terminale Gesamtvertrag.
 
 ---
 
-> **Quellengebundener Abschnitt:** [`technische Beschreibungen/pipeline_pr_gates.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/03461557df4b78cec1b86f6302396ed0a5cba675/technische%20Beschreibungen/pipeline_pr_gates.md#acceptance-tags-im-detail) · Runtime-Referenz · `wiki.assurance.acceptance-tags`
+> **Quellengebundener Abschnitt:** [`technische Beschreibungen/pipeline_pr_gates.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/e41ce383be5a6c97e9cdf89d5ab1e069777295d6/technische%20Beschreibungen/pipeline_pr_gates.md#acceptance-tags-im-detail) · Runtime-Referenz · `wiki.assurance.acceptance-tags`
 
 ### Acceptance-Tags im Detail
 
@@ -251,7 +261,7 @@ stattdessen ein fokussiertes `[TEST]`-Kriterium verwendet.
 
 ---
 
-> **Quellengebundener Abschnitt:** [`technische Beschreibungen/pipeline_pr_gates.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/03461557df4b78cec1b86f6302396ed0a5cba675/technische%20Beschreibungen/pipeline_pr_gates.md#external-gates-im-detail) · Runtime-Referenz · `wiki.assurance.external-gates`
+> **Quellengebundener Abschnitt:** [`technische Beschreibungen/pipeline_pr_gates.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/e41ce383be5a6c97e9cdf89d5ab1e069777295d6/technische%20Beschreibungen/pipeline_pr_gates.md#external-gates-im-detail) · Runtime-Referenz · `wiki.assurance.external-gates`
 
 ### External Gates im Detail
 
@@ -310,27 +320,27 @@ Fact-Digest: `sha256:739846795201967fee15b82f85a8114f23bcba36ce75908b86a7e4a941b
 
 ### S.A.M.U.E.L. Capability-/Wirksamkeitsmatrix
 
-- **Quelle:** [`docs/CAPABILITY_MATRIX.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/03461557df4b78cec1b86f6302396ed0a5cba675/docs/CAPABILITY_MATRIX.md)
+- **Quelle:** [`docs/CAPABILITY_MATRIX.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/e41ce383be5a6c97e9cdf89d5ab1e069777295d6/docs/CAPABILITY_MATRIX.md)
 - **Klasse:** Runtime-Referenz
 - **Pflegemodus:** deterministisch generiert
 - **Rolle:** primäre Quelle dieser Wiki-Projektion; die Wiki-Seite ist nicht autoritativ
 
 **Inhaltsweg:**
 
-- [Statusmodell](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/03461557df4b78cec1b86f6302396ed0a5cba675/docs/CAPABILITY_MATRIX.md#statusmodell)
-- [Reale Referenzqualification](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/03461557df4b78cec1b86f6302396ed0a5cba675/docs/CAPABILITY_MATRIX.md#reale-referenzqualification)
-- [First-Release-Baseline](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/03461557df4b78cec1b86f6302396ed0a5cba675/docs/CAPABILITY_MATRIX.md#first-release-baseline)
-- [Input und Kontext](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/03461557df4b78cec1b86f6302396ed0a5cba675/docs/CAPABILITY_MATRIX.md#input-und-kontext)
-- [Ausführung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/03461557df4b78cec1b86f6302396ed0a5cba675/docs/CAPABILITY_MATRIX.md#ausf%C3%BChrung)
-- [Artefakt und Commit](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/03461557df4b78cec1b86f6302396ed0a5cba675/docs/CAPABILITY_MATRIX.md#artefakt-und-commit)
-- [Prozess und Vertrag](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/03461557df4b78cec1b86f6302396ed0a5cba675/docs/CAPABILITY_MATRIX.md#prozess-und-vertrag)
-- [Evidenz und Telemetrie](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/03461557df4b78cec1b86f6302396ed0a5cba675/docs/CAPABILITY_MATRIX.md#evidenz-und-telemetrie)
-- [Einzelbefunde](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/03461557df4b78cec1b86f6302396ed0a5cba675/docs/CAPABILITY_MATRIX.md#einzelbefunde)
-- [Betriebsgrenze](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/03461557df4b78cec1b86f6302396ed0a5cba675/docs/CAPABILITY_MATRIX.md#betriebsgrenze)
+- [Statusmodell](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/e41ce383be5a6c97e9cdf89d5ab1e069777295d6/docs/CAPABILITY_MATRIX.md#statusmodell)
+- [Reale Referenzqualification](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/e41ce383be5a6c97e9cdf89d5ab1e069777295d6/docs/CAPABILITY_MATRIX.md#reale-referenzqualification)
+- [First-Release-Baseline](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/e41ce383be5a6c97e9cdf89d5ab1e069777295d6/docs/CAPABILITY_MATRIX.md#first-release-baseline)
+- [Input und Kontext](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/e41ce383be5a6c97e9cdf89d5ab1e069777295d6/docs/CAPABILITY_MATRIX.md#input-und-kontext)
+- [Ausführung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/e41ce383be5a6c97e9cdf89d5ab1e069777295d6/docs/CAPABILITY_MATRIX.md#ausf%C3%BChrung)
+- [Artefakt und Commit](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/e41ce383be5a6c97e9cdf89d5ab1e069777295d6/docs/CAPABILITY_MATRIX.md#artefakt-und-commit)
+- [Prozess und Vertrag](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/e41ce383be5a6c97e9cdf89d5ab1e069777295d6/docs/CAPABILITY_MATRIX.md#prozess-und-vertrag)
+- [Evidenz und Telemetrie](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/e41ce383be5a6c97e9cdf89d5ab1e069777295d6/docs/CAPABILITY_MATRIX.md#evidenz-und-telemetrie)
+- [Einzelbefunde](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/e41ce383be5a6c97e9cdf89d5ab1e069777295d6/docs/CAPABILITY_MATRIX.md#einzelbefunde)
+- [Betriebsgrenze](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/e41ce383be5a6c97e9cdf89d5ab1e069777295d6/docs/CAPABILITY_MATRIX.md#betriebsgrenze)
 
 ### Gate-/Compliance-Matrix — Kompatibilitätshinweis
 
-- **Quelle:** [`docs/GATE_COMPLIANCE_MATRIX.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/03461557df4b78cec1b86f6302396ed0a5cba675/docs/GATE_COMPLIANCE_MATRIX.md)
+- **Quelle:** [`docs/GATE_COMPLIANCE_MATRIX.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/e41ce383be5a6c97e9cdf89d5ab1e069777295d6/docs/GATE_COMPLIANCE_MATRIX.md)
 - **Klasse:** Runtime-Referenz
 - **Pflegemodus:** manuell gepflegt
 - **Rolle:** primäre Quelle dieser Wiki-Projektion; die Wiki-Seite ist nicht autoritativ
