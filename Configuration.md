@@ -3,10 +3,10 @@
 
 > **Nicht autoritative Wiki-Projektion.** Code, ausgelieferte Konfiguration,
 > gebundene Resolver und aktive Quelldokumente bleiben maßgeblich.
-> Subject: `example-owner/S.A.M.U.E.L@a972fa6ac59625ff0e06436615e6860af47f907b` · Buildstand: `2026-10-06T20:23:15Z`
-> Dokumentvertrag: `sha256:3cd0ac123b55cfa7e85393c3409c1d3910034bb9d54c3cd600112c9fc8d84944` · Quelldigest: `sha256:a4a49475f2aabb6a865eddaf87345141256a2d85ef5cfcf3e8e7241e56dda5bd`
+> Subject: `example-owner/S.A.M.U.E.L@03461557df4b78cec1b86f6302396ed0a5cba675` · Buildstand: `2026-10-07T04:44:51Z`
+> Dokumentvertrag: `sha256:e00dd9041d395b0cdd08fffbd9f44c1e6ede286ae63b7c4ec4e10bd772dd1da4` · Quelldigest: `sha256:9cea692225f4f0cfa4a71921021264ef3470dd188e17406b2e195c432974a0a0`
 
-[Startseite](Home) · [Dokumentstatus](Document-Status) · [Quellenvertrag](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/a972fa6ac59625ff0e06436615e6860af47f907b/docs/capabilities/document-contract.json)
+[Startseite](Home) · [Dokumentstatus](Document-Status) · [Quellenvertrag](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/03461557df4b78cec1b86f6302396ed0a5cba675/docs/capabilities/document-contract.json)
 
 ## Aufgabe dieser Seite
 
@@ -16,7 +16,7 @@ Verfügbare, ausgelieferte und effektiv aktive Werte samt ihrer Code- und Config
 
 ## Kerninhalt
 
-> **Quellengebundener Abschnitt:** [`docs/RUNTIME_REFERENCE.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/a972fa6ac59625ff0e06436615e6860af47f907b/docs/RUNTIME_REFERENCE.md#quellen--und-statusmodell) · Runtime-Referenz · `wiki.configuration.status-model`
+> **Quellengebundener Abschnitt:** [`docs/RUNTIME_REFERENCE.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/03461557df4b78cec1b86f6302396ed0a5cba675/docs/RUNTIME_REFERENCE.md#quellen--und-statusmodell) · Runtime-Referenz · `wiki.configuration.status-model`
 
 ### Quellen- und Statusmodell
 
@@ -47,7 +47,7 @@ effektiv aktiver Wert ausgegeben.
 
 Fact-Digest: `sha256:7a3c5fe224cb75893dd0bf810e366b7db4e62090d125422772e54bcaba1e8e1d`
 
-> **Quellengebundener Abschnitt:** [`docs/README_technical.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/a972fa6ac59625ff0e06436615e6860af47f907b/docs/README_technical.md#llm-konfiguration-zustaendigkeit-und-prioritaet) · Runtime-Referenz · `wiki.configuration.llm-priority`
+> **Quellengebundener Abschnitt:** [`docs/README_technical.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/03461557df4b78cec1b86f6302396ed0a5cba675/docs/README_technical.md#llm-konfiguration-zustaendigkeit-und-prioritaet) · Runtime-Referenz · `wiki.configuration.llm-priority`
 
 ### LLM-Konfiguration: Zustaendigkeit und Prioritaet
 
@@ -107,6 +107,45 @@ und Ollama-Adapter. Ohne Override verwenden beide weiterhin 120 Sekunden.
 
 ---
 
+> **Quellengebundener Abschnitt:** [`docs/EXTENSION_CONTRACT.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/03461557df4b78cec1b86f6302396ed0a5cba675/docs/EXTENSION_CONTRACT.md#dashboard-documentation-extension-und-wiki) · Runtime-Referenz · `wiki.configuration.documentation-extension`
+
+### Dashboard: Documentation Extension und Wiki
+
+Die Einstellung befindet sich unter **Settings → Documentation Extension**.
+Sie speichert die Operatorwahl für den externen Datenanschluss
+`documentation.static_claims`. Ein externer Consumer inventarisiert damit
+vorhandene Markdown-Dokumente eines exakt gebundenen Git-Commits; das geprüfte
+Ergebnis enthält Dateipfade, Größen und Digests. Der Schalter startet keinen
+Consumer, schreibt keine Dokumentation und veröffentlicht kein Wiki.
+
+| Dashboard-Feld | Bedeutung |
+|---|---|
+| **Aktiviert** | `enabled`: berücksichtigt das konfigurierte Capability-Manifest bei der Statusprüfung. Ohne Manifest wird der Zustand `absent` angezeigt. |
+| **Erforderlich** | `required`: fehlende, deaktivierte oder inkompatible Capability liefert bei der Statusprüfung `blocked=true`; `samuel-extension status` beendet sich dann mit Exitcode 1. Das ist kein globales Workflow- oder Release-Gate. |
+| **Manifestpfad** | `manifest_path`: Pfad zur provisionierten `capability.json` mit dem oben beschriebenen Capability-Manifest. Bei Docker muss die Datei im Container erreichbar sein; ein Pfad auf dem Host allein genügt nicht. |
+| **Gespeichert** | Status der aktuell gespeicherten Auswahl in `config/extensions.json` unter dem verwendeten Konfigurationsverzeichnis. |
+| **Wirksam** | Status der Auswahl beim Start des Dashboard-Prozesses. Nach Speichern können beide Anzeigen bis zum Neustart voneinander abweichen. |
+
+Für den normalen Installationstest kann die Extension im ausgelieferten
+Zustand bleiben: **Aktiviert aus**, **Erforderlich aus**, Manifestpfad leer.
+Die Einstellung ist nur im expliziten Setup-/Rekonfigurationsmodus editierbar.
+Das Vorgehen für Stop, Setup, Speichern und Produktionsneustart steht in der
+[Installationsanleitung, Abschnitt 4.3](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/03461557df4b78cec1b86f6302396ed0a5cba675/docs/INSTALL.md#43-dashboard-rekonfiguration-und-produktions-freeze).
+Die Inventarisierung erfordert zusätzlich einen separat bereitgestellten
+Consumer, eine commitgebundene Dokument-Policy und die ausdrücklichen
+Prepare-/Consumer-/Validate-/Publish-Schritte aus demselben Abschnitt.
+Die eigenständige CLI `samuel-documentation` liest `config/extensions.json`
+derzeit nicht; deren manuelle Aufrufe werden durch diese Checkboxen weder
+gestartet noch gesperrt. Wer die Operatorwahl für eine externe Ausführung
+verwendet, muss ihren Status vor der Aktion ausdrücklich prüfen.
+
+Das **Repository-Wiki** hat einen eigenen Build- und Publikationsweg. Es wird
+aus der gepflegten Repository-Dokumentation erzeugt und benötigt diese
+Extension nicht. Die lokale Ausgabe entsteht mit `python tools/wiki.py build`;
+Gitea-/GitHub-Wiki werden anschließend separat mit `tools/wiki_publish.py`
+veröffentlicht. Anleitung: [Installation, Abschnitt 12.2](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/03461557df4b78cec1b86f6302396ed0a5cba675/docs/INSTALL.md#122-lokales-wiki-und-externer-publisher)
+und [technische Referenz, Abschnitt 23](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/03461557df4b78cec1b86f6302396ed0a5cba675/docs/README_technical.md#23-deterministischer-wiki-build).
+
 ## Verwandte Wiki-Seiten
 
 - [Betrieb und Diagnose](Operations) — `wiki.operations`
@@ -117,24 +156,24 @@ und Ollama-Adapter. Ohne Override verwenden beide weiterhin 120 Sekunden.
 
 ### S.A.M.U.E.L. — Generierte Runtime-Referenz
 
-- **Quelle:** [`docs/RUNTIME_REFERENCE.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/a972fa6ac59625ff0e06436615e6860af47f907b/docs/RUNTIME_REFERENCE.md)
+- **Quelle:** [`docs/RUNTIME_REFERENCE.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/03461557df4b78cec1b86f6302396ed0a5cba675/docs/RUNTIME_REFERENCE.md)
 - **Klasse:** Runtime-Referenz
 - **Pflegemodus:** deterministisch generiert
 - **Rolle:** primäre Quelle dieser Wiki-Projektion; die Wiki-Seite ist nicht autoritativ
 
 **Inhaltsweg:**
 
-- [Quellen- und Statusmodell](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/a972fa6ac59625ff0e06436615e6860af47f907b/docs/RUNTIME_REFERENCE.md#quellen--und-statusmodell)
-- [Runtime-Inventar](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/a972fa6ac59625ff0e06436615e6860af47f907b/docs/RUNTIME_REFERENCE.md#runtime-inventar)
-- [AC-Tags](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/a972fa6ac59625ff0e06436615e6860af47f907b/docs/RUNTIME_REFERENCE.md#ac-tags)
-- [Gates und ausgelieferte Profile](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/a972fa6ac59625ff0e06436615e6860af47f907b/docs/RUNTIME_REFERENCE.md#gates-und-ausgelieferte-profile)
-- [Schwellen und Gewichtungen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/a972fa6ac59625ff0e06436615e6860af47f907b/docs/RUNTIME_REFERENCE.md#schwellen-und-gewichtungen)
-- [Worktree-Lifecycle](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/a972fa6ac59625ff0e06436615e6860af47f907b/docs/RUNTIME_REFERENCE.md#worktree-lifecycle)
-- [Persistente Laufzeitartefakte](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/a972fa6ac59625ff0e06436615e6860af47f907b/docs/RUNTIME_REFERENCE.md#persistente-laufzeitartefakte)
-- [Retention Stufe 5b und deaktiviertes 5c-Fundament](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/a972fa6ac59625ff0e06436615e6860af47f907b/docs/RUNTIME_REFERENCE.md#retention-stufe-5b-und-deaktiviertes-5c-fundament)
-- [Workflowübergänge](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/a972fa6ac59625ff0e06436615e6860af47f907b/docs/RUNTIME_REFERENCE.md#workflow%C3%BCberg%C3%A4nge)
-- [Watch-Concurrency](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/a972fa6ac59625ff0e06436615e6860af47f907b/docs/RUNTIME_REFERENCE.md#watch-concurrency)
-- [Quellenbindung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/a972fa6ac59625ff0e06436615e6860af47f907b/docs/RUNTIME_REFERENCE.md#quellenbindung)
+- [Quellen- und Statusmodell](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/03461557df4b78cec1b86f6302396ed0a5cba675/docs/RUNTIME_REFERENCE.md#quellen--und-statusmodell)
+- [Runtime-Inventar](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/03461557df4b78cec1b86f6302396ed0a5cba675/docs/RUNTIME_REFERENCE.md#runtime-inventar)
+- [AC-Tags](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/03461557df4b78cec1b86f6302396ed0a5cba675/docs/RUNTIME_REFERENCE.md#ac-tags)
+- [Gates und ausgelieferte Profile](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/03461557df4b78cec1b86f6302396ed0a5cba675/docs/RUNTIME_REFERENCE.md#gates-und-ausgelieferte-profile)
+- [Schwellen und Gewichtungen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/03461557df4b78cec1b86f6302396ed0a5cba675/docs/RUNTIME_REFERENCE.md#schwellen-und-gewichtungen)
+- [Worktree-Lifecycle](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/03461557df4b78cec1b86f6302396ed0a5cba675/docs/RUNTIME_REFERENCE.md#worktree-lifecycle)
+- [Persistente Laufzeitartefakte](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/03461557df4b78cec1b86f6302396ed0a5cba675/docs/RUNTIME_REFERENCE.md#persistente-laufzeitartefakte)
+- [Retention Stufe 5b und deaktiviertes 5c-Fundament](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/03461557df4b78cec1b86f6302396ed0a5cba675/docs/RUNTIME_REFERENCE.md#retention-stufe-5b-und-deaktiviertes-5c-fundament)
+- [Workflowübergänge](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/03461557df4b78cec1b86f6302396ed0a5cba675/docs/RUNTIME_REFERENCE.md#workflow%C3%BCberg%C3%A4nge)
+- [Watch-Concurrency](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/03461557df4b78cec1b86f6302396ed0a5cba675/docs/RUNTIME_REFERENCE.md#watch-concurrency)
+- [Quellenbindung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/03461557df4b78cec1b86f6302396ed0a5cba675/docs/RUNTIME_REFERENCE.md#quellenbindung)
 
 ## Aussagegrenze
 
