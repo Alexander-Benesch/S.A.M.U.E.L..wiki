@@ -3,10 +3,10 @@
 
 > **Nicht autoritative Wiki-Projektion.** Code, ausgelieferte Konfiguration,
 > gebundene Resolver und aktive Quelldokumente bleiben maßgeblich.
-> Subject: `example-owner/S.A.M.U.E.L@e41ce383be5a6c97e9cdf89d5ab1e069777295d6` · Buildstand: `2026-10-08T11:44:17Z`
-> Dokumentvertrag: `sha256:eca7d3fa7dd0172fd831415ca055bd606169fbd18deaea8307afcb5f5cb132a2` · Quelldigest: `sha256:84f04c7f4be47b27dba4503f8a646e2af6e38bc54cfa752d76a41828f5d427d6`
+> Subject: `example-owner/S.A.M.U.E.L@7a03d34f6f2b21aefb533aef08ca00835c394bcc` · Buildstand: `2026-10-09T12:45:39Z`
+> Dokumentvertrag: `sha256:0e406ca5586bbbf5f899e0eeca559db71e97e9d6b289b6e878cf724a7a12be16` · Quelldigest: `sha256:f0c8c541dffc1e4ffb7959eb16bdf80df0f9ce4a52d7521a11146a3c669e73be`
 
-[Startseite](Home) · [Dokumentstatus](Document-Status) · [Quellenvertrag](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/e41ce383be5a6c97e9cdf89d5ab1e069777295d6/docs/capabilities/document-contract.json)
+[Startseite](Home) · [Dokumentstatus](Document-Status) · [Quellenvertrag](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/docs/capabilities/document-contract.json)
 
 ## Aufgabe dieser Seite
 
@@ -29,7 +29,7 @@ Pflegemodi: 87 manuell gepflegt, 3 deterministisch generiert. [Vollständiges In
 
 ## Kerninhalt
 
-> **Quellengebundener Abschnitt:** [`README.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/e41ce383be5a6c97e9cdf89d5ab1e069777295d6/README.md#wofuer-samuel-da-ist) · Runtime-Referenz · `wiki.home.product-purpose`
+> **Quellengebundener Abschnitt:** [`README.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/README.md#wofuer-samuel-da-ist) · Runtime-Referenz · `wiki.home.product-purpose`
 
 ### Wofuer S.A.M.U.E.L. da ist
 
@@ -53,7 +53,7 @@ deploymentabhängig.
 
 ---
 
-> **Quellengebundener Abschnitt:** [`MANIFESTO.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/e41ce383be5a6c97e9cdf89d5ab1e069777295d6/MANIFESTO.md#unsere-these) · Zielarchitektur · `wiki.home.manifesto-thesis`
+> **Quellengebundener Abschnitt:** [`MANIFESTO.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/MANIFESTO.md#unsere-these) · Zielarchitektur · `wiki.home.manifesto-thesis`
 
 ### Unsere These
 
@@ -107,11 +107,11 @@ auswertet und welche Grenzen tatsächlich technisch durchgesetzt werden.
 | Ports | 31 |
 | Slices | 31 |
 | Adapter-Gruppen | 13 |
-| Core-Module | 42 |
+| Core-Module | 44 |
 
-Fact-Digest: `sha256:0c5403698dd8c2887e2c57359efdcaaae7a5ad122015bcf5629e4943df271cf1`
+Fact-Digest: `sha256:a71951c39898938ec757dfc5fcc13d61a723f23afbc7ec7911d87cbb46c7f6ee`
 
-> **Quellengebundener Abschnitt:** [`technische Beschreibungen/README.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/e41ce383be5a6c97e9cdf89d5ab1e069777295d6/technische%20Beschreibungen/README.md#pipeline-%C3%BCbersicht) · Runtime-Referenz · `wiki.home.system-flow`
+> **Quellengebundener Abschnitt:** [`technische Beschreibungen/README.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/technische%20Beschreibungen/README.md#pipeline-%C3%BCbersicht) · Runtime-Referenz · `wiki.home.system-flow`
 
 ### Pipeline-Übersicht
 
@@ -159,8 +159,8 @@ das Bus-System verkettet sind:
 │   → G1 Repository/Base/Head/Contract/Policy binden          │
 │   → G2 vollständigen Commit-Diff ermitteln                  │
 │   → G4 Required-Preflight ohne Candidate-Prozess            │
+│   → G5 externe statische Preflight-Gates                    │
 │   → G4b Acceptance-Verifikation + nachgelagerte Gates       │
-│   → G5 External-Gate-Plugins                                │
 │   → G6 scm.create_pr()                                      │
 │                                                             │
 │  Details: pipeline_pr_gates.md                              │
@@ -222,53 +222,53 @@ Resume-Ereignissen unabhängig.
 
 ### S.A.M.U.E.L. Manifest
 
-- **Quelle:** [`MANIFESTO.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/e41ce383be5a6c97e9cdf89d5ab1e069777295d6/MANIFESTO.md)
+- **Quelle:** [`MANIFESTO.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/MANIFESTO.md)
 - **Klasse:** Zielarchitektur
 - **Pflegemodus:** manuell gepflegt
 - **Rolle:** primäre Quelle dieser Wiki-Projektion; die Wiki-Seite ist nicht autoritativ
 
 **Inhaltsweg:**
 
-- [Unsere These](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/e41ce383be5a6c97e9cdf89d5ab1e069777295d6/MANIFESTO.md#unsere-these)
-- [Leitprinzipien](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/e41ce383be5a6c97e9cdf89d5ab1e069777295d6/MANIFESTO.md#leitprinzipien)
-- [Benötigte Ebenen austauschbarer Nicht-Core-Capabilities](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/e41ce383be5a6c97e9cdf89d5ab1e069777295d6/MANIFESTO.md#ben%C3%B6tigte-ebenen-austauschbarer-nicht-core-capabilities)
-- [Was heute existiert](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/e41ce383be5a6c97e9cdf89d5ab1e069777295d6/MANIFESTO.md#was-heute-existiert)
-- [Wohin das Projekt geht](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/e41ce383be5a6c97e9cdf89d5ab1e069777295d6/MANIFESTO.md#wohin-das-projekt-geht)
-- [Was wir bewusst nicht bauen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/e41ce383be5a6c97e9cdf89d5ab1e069777295d6/MANIFESTO.md#was-wir-bewusst-nicht-bauen)
-- [Mitarbeit und Diskussion](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/e41ce383be5a6c97e9cdf89d5ab1e069777295d6/MANIFESTO.md#mitarbeit-und-diskussion)
+- [Unsere These](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/MANIFESTO.md#unsere-these)
+- [Leitprinzipien](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/MANIFESTO.md#leitprinzipien)
+- [Benötigte Ebenen austauschbarer Nicht-Core-Capabilities](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/MANIFESTO.md#ben%C3%B6tigte-ebenen-austauschbarer-nicht-core-capabilities)
+- [Was heute existiert](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/MANIFESTO.md#was-heute-existiert)
+- [Wohin das Projekt geht](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/MANIFESTO.md#wohin-das-projekt-geht)
+- [Was wir bewusst nicht bauen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/MANIFESTO.md#was-wir-bewusst-nicht-bauen)
+- [Mitarbeit und Diskussion](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/MANIFESTO.md#mitarbeit-und-diskussion)
 
 ### S.A.M.U.E.L.
 
-- **Quelle:** [`README.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/e41ce383be5a6c97e9cdf89d5ab1e069777295d6/README.md)
+- **Quelle:** [`README.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/README.md)
 - **Klasse:** Runtime-Referenz
 - **Pflegemodus:** manuell gepflegt
 - **Rolle:** primäre Quelle dieser Wiki-Projektion; die Wiki-Seite ist nicht autoritativ
 
 **Inhaltsweg:**
 
-- [Wofuer S.A.M.U.E.L. da ist](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/e41ce383be5a6c97e9cdf89d5ab1e069777295d6/README.md#wofuer-samuel-da-ist)
-- [Wie ein Issue durch S.A.M.U.E.L. laeuft](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/e41ce383be5a6c97e9cdf89d5ab1e069777295d6/README.md#wie-ein-issue-durch-samuel-laeuft)
-- [Funktions-Uebersicht](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/e41ce383be5a6c97e9cdf89d5ab1e069777295d6/README.md#funktions-uebersicht)
-- [Schnellstart](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/e41ce383be5a6c97e9cdf89d5ab1e069777295d6/README.md#schnellstart)
-- [CLI in Kurzform](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/e41ce383be5a6c97e9cdf89d5ab1e069777295d6/README.md#cli-in-kurzform)
-- [Weitere Dokumentation](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/e41ce383be5a6c97e9cdf89d5ab1e069777295d6/README.md#weitere-dokumentation)
-- [Lizenz](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/e41ce383be5a6c97e9cdf89d5ab1e069777295d6/README.md#lizenz)
+- [Wofuer S.A.M.U.E.L. da ist](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/README.md#wofuer-samuel-da-ist)
+- [Wie ein Issue durch S.A.M.U.E.L. laeuft](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/README.md#wie-ein-issue-durch-samuel-laeuft)
+- [Funktions-Uebersicht](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/README.md#funktions-uebersicht)
+- [Schnellstart](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/README.md#schnellstart)
+- [CLI in Kurzform](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/README.md#cli-in-kurzform)
+- [Weitere Dokumentation](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/README.md#weitere-dokumentation)
+- [Lizenz](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/README.md#lizenz)
 
 ### Contributing to S.A.M.U.E.L.
 
-- **Quelle:** [`CONTRIBUTING.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/e41ce383be5a6c97e9cdf89d5ab1e069777295d6/CONTRIBUTING.md)
+- **Quelle:** [`CONTRIBUTING.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/CONTRIBUTING.md)
 - **Klasse:** Betrieb
 - **Pflegemodus:** manuell gepflegt
 - **Rolle:** primäre Quelle dieser Wiki-Projektion; die Wiki-Seite ist nicht autoritativ
 
 **Inhaltsweg:**
 
-- [Setup](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/e41ce383be5a6c97e9cdf89d5ab1e069777295d6/CONTRIBUTING.md#setup)
-- [Development Workflow](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/e41ce383be5a6c97e9cdf89d5ab1e069777295d6/CONTRIBUTING.md#development-workflow)
-- [Versioning and releases](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/e41ce383be5a6c97e9cdf89d5ab1e069777295d6/CONTRIBUTING.md#versioning-and-releases)
-- [Architecture Rules](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/e41ce383be5a6c97e9cdf89d5ab1e069777295d6/CONTRIBUTING.md#architecture-rules)
-- [Code Style](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/e41ce383be5a6c97e9cdf89d5ab1e069777295d6/CONTRIBUTING.md#code-style)
-- [Tests](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/e41ce383be5a6c97e9cdf89d5ab1e069777295d6/CONTRIBUTING.md#tests)
+- [Setup](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/CONTRIBUTING.md#setup)
+- [Development Workflow](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/CONTRIBUTING.md#development-workflow)
+- [Versioning and releases](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/CONTRIBUTING.md#versioning-and-releases)
+- [Architecture Rules](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/CONTRIBUTING.md#architecture-rules)
+- [Code Style](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/CONTRIBUTING.md#code-style)
+- [Tests](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/CONTRIBUTING.md#tests)
 
 ## Aussagegrenze
 
