@@ -3,10 +3,10 @@
 
 > **Nicht autoritative Wiki-Projektion.** Code, ausgelieferte Konfiguration,
 > gebundene Resolver und aktive Quelldokumente bleiben maßgeblich.
-> Subject: `example-owner/S.A.M.U.E.L@197a6b0e9ca76b73eb143d185f521a475301cacc` · Buildstand: `2026-10-12T09:41:55Z`
-> Dokumentvertrag: `sha256:d0bec1c4bab5409df28155135dddf49cccf9f050557dfa4fcb2735001060bff6` · Quelldigest: `sha256:7ab0e8f50519427b2a4998bd3ee7973313217acf33c8b1d0977577f3b90400bc`
+> Subject: `example-owner/S.A.M.U.E.L@524eaf6506553615a15af179d8229e5b03e942c7` · Buildstand: `2026-10-12T09:52:13Z`
+> Dokumentvertrag: `sha256:d7349e72d24209cb23db9d9ebe08f2a9337289ba94bcd525f95a27e5fa7a14b0` · Quelldigest: `sha256:3de10152538866a5625f7efbd8229da22982048df638e3f4e99ca888949dcccf`
 
-[Startseite](Home) · [Dokumentstatus](Document-Status) · [Quellenvertrag](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/capabilities/document-contract.json)
+[Startseite](Home) · [Dokumentstatus](Document-Status) · [Quellenvertrag](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/524eaf6506553615a15af179d8229e5b03e942c7/docs/capabilities/document-contract.json)
 
 ## Aufgabe dieser Seite
 
@@ -16,14 +16,14 @@ Schutzmechanismen, Trust Boundaries, Datenschutzbezug und ausdrücklich nicht zu
 
 ## Kerninhalt
 
-> **Quellengebundener Abschnitt:** [`SECURITY.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/SECURITY.md#security-measures-and-current-limits) · Betrieb · `wiki.security.measures-and-limits`
+> **Quellengebundener Abschnitt:** [`SECURITY.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/524eaf6506553615a15af179d8229e5b03e942c7/SECURITY.md#security-measures-and-current-limits) · Betrieb · `wiki.security.measures-and-limits`
 
 ### Security Measures and Current Limits
 
 S.A.M.U.E.L. separates registered mechanisms from demonstrated enforcement.
 The machine-readable source and generated human view are
-[`docs/capabilities/control-matrix.json`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/capabilities/control-matrix.json)
-and [`docs/CAPABILITY_MATRIX.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/CAPABILITY_MATRIX.md). The matrix is
+[`docs/capabilities/control-matrix.json`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/524eaf6506553615a15af179d8229e5b03e942c7/docs/capabilities/control-matrix.json)
+and [`docs/CAPABILITY_MATRIX.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/524eaf6506553615a15af179d8229e5b03e942c7/docs/CAPABILITY_MATRIX.md). The matrix is
 checked in CI against runtime registries, shipped profiles, workflow commands,
 proof references, active claims, and a digest of the audited sources.
 
@@ -151,9 +151,9 @@ Known security-relevant gaps:
 - New alpha installations use the latest published manifest-bound release.
   Installation, component verification, full functional qualification, process
   isolation and Golden-D0 are separate claims; their current evidence and
-  remaining scope are recorded in [CURRENT_PRODUCT_STATUS](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/status/CURRENT_PRODUCT_STATUS.md).
+  remaining scope are recorded in [CURRENT_PRODUCT_STATUS](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/524eaf6506553615a15af179d8229e5b03e942c7/docs/status/CURRENT_PRODUCT_STATUS.md).
   Earlier a15 evidence is preserved as
-  [HISTORICAL / AUDIT_EVIDENCE](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/archive/A15_REFERENCE_EVIDENCE_2026-09-21.md).
+  [HISTORICAL / AUDIT_EVIDENCE](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/524eaf6506553615a15af179d8229e5b03e942c7/docs/archive/A15_REFERENCE_EVIDENCE_2026-09-21.md).
 
 - Built-in secret detection is a bounded baseline: high-confidence assignment,
   bearer, GitHub/API-key and PEM signatures block; JWT shape and AWS access-key
@@ -237,7 +237,7 @@ Known security-relevant gaps:
   protected, while every other installation must configure and revalidate the
   same rule before making the merge-path claim.
 
-> **Quellengebundener Abschnitt:** [`docs/COMPLIANCE_FRAMEWORK_MAPPINGS.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/COMPLIANCE_FRAMEWORK_MAPPINGS.md#implementierter-umfang) · Betrieb · `wiki.security.framework-mappings`
+> **Quellengebundener Abschnitt:** [`docs/COMPLIANCE_FRAMEWORK_MAPPINGS.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/524eaf6506553615a15af179d8229e5b03e942c7/docs/COMPLIANCE_FRAMEWORK_MAPPINGS.md#implementierter-umfang) · Betrieb · `wiki.security.framework-mappings`
 
 ### Implementierter Umfang
 
@@ -269,68 +269,68 @@ weiterhin unabhängig von dieser beschreibenden Framework-Schicht.
 
 ### Security Policy
 
-- **Quelle:** [`SECURITY.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/SECURITY.md)
+- **Quelle:** [`SECURITY.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/524eaf6506553615a15af179d8229e5b03e942c7/SECURITY.md)
 - **Klasse:** Betrieb
 - **Pflegemodus:** manuell gepflegt
 - **Rolle:** primäre Quelle dieser Wiki-Projektion; die Wiki-Seite ist nicht autoritativ
 
 **Inhaltsweg:**
 
-- [Supported Versions](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/SECURITY.md#supported-versions)
-- [Reporting a Vulnerability](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/SECURITY.md#reporting-a-vulnerability)
-- [Security Measures and Current Limits](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/SECURITY.md#security-measures-and-current-limits)
+- [Supported Versions](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/524eaf6506553615a15af179d8229e5b03e942c7/SECURITY.md#supported-versions)
+- [Reporting a Vulnerability](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/524eaf6506553615a15af179d8229e5b03e942c7/SECURITY.md#reporting-a-vulnerability)
+- [Security Measures and Current Limits](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/524eaf6506553615a15af179d8229e5b03e942c7/SECURITY.md#security-measures-and-current-limits)
 
 ### S.A.M.U.E.L. — EU AI Act Compliance
 
-- **Quelle:** [`docs/AI_ACT_COMPLIANCE.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/AI_ACT_COMPLIANCE.md)
+- **Quelle:** [`docs/AI_ACT_COMPLIANCE.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/524eaf6506553615a15af179d8229e5b03e942c7/docs/AI_ACT_COMPLIANCE.md)
 - **Klasse:** Betrieb
 - **Pflegemodus:** manuell gepflegt
 - **Rolle:** primäre Quelle dieser Wiki-Projektion; die Wiki-Seite ist nicht autoritativ
 
 **Inhaltsweg:**
 
-- [1. Risikoklassifikation (Art. 6)](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/AI_ACT_COMPLIANCE.md#1-risikoklassifikation-art-6)
-- [2. Technische Transparenzunterstützung (Art. 50)](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/AI_ACT_COMPLIANCE.md#2-technische-transparenzunterst%C3%BCtzung-art-50)
-- [3. High-Risk-Standards — im Self-Mode freiwillig, im Hochrisiko-Deployment Pflicht](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/AI_ACT_COMPLIANCE.md#3-high-risk-standards--im-self-mode-freiwillig-im-hochrisiko-deployment-pflicht)
-- [4. DSGVO-Querverweis (kein AI-Act, separate Schiene)](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/AI_ACT_COMPLIANCE.md#4-dsgvo-querverweis-kein-ai-act-separate-schiene)
-- [5. Migrations-Notiz](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/AI_ACT_COMPLIANCE.md#5-migrations-notiz)
+- [1. Risikoklassifikation (Art. 6)](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/524eaf6506553615a15af179d8229e5b03e942c7/docs/AI_ACT_COMPLIANCE.md#1-risikoklassifikation-art-6)
+- [2. Technische Transparenzunterstützung (Art. 50)](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/524eaf6506553615a15af179d8229e5b03e942c7/docs/AI_ACT_COMPLIANCE.md#2-technische-transparenzunterst%C3%BCtzung-art-50)
+- [3. High-Risk-Standards — im Self-Mode freiwillig, im Hochrisiko-Deployment Pflicht](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/524eaf6506553615a15af179d8229e5b03e942c7/docs/AI_ACT_COMPLIANCE.md#3-high-risk-standards--im-self-mode-freiwillig-im-hochrisiko-deployment-pflicht)
+- [4. DSGVO-Querverweis (kein AI-Act, separate Schiene)](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/524eaf6506553615a15af179d8229e5b03e942c7/docs/AI_ACT_COMPLIANCE.md#4-dsgvo-querverweis-kein-ai-act-separate-schiene)
+- [5. Migrations-Notiz](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/524eaf6506553615a15af179d8229e5b03e942c7/docs/AI_ACT_COMPLIANCE.md#5-migrations-notiz)
 
 ### S.A.M.U.E.L. — Technische Dokumentation (EU AI Act)
 
-- **Quelle:** [`docs/AI_ACT_TECHNICAL_DOC.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/AI_ACT_TECHNICAL_DOC.md)
+- **Quelle:** [`docs/AI_ACT_TECHNICAL_DOC.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/524eaf6506553615a15af179d8229e5b03e942c7/docs/AI_ACT_TECHNICAL_DOC.md)
 - **Klasse:** Runtime-Referenz
 - **Pflegemodus:** manuell gepflegt
 - **Rolle:** primäre Quelle dieser Wiki-Projektion; die Wiki-Seite ist nicht autoritativ
 
 **Inhaltsweg:**
 
-- [1. Allgemeine Beschreibung (Annex IV Nr. 1)](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/AI_ACT_TECHNICAL_DOC.md#1-allgemeine-beschreibung-annex-iv-nr-1)
-- [2. Architektur (Annex IV Nr. 2)](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/AI_ACT_TECHNICAL_DOC.md#2-architektur-annex-iv-nr-2)
-- [3. Datenfluesse (Annex IV Nr. 3)](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/AI_ACT_TECHNICAL_DOC.md#3-datenfluesse-annex-iv-nr-3)
-- [4. Risikomanagement (Annex IV Nr. 4)](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/AI_ACT_TECHNICAL_DOC.md#4-risikomanagement-annex-iv-nr-4)
-- [5. Monitoring und Logging (Annex IV Nr. 5)](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/AI_ACT_TECHNICAL_DOC.md#5-monitoring-und-logging-annex-iv-nr-5)
-- [6. Aenderungsprotokoll](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/AI_ACT_TECHNICAL_DOC.md#6-aenderungsprotokoll)
+- [1. Allgemeine Beschreibung (Annex IV Nr. 1)](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/524eaf6506553615a15af179d8229e5b03e942c7/docs/AI_ACT_TECHNICAL_DOC.md#1-allgemeine-beschreibung-annex-iv-nr-1)
+- [2. Architektur (Annex IV Nr. 2)](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/524eaf6506553615a15af179d8229e5b03e942c7/docs/AI_ACT_TECHNICAL_DOC.md#2-architektur-annex-iv-nr-2)
+- [3. Datenfluesse (Annex IV Nr. 3)](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/524eaf6506553615a15af179d8229e5b03e942c7/docs/AI_ACT_TECHNICAL_DOC.md#3-datenfluesse-annex-iv-nr-3)
+- [4. Risikomanagement (Annex IV Nr. 4)](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/524eaf6506553615a15af179d8229e5b03e942c7/docs/AI_ACT_TECHNICAL_DOC.md#4-risikomanagement-annex-iv-nr-4)
+- [5. Monitoring und Logging (Annex IV Nr. 5)](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/524eaf6506553615a15af179d8229e5b03e942c7/docs/AI_ACT_TECHNICAL_DOC.md#5-monitoring-und-logging-annex-iv-nr-5)
+- [6. Aenderungsprotokoll](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/524eaf6506553615a15af179d8229e5b03e942c7/docs/AI_ACT_TECHNICAL_DOC.md#6-aenderungsprotokoll)
 
 ### Verzeichnis der Verarbeitungstaetigkeiten (VVT)
 
-- **Quelle:** [`docs/DSGVO_VVT.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/DSGVO_VVT.md)
+- **Quelle:** [`docs/DSGVO_VVT.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/524eaf6506553615a15af179d8229e5b03e942c7/docs/DSGVO_VVT.md)
 - **Klasse:** Betrieb
 - **Pflegemodus:** manuell gepflegt
 - **Rolle:** primäre Quelle dieser Wiki-Projektion; die Wiki-Seite ist nicht autoritativ
 
 **Inhaltsweg:**
 
-- [1. Verarbeitungstaetigkeit: Issue-Analyse und Planungserstellung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/DSGVO_VVT.md#1-verarbeitungstaetigkeit-issue-analyse-und-planungserstellung)
-- [2. Verarbeitungstaetigkeit: Code-Generierung via LLM](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/DSGVO_VVT.md#2-verarbeitungstaetigkeit-code-generierung-via-llm)
-- [3. Verarbeitungstaetigkeit: Audit-Trail](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/DSGVO_VVT.md#3-verarbeitungstaetigkeit-audit-trail)
-- [4. Verarbeitungstaetigkeit: Dashboard und Metriken](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/DSGVO_VVT.md#4-verarbeitungstaetigkeit-dashboard-und-metriken)
-- [5. Technische und organisatorische Massnahmen (TOMs)](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/DSGVO_VVT.md#5-technische-und-organisatorische-massnahmen-toms)
-- [6. Drittland-Transfer nach Provider](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/DSGVO_VVT.md#6-drittland-transfer-nach-provider)
-- [7. DPA-Anforderungen pro Provider](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/DSGVO_VVT.md#7-dpa-anforderungen-pro-provider)
+- [1. Verarbeitungstaetigkeit: Issue-Analyse und Planungserstellung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/524eaf6506553615a15af179d8229e5b03e942c7/docs/DSGVO_VVT.md#1-verarbeitungstaetigkeit-issue-analyse-und-planungserstellung)
+- [2. Verarbeitungstaetigkeit: Code-Generierung via LLM](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/524eaf6506553615a15af179d8229e5b03e942c7/docs/DSGVO_VVT.md#2-verarbeitungstaetigkeit-code-generierung-via-llm)
+- [3. Verarbeitungstaetigkeit: Audit-Trail](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/524eaf6506553615a15af179d8229e5b03e942c7/docs/DSGVO_VVT.md#3-verarbeitungstaetigkeit-audit-trail)
+- [4. Verarbeitungstaetigkeit: Dashboard und Metriken](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/524eaf6506553615a15af179d8229e5b03e942c7/docs/DSGVO_VVT.md#4-verarbeitungstaetigkeit-dashboard-und-metriken)
+- [5. Technische und organisatorische Massnahmen (TOMs)](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/524eaf6506553615a15af179d8229e5b03e942c7/docs/DSGVO_VVT.md#5-technische-und-organisatorische-massnahmen-toms)
+- [6. Drittland-Transfer nach Provider](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/524eaf6506553615a15af179d8229e5b03e942c7/docs/DSGVO_VVT.md#6-drittland-transfer-nach-provider)
+- [7. DPA-Anforderungen pro Provider](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/524eaf6506553615a15af179d8229e5b03e942c7/docs/DSGVO_VVT.md#7-dpa-anforderungen-pro-provider)
 
 ### Audit and Analysis Index
 
-- **Quelle:** [`docs/audits/INDEX.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/audits/INDEX.md)
+- **Quelle:** [`docs/audits/INDEX.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/524eaf6506553615a15af179d8229e5b03e942c7/docs/audits/INDEX.md)
 - **Klasse:** Historie
 - **Pflegemodus:** manuell gepflegt
 - **Rolle:** primäre Quelle dieser Wiki-Projektion; die Wiki-Seite ist nicht autoritativ
@@ -341,41 +341,41 @@ weiterhin unabhängig von dieser beschreibenden Framework-Schicht.
 
 ### Drift History and Lessons
 
-- **Quelle:** [`docs/governance/DRIFT_HISTORY_AND_LESSONS.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/governance/DRIFT_HISTORY_AND_LESSONS.md)
+- **Quelle:** [`docs/governance/DRIFT_HISTORY_AND_LESSONS.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/524eaf6506553615a15af179d8229e5b03e942c7/docs/governance/DRIFT_HISTORY_AND_LESSONS.md)
 - **Klasse:** Historie
 - **Pflegemodus:** manuell gepflegt
 - **Rolle:** primäre Quelle dieser Wiki-Projektion; die Wiki-Seite ist nicht autoritativ
 
 **Inhaltsweg:**
 
-- [Bereits gefunden und spaeter erneut gemacht](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/governance/DRIFT_HISTORY_AND_LESSONS.md#bereits-gefunden-und-spaeter-erneut-gemacht)
-- [Verbindliche Vor-Run-Pruefung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/governance/DRIFT_HISTORY_AND_LESSONS.md#verbindliche-vor-run-pruefung)
+- [Bereits gefunden und spaeter erneut gemacht](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/524eaf6506553615a15af179d8229e5b03e942c7/docs/governance/DRIFT_HISTORY_AND_LESSONS.md#bereits-gefunden-und-spaeter-erneut-gemacht)
+- [Verbindliche Vor-Run-Pruefung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/524eaf6506553615a15af179d8229e5b03e942c7/docs/governance/DRIFT_HISTORY_AND_LESSONS.md#verbindliche-vor-run-pruefung)
 
 ### Process Deviations and Shortcuts
 
-- **Quelle:** [`docs/governance/PROCESS_DEVIATIONS_AND_SHORTCUTS.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/governance/PROCESS_DEVIATIONS_AND_SHORTCUTS.md)
+- **Quelle:** [`docs/governance/PROCESS_DEVIATIONS_AND_SHORTCUTS.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/524eaf6506553615a15af179d8229e5b03e942c7/docs/governance/PROCESS_DEVIATIONS_AND_SHORTCUTS.md)
 - **Klasse:** Historie
 - **Pflegemodus:** manuell gepflegt
 - **Rolle:** primäre Quelle dieser Wiki-Projektion; die Wiki-Seite ist nicht autoritativ
 
 **Inhaltsweg:**
 
-- [Datierte Befunde und tragende Regel](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/governance/PROCESS_DEVIATIONS_AND_SHORTCUTS.md#datierte-befunde-und-tragende-regel)
+- [Datierte Befunde und tragende Regel](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/524eaf6506553615a15af179d8229e5b03e942c7/docs/governance/PROCESS_DEVIATIONS_AND_SHORTCUTS.md#datierte-befunde-und-tragende-regel)
 
 ### Compliance-Framework-Mappings und CRA
 
-- **Quelle:** [`docs/COMPLIANCE_FRAMEWORK_MAPPINGS.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/COMPLIANCE_FRAMEWORK_MAPPINGS.md)
+- **Quelle:** [`docs/COMPLIANCE_FRAMEWORK_MAPPINGS.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/524eaf6506553615a15af179d8229e5b03e942c7/docs/COMPLIANCE_FRAMEWORK_MAPPINGS.md)
 - **Klasse:** Betrieb
 - **Pflegemodus:** manuell gepflegt
 - **Rolle:** primäre Quelle dieser Wiki-Projektion; die Wiki-Seite ist nicht autoritativ
 
 **Inhaltsweg:**
 
-- [Implementierter Umfang](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/COMPLIANCE_FRAMEWORK_MAPPINGS.md#implementierter-umfang)
-- [Definition und Verwendung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/COMPLIANCE_FRAMEWORK_MAPPINGS.md#definition-und-verwendung)
-- [CRA-Bezug und Grenzen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/COMPLIANCE_FRAMEWORK_MAPPINGS.md#cra-bezug-und-grenzen)
-- [Architekturprüfung A–D](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/COMPLIANCE_FRAMEWORK_MAPPINGS.md#architekturpr%C3%BCfung-ad)
-- [Nachweise und offener Vollscope von #873](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/COMPLIANCE_FRAMEWORK_MAPPINGS.md#nachweise-und-offener-vollscope-von-873)
+- [Implementierter Umfang](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/524eaf6506553615a15af179d8229e5b03e942c7/docs/COMPLIANCE_FRAMEWORK_MAPPINGS.md#implementierter-umfang)
+- [Definition und Verwendung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/524eaf6506553615a15af179d8229e5b03e942c7/docs/COMPLIANCE_FRAMEWORK_MAPPINGS.md#definition-und-verwendung)
+- [CRA-Bezug und Grenzen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/524eaf6506553615a15af179d8229e5b03e942c7/docs/COMPLIANCE_FRAMEWORK_MAPPINGS.md#cra-bezug-und-grenzen)
+- [Architekturprüfung A–D](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/524eaf6506553615a15af179d8229e5b03e942c7/docs/COMPLIANCE_FRAMEWORK_MAPPINGS.md#architekturpr%C3%BCfung-ad)
+- [Nachweise und offener Vollscope von #873](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/524eaf6506553615a15af179d8229e5b03e942c7/docs/COMPLIANCE_FRAMEWORK_MAPPINGS.md#nachweise-und-offener-vollscope-von-873)
 
 ## Aussagegrenze
 
