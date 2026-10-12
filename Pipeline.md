@@ -3,10 +3,10 @@
 
 > **Nicht autoritative Wiki-Projektion.** Code, ausgelieferte Konfiguration,
 > gebundene Resolver und aktive Quelldokumente bleiben maßgeblich.
-> Subject: `example-owner/S.A.M.U.E.L@7a03d34f6f2b21aefb533aef08ca00835c394bcc` · Buildstand: `2026-10-09T12:45:39Z`
-> Dokumentvertrag: `sha256:0e406ca5586bbbf5f899e0eeca559db71e97e9d6b289b6e878cf724a7a12be16` · Quelldigest: `sha256:f0c8c541dffc1e4ffb7959eb16bdf80df0f9ce4a52d7521a11146a3c669e73be`
+> Subject: `example-owner/S.A.M.U.E.L@197a6b0e9ca76b73eb143d185f521a475301cacc` · Buildstand: `2026-10-12T09:41:55Z`
+> Dokumentvertrag: `sha256:d0bec1c4bab5409df28155135dddf49cccf9f050557dfa4fcb2735001060bff6` · Quelldigest: `sha256:7ab0e8f50519427b2a4998bd3ee7973313217acf33c8b1d0977577f3b90400bc`
 
-[Startseite](Home) · [Dokumentstatus](Document-Status) · [Quellenvertrag](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/docs/capabilities/document-contract.json)
+[Startseite](Home) · [Dokumentstatus](Document-Status) · [Quellenvertrag](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/capabilities/document-contract.json)
 
 ## Aufgabe dieser Seite
 
@@ -16,12 +16,13 @@ Planungs-, Implementierungs-, Gate-, Evaluation- und Healingpfade in ihrer reale
 
 ## Kerninhalt
 
-> **Quellengebundener Abschnitt:** [`technische Beschreibungen/README.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/technische%20Beschreibungen/README.md#pipeline-%C3%BCbersicht) · Runtime-Referenz · `wiki.pipeline.end-to-end-flow`
+> **Quellengebundener Abschnitt:** [`technische Beschreibungen/README.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/README.md#pipeline-%C3%BCbersicht) · Runtime-Referenz · `wiki.pipeline.end-to-end-flow`
 
 ### Pipeline-Übersicht
 
-Der vollständige E2E-Flow von Issue bis PR besteht aus 4 Pipelines, die über
-das Bus-System verkettet sind:
+Der hier beschriebene Referenzpfad von Issue bis PR verbindet vier Pipelines
+über den Bus. Externe Candidateübergabe und advisory Evidencebewertung haben
+eigene unten beschriebene Grenzen:
 
 ```
 ┌─────────────────────────────────────────────────────────────┐
@@ -39,7 +40,7 @@ das Bus-System verkettet sind:
 │                                                             │
 │  Details: pipeline_planning.md                              │
 └────────────────────┬────────────────────────────────────────┘
-                     │  PlanValidated Event
+                     │  PlanApproved / policygebunden PlanValidated
                      ▼
 ┌─────────────────────────────────────────────────────────────┐
 │  PIPELINE 2:  IMPLEMENTATION (Context-Building)             │
@@ -58,7 +59,7 @@ das Bus-System verkettet sind:
                      │  CodeGenerated Event
                      ▼
 ┌─────────────────────────────────────────────────────────────┐
-│  PIPELINE 3:  PR-GATES (einzige Freigabeautorität)          │
+│  PIPELINE 3:  PR-GATES (PR-Erzeugung)                       │
 │                                                             │
 │  CreatePRCommand                                            │
 │   → G1 Repository/Base/Head/Contract/Policy binden          │
@@ -117,7 +118,7 @@ Zulassung aus der Correlation-ID.
 Details der Finalisierung stehen in K16 und G6; Score und Healing bleiben von
 Resume-Ereignissen unabhängig.
 
-> **Quellengebundener Abschnitt:** [`technische Beschreibungen/README.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/technische%20Beschreibungen/README.md#end-to-end-ablauf-authority-und-sichtbarkeit) · Runtime-Referenz · `wiki.pipeline.authority-flow`
+> **Quellengebundener Abschnitt:** [`technische Beschreibungen/README.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/README.md#end-to-end-ablauf-authority-und-sichtbarkeit) · Runtime-Referenz · `wiki.pipeline.authority-flow`
 
 ### End-to-End-Ablauf, Authority und Sichtbarkeit
 
@@ -136,13 +137,44 @@ ein Dashboard, LLM-Score oder Prompt ist nie Freigabeautorität.
 | Stufe | Eingaben und tatsächlich eingesetzte Werkzeuge | Authority und Fehlersemantik | Evidence und Sichtbarkeit |
 |---|---|---|---|
 | Intake | SCM-Issue, Labels, CLI/REST/Watch; `IVersionControl` und Workflow-Konfiguration | Readiness-/Workflow-Regel entscheidet, ob `IssueReady` entsteht. Fehlende SCM-Konfiguration oder nicht passendes Issue blockiert/überspringt den Dispatch. | Issue/Labels, `IssueReady`, Audit und Run-Projektion; Watch-Exitcode bildet den terminalen Ausgang ab. |
-| Planning | Issue-Text plus Repository, Base-Ref und vollständige SCM-Base-SHA; relevante Dateien, Skeleton und begrenzte Keyword-Suche werden bei jedem Command frisch im detached Base-Worktree gebaut, Architektur-Constraints und TEST-Runner-Policy stammen aus der Control Plane | Vor dem ersten LLM-Call bindet eine persistente Tokenzulassung Repository, Issue, Invocation, Source und Policy. Ein deterministischer Readiness-Check erkennt nur leere/ungültige Quellen, explizite Lücken und beweisbare Widersprüche. Bei Klärungsbedarf persistiert er höchstens zwei revisionsgebundene Runden mit je drei Fragen und expliziter endlicher Operatorfrist; Timeout, doppelte/späte/editierte Antwort oder Source-Drift blockieren ohne partiellen Contract. Nur ein ausdrückliches `samuel run` autorisiert nach terminalem Zustand eine neue Serie. Jeder physische Retry/Fallback reserviert atomar vor Sendung; unbekannte Usage hält den Bound. SCM-Auflösung und Snapshot-Materialisierung sowie Contract-Parser, Struktur-/Pre-Check-/Scope-Regeln blockieren fail-closed; das LLM autorisiert weder Readiness, Quellstand noch Plan. Eine am Ausgabetokenlimit unvollständige Providerantwort blockiert vor `PlanCreated`; der Operatorhinweis verweist auf Budget und Modell-/Prompt-Eignung statt den Issue-Text pauschal als unscharf zu bewerten. Eine im Snapshot fehlende Datei gilt nur mit passendem strukturiertem Scope als geplante Neuanlage, während vorhandene und ungescopte Referenzen skeletonpflichtig bleiben. Bei gültigem Scope sind dessen FILE-Einträge Mutationsauthority; Prosa-, Negativ- und TEST-Referenzen erweitern sie nicht. TEST-Readiness löst `test_cmd` vor Projektmarker auf und prüft Toolchain sowie bekannte Selektorgrammar ohne Ausführung. Der Planprompt erhält nur die daraus abgeleitete Selektorform und nie den Runnerbefehl. Ein formaler oder Readiness-Erstfehler darf genau den mit dem Pre-Check geteilten einzigen Retry verbrauchen. Precheck-Retries erhalten die konkreten fehlgeschlagenen Dimensionen und Validator-Warnungen; die tatsächliche Retry-Antwort wird nur bei unverändertem Source-/Scope-Contract, ohne Einzelregress und nach behobener Blocking-Dimension übernommen. Ein vorhandener autoritativer Plan blockiert einen impliziten Replan; nur `replan --reason` widerruft ihn und eine vorhandene Freigabe, bevor der Grund als abgegrenztes Feedback genau den Ersatzplan erreicht. Dieses Feedback erweitert weder Scope noch Authority. Standard, Watch, Chat und Self benötigen anschließend eine gebundene menschliche Planfreigabe. Die Freigabe wird als create-only Authority-Record an Plan, Contract, SCM-Quelle und vorhandenen Source Snapshot gebunden; spätere Statuslabels projizieren nur den Workflow. Autonomous, Night und Patch bleiben nur für klare Issues automatisch; ein Plan mit Klärungsbasis wartet auch dort auf `PlanApproved`. | `WorkflowBudgetAdmitted`, `LLMBudgetAttemptReserved/-Settled/-Blocked`, `ClarificationRequested/Waiting/Accepted/Superseded`, `PlanContextLoaded.source_snapshot`, `PlanCreated`, `PlanPreCheckCompleted`, höchstens ein `PlanRetry`, `PlanRetryEvaluated`, `PlanValidated`, `PlanPosted`, `TokenLimitHit`, `PlanBlocked`, `WorkflowAborted`, `PlanReplanRejected`, `PlanRevoked`; `plan_approval.v1`; source- und Plan-Kommentar-gebundener Contract im Issue. |
+| Planning | Issue-Text plus Repository, Base-Ref und vollständige SCM-Base-SHA; relevante Dateien, Skeleton und begrenzte Keyword-Suche werden bei jedem Command frisch im detached Base-Worktree gebaut, Architektur-Constraints und TEST-Runner-Policy stammen aus der Control Plane | Vor dem ersten LLM-Call bindet eine persistente Tokenzulassung Repository, Issue, Invocation, Source und Policy. Ein deterministischer Readiness-Check erkennt nur leere/ungültige Quellen, explizite Lücken und beweisbare Widersprüche. Bei Klärungsbedarf persistiert er höchstens zwei revisionsgebundene Runden mit je drei Fragen und expliziter endlicher Operatorfrist; Timeout, doppelte/späte/editierte Antwort oder Source-Drift blockieren ohne partiellen Contract. Nur ein ausdrückliches `samuel run` autorisiert nach terminalem Zustand eine neue Serie. Jeder physische Retry/Fallback reserviert atomar vor Sendung; unbekannte Usage hält den Bound. SCM-Auflösung und Snapshot-Materialisierung sowie Contract-Parser, Struktur-/Pre-Check-/Scope-Regeln blockieren fail-closed; das LLM autorisiert weder Readiness, Quellstand noch Plan. Eine am Ausgabetokenlimit unvollständige Providerantwort blockiert vor `PlanCreated`; der Operatorhinweis verweist auf Budget und Modell-/Prompt-Eignung statt den Issue-Text pauschal als unscharf zu bewerten. Eine im Snapshot fehlende Datei gilt nur mit passendem strukturiertem Scope als geplante Neuanlage, während vorhandene und ungescopte Referenzen skeletonpflichtig bleiben. Bei gültigem Scope sind dessen FILE-Einträge Mutationsauthority; Prosa-, Negativ- und TEST-Referenzen erweitern sie nicht. TEST-Readiness löst `test_cmd` vor Projektmarker auf und prüft Toolchain sowie bekannte Selektorgrammar ohne Ausführung. Der Planprompt erhält nur die daraus abgeleitete Selektorform und nie den Runnerbefehl. Ein formaler oder Readiness-Erstfehler darf genau den mit dem Pre-Check geteilten einzigen Retry verbrauchen. Precheck-Retries erhalten die konkreten fehlgeschlagenen Dimensionen und Validator-Warnungen; die tatsächliche Retry-Antwort wird nur bei unverändertem Source-/Scope-Contract, ohne Einzelregress und nach behobener Blocking-Dimension übernommen. Ein vorhandener autoritativer Plan blockiert einen impliziten Replan; nur `replan --reason` widerruft ihn und eine vorhandene Freigabe, bevor der Grund als abgegrenztes Feedback genau den Ersatzplan erreicht. Dieses Feedback erweitert weder Scope noch Authority. Für Ersatzpläne gilt R25 mit neuer menschlicher Freigabe; die unten beschriebene Implementierungsgrenze ist keine Ausnahme von dieser Regel. Beim regulären Erstplan benötigen Standard, Watch, Chat und Self eine gebundene menschliche Planfreigabe. Die Freigabe wird als create-only Authority-Record an Plan, Contract, SCM-Quelle und vorhandenen Source Snapshot gebunden; spätere Statuslabels projizieren nur den Workflow. Autonomous, Night und Patch bleiben nur für klare Issues automatisch; ein Plan mit Klärungsbasis wartet auch dort auf `PlanApproved`. | `WorkflowBudgetAdmitted`, `LLMBudgetAttemptReserved/-Settled/-Blocked`, `ClarificationRequested/Waiting/Accepted/Superseded`, `PlanContextLoaded.source_snapshot`, `PlanCreated`, `PlanPreCheckCompleted`, höchstens ein `PlanRetry`, `PlanRetryEvaluated`, `PlanValidated`, `PlanPosted`, `TokenLimitHit`, `PlanBlocked`, `WorkflowAborted`, `PlanReplanRejected`, `PlanRevoked`; `plan_approval.v1`; source- und Plan-Kommentar-gebundener Contract im Issue. |
 | Implementation | Freigegebener/validierter Plan samt PlanningSourceSnapshot und exakter Workflow-Budgetzulassung, Run-Worktree auf derselben Base-SHA, `build_full_context`, Context-Validator, LLM-Adapter, Patch-Parser und Workspace-Transaktion | Repository-, Issue-, Plan-Kommentar-, Budget- oder Base-Drift blockiert vor LLM beziehungsweise nochmals vor Commit-Wirkung. Context-Validator, Patchziel-Policy und atomarer Loop blockieren vor Candidate; das Modell kann weder Branch noch Erfolg autorisieren. | LLM-/Token- und Budgetattempt-Metadaten, `TokenLimitHit`, `LLMBudgetBlocked`, `WorkflowBlocked` oder `CodeGenerated`; Audit, Issue-/Run-Projektion und Dashboard. |
 | Subject/Preflight | Repository, vollständige Base-/Head-SHA, Contract- und Policy-Digest; SCM-Vergleich und Gates 7b/7/8/9/13a/13b | Subject-Aufbau ist fail-closed. Ein **required** Preflight-Gate ohne PASS stoppt Candidate-Prozesse; restliche Gates werden `skipped_precondition`. | `GateEvaluationUnavailable` bei fehlendem Subject, sonst kriteriumsweise Gate-Evidence und `GateFailedEvent`; Audit/Dashboard/Reviewer-Briefing. |
 | Acceptance und Rest-Gates | Bei deaktiviertem Provider: detached Candidate-Worktree und lokaler AC-Verifier. Nach qualifiziertem atomarem Cutover: persistierter Verification Request und exakt gebundene Provider-Evidence. Dazu restliche interne und externe Gates | Nur das aktive Required-Gate-Profil entscheidet. Der Providerpfad bindet Plan/Approval, Subject, Policy, Run/Attempt, Workflow, Tool, Environment, Nonce/Freshness und Integrität; er prüft die aktuelle Authority vor Verwendung erneut. Trust-/Infrastrukturfehler sind nicht healbar und es gibt keinen automatischen lokalen Fallback. Die ausgelieferte Providerkonfiguration ist deaktiviert und unqualifiziert. Ein ausschließlich offenes MANUAL-Kriterium wartet mit gebundenem Checkpoint fail-closed; es erzeugt keinen terminalen Failure. | Lokal `ACVerified`/`ACFailed`/`ACManualPending`; providerseitig `ProviderVerificationRequested/Pending/Blocked`, danach genau ein gebundenes Gate-Ergebnis; PR-Body, Audit, Projektion und Dashboard. |
-| PR/Review/Merge | Positives Gate-Ergebnis, persistierter PR-Intent, SCM-PR-Revision, vollständiger Diff und Acceptance Contract | S.A.M.U.E.L. darf den PR nur für dasselbe Subject erstellen. Bei einem budgetgeschützten Wiedereintritt nach MANUAL-Pause werden die vorhandene Admission und die ursprüngliche Planfreigabe über Repository, Issue, aktiven Planvertrag und Plan-Kommentar aus Authority-State zurückgebunden; `manual_pending` und Restart widerrufen sie nicht; ein allein aus MANUAL-Pending stammendes `status:failed` wird nicht mehr projiziert. Der ursprüngliche Approvaltransport wird anhand seiner historischen SCM-Evidence revalidiert, ohne das aktuelle `status:approved`-Label zu verlangen. Fehlende, fremde, stale oder durch Replan widerrufene Authority blockiert vor PR und Provider, ohne neue Authority oder einen neuen Budgettopf anzulegen. Der strukturierte Review bindet `pass|block|indeterminate` samt Findings an Subject, Diff, Policy, Tool und Prompt und ersetzt keine menschliche Freigabe. Auto-Merge bleibt default-off und verlangt zusätzlich frische Approval-/Required-Evidence, erneuten Headvergleich, eine deploymentbezogen qualifizierte native Expected-Head-Bedingung sowie einen vor Wirkung persistierten reviewgebundenen Mergeintent. Unbekannte Ausgänge werden ohne zweiten Effekt reconciliert. | `PRCreated`, `ReviewCompleted`, `ReviewBlocked`, `PRCreationFailed`, `EvaluationSubjectInvalidated`, `MergeOutcomeUnknown`, optional `PRMerged`; SCM, Authority-State, Audit und Dashboard. |
+| PR/Review/Merge | Positives Gate-Ergebnis, persistierter PR-Intent, SCM-PR-Revision, vollständiger Diff und Acceptance Contract | S.A.M.U.E.L. darf den PR nur für dasselbe Subject erstellen. Bei einem budgetgeschützten Wiedereintritt nach MANUAL-Pause werden die vorhandene Admission und die ursprüngliche Planfreigabe über Repository, Issue, aktiven Planvertrag und Plan-Kommentar aus Authority-State zurückgebunden; `manual_pending` und Restart widerrufen sie nicht; ein allein aus MANUAL-Pending stammendes `status:failed` wird nicht mehr projiziert. Der ursprüngliche Approvaltransport wird anhand seiner historischen SCM-Evidence revalidiert, ohne das aktuelle `status:approved`-Label zu verlangen. Fehlende, fremde, stale oder durch Replan widerrufene Authority blockiert vor PR und Provider, ohne neue Authority oder einen neuen Budgettopf anzulegen. Der strukturierte Review bindet `pass\|block\|indeterminate` samt Findings an Subject, Diff, Policy, Tool und Prompt und ersetzt keine menschliche Freigabe. Auto-Merge bleibt default-off und verlangt zusätzlich frische Approval-/Required-Evidence, erneuten Headvergleich, eine deploymentbezogen qualifizierte native Expected-Head-Bedingung sowie einen vor Wirkung persistierten reviewgebundenen Mergeintent. Unbekannte Ausgänge werden ohne zweiten Effekt reconciliert. | `PRCreated`, `ReviewCompleted`, `ReviewBlocked`, `PRCreationFailed`, `EvaluationSubjectInvalidated`, `MergeOutcomeUnknown`, optional `PRMerged`; SCM, Authority-State, Audit und Dashboard. |
 | Passive Evaluation | Terminale Gate-Evidence und unveränderlicher Subject | Keine Freigabeautorität. Score/Benchmark/Dashboard dürfen keinen blockierten Candidate freigeben und keinen positiven Gate-Lauf widerrufen. | SQLite-Observation, `ScoreObserved`, Audit, PR-Kommentar und Dashboard als nicht bindende Qualitätsbeobachtung. |
 | Healing/Resume | Eindeutig gebundene Fehlevidence bzw. persistierter Finalisierungscheckpoint | Healing höchstens einmal und nur für genau ein heilbares Gate-11-Kriterium; Resume setzt nur Commit/Push/Gates/PR fort. Ein MANUAL-Wartecheckpoint löst kein automatisches Implement-Resume aus; `samuel watch` setzt erst nach exakt gebundenem menschlichem SCM-Receipt die Gate-Reevaluation fort. Drift, unklare Authority oder fehlende Bindung blockieren. | `HealingAttemptStarted`/`HealingAborted`, `ResumeAttempted`/`ResumeCompleted`/`ResumeBlocked`, Quarantäne und Doctor/Workspace-Diagnose. |
+
+**Replan: Regel und belegter Implementierungsstand.**
+[Operating Rules R25](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/OPERATING_RULES.md#r25--re-planning-widerruft-plan-und-freigabe-explizit)
+verlangt nach jedem Ersatzplan ein neues menschliches Freigabeereignis.
+Der bekannte begrenzte Komponentenbefund zeigt nach dem Widerruf jedoch
+`policy_approved` bei `plan_approval_required=False` ohne Klärungsbasis;
+bei `True` bleibt der Ersatzplan `human_pending`. Das belegt die Auswahl im
+Planning-Handler, keinen vollständigen Live-Bypass bis Implementation oder
+Merge. Die [CLI-Referenz mit Befund und Nachweis](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/README_technical.md#argumente-voraussetzungen-und-ergebnisgrenzen)
+ordnet diese Grenze ein. Weder ein automatisches Erstplanprofil noch dieser
+Befund hebt R25 auf.
+
+**Tatsächliche Product-LLM-Consumer.** Planning, Implementation, Review und
+Healing verwenden die vier aktiven LLM-Tasks. Passive Evaluation wertet
+gebundene Gate-Evidence aus; die konfigurierte `evaluation`-Route allein
+belegt keinen aktiven LLM-Consumer. Promptquellen, Library-Einträge,
+Operatoroverrides und dynamischer Handlerkontext stehen in der bestehenden
+[Consumerreferenz](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/agents/AGENT_PROMPTS_AND_INSTRUCTIONS.md).
+Produktinterne Prompt-, Profil- und Workeränderungen bleiben bei #878.
+
+**Lesebeispiel, kein Laufnachweis:** Ein Issue im Standardworkflow erhält
+einen Plan auf einer fest gebundenen Base-SHA. Die menschliche Planfreigabe
+autorisiert diesen Plan; ein später erforderliches MANUAL-Receipt belegt
+gesondert sein konkretes AC-Kriterium. Der daraus erzeugte Candidate wird
+unter derselben Subject-/Policybindung geprüft. Ein positives Gate-Ergebnis
+ermöglicht die PR-Erstellung; Review und Merge behalten ihre zusätzlichen
+Voraussetzungen. Ein Score erteilt keine Freigabe. Bewegt sich die Planquelle
+vor der Implementation, blockiert der Quellenvergleich vor dem LLM-Aufruf.
+Die [CLI-Beispiele](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/README_technical.md#16-cli-reference) erklären den
+expliziten Replan; [State/Recovery](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/STATE_STORE.md) ordnet gespeicherte
+Authority und zulässige Wiederaufnahme zu.
 
 Die Workflow-Liste und das Detail reduzieren den sichtbaren Issue-Status aus
 dem neuesten korrelierten Lauf. Wegen synchron verschachtelter Dispatches ist
@@ -155,43 +187,40 @@ neue Läufe bleiben `unknown`, statt einen Erfolg aus einem alten Lauf zu erben
 und fehlgeschlagene Plan-Stage; `PlanRevoked` bleibt nichtterminal, weil der
 explizite Ersatzlauf danach weitergeht (#772).
 
-> **Quellengebundener Abschnitt:** [`technische Beschreibungen/README.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/technische%20Beschreibungen/README.md#belegreife-der-realen-referenzstrecke) · Runtime-Referenz · `wiki.pipeline.reference-qualification`
+> **Quellengebundener Abschnitt:** [`technische Beschreibungen/README.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/README.md#belegreife-der-realen-referenzstrecke) · Runtime-Referenz · `wiki.pipeline.reference-qualification`
 
 ### Belegreife der realen Referenzstrecke
 
 Automatisierte Tests belegen Codepfade, nicht automatisch eine funktionierende
-Kundeninstallation. Die [Capability-/Wirksamkeitsmatrix](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/docs/CAPABILITY_MATRIX.md)
-nennt je Kontrolle positive/negative Tests, Wirkung und offene Issues. Die
-zusätzliche reale Referenzqualification #658 bewertet Installation und Lauf als
-Gesamtsystem. Stand des hier geprüften Ausgangscommits:
+Kundeninstallation. Die [Capability-/Wirksamkeitsmatrix](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/CAPABILITY_MATRIX.md)
+nennt je Kontrolle positive/negative Tests, Wirkung und offene Issues.
+Der aktuelle [Produkt- und Qualificationstand](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/status/CURRENT_PRODUCT_STATUS.md)
+ordnet veröffentlichte Releaseassets, unabhängige Erstinstallationen und
+gebundene Komponentenabnahmen ihren tatsächlich geprüften Claims zu.
 
-| Bereich | Automatisierte Evidence | Reale interne Referenz-Evidence | Aussage |
-|---|---|---|---|
-| Installation, Start, CLI, Doctor, Dashboard | Paket-, CLI-, Doctor-, REST- und Dashboard-Tests vorhanden; die Korrekturen #690 und #756 sind automatisiert belegt. #694 bindet genau einen erwarteten Required-Check-Kontext an Konfiguration, Doctor und Gate-Policy; die reale Zielprüfung steht noch aus | `v2.0.0a15` ist mit grüner Tag-CI #793, vier byteidentisch geprüften Assets, Git 2.47.3 und gesundem digestgebundenem Compose-Smoke veröffentlicht. Der frische D0-Lauf bestand Setup, Demo-Tests, Runtime-/Dashboardidentität, API-Auth, reale Providerprobes, Katalogaktualisierung, Credential-/Modell-/Webhookblocks, Audit und Neustart | **Reale Teilnachweise für die a15-Referenzkombination**; kein vollständiger D0-PASS, keine Beta- oder allgemeine Betriebsfreigabe. Bis zum positiven und negativen Live-Doctor-Nachweis bleibt #694 eine bekannte Betreibergrenze. |
-| Planning und menschliche Freigabe | Unit-/Integrationspfade einschließlich Remote-Snapshot, explizitem Replan-Widerruf, Plan-Kommentar-ID, menschlichem Labelereignis, Positiv-, Retry-, Drift-, Runner-Readiness- und Blockfällen vorhanden | Demo-#57 und #58 erhielten je genau einen an denselben Demo-Base gebundenen Plan. Ein absichtlicher zweiter `run` für #57 endete terminal `blocked`; Plan, Kommentar, Vertrag und `status:plan` blieben unverändert. Erst die danach menschlich gesetzten Labels autorisierten den Watch-Pfad | **Qualifiziert für a15**; ein Planersatz verlangt weiterhin expliziten Widerruf und eine neue exakte Freigabe. |
-| Implementation bis Candidate | Context-, LLM-Loop-, Patch-, Worktree- und Finalisierungstests vorhanden | Demo-#57 und #58 erzeugten nach echter menschlicher Freigabe je einen commitgebundenen Candidate aus ihrem gebundenen Base. Der Golden-Candidate wurde geprüft und als PR #59 publiziert; der Negativ-Candidate blieb ohne PR | **Positiver und negativer Candidate-Pfad für a15 real belegt**. Provider-/Modellschwäche bleibt eine getrennte Betriebsgrenze. |
-| Acceptance, Required Gates und PR | Umfangreiche Gate-/AC-/Subject-/Recovery-Tests sowie negative Referenzbeobachtungen vorhanden | Demo-#57 bestand die gebundenen Acceptance-Kriterien, Required Gates und PR-CI #794; PR #59 wurde anschließend durch `demo-example-bot` statt durch den vorgeschriebenen menschlichen Akteur gemergt. Demo-#58 wurde durch `diff_secret_scan` blockiert; es entstanden für diesen Negativfall kein PR und keine damalige Main-Änderung | **Positive und negative Teilpfade real belegt; vollständiger D0-PASS nicht bestätigt.** Wesentliche Änderungen der gebundenen Kombination verlangen eine neue Evaluation. |
-| Evaluation, Audit und Dashboard-Projektion | Observer-, Persistenz-, Replay-, Dashboard- und Security-Tests vorhanden | a15-Setup-, Provider-, Plan-, Approval-, Candidate-, AC-, PR- und Blockadeereignisse sind real persistiert; Audit-Kette und Dashboard blieben über Neustart intakt. `PlanReplanRejected` erschien als Workflow-Warnung, OWASP ASI01 und terminal blockierter Lauf | **Für die beobachteten a15-Teilpfade belegt**; offene Merge-, Diagnosedetail- und Betreibergrenzen bleiben getrennt sichtbar. |
-| Externe SCM-Check-Advisory-Evidence | Parser-, Größen-, Subject-/Workflow-/Status-, Freshness-, Widerspruchs-, Dedupe-, Restore- und Authority-Regressionen vorhanden | Gitea-Run 794 für Demo-PR 59 wurde mit exakter Base-/Head-, Attempt-, Workflow-Blob- und Statuskontextbindung real gelesen; Replay blieb identisch, ein falscher Subject-Head wurde advisory abgelehnt | **Für diesen vorhandenen Gitea-Run als Advisory-Pull qualifiziert**; keine #679-, Required-, Runner-/Toolchain- oder Transportintegritäts-Qualification. |
-| Self-Mode | Automatisierte Self-/Parity-/Schutzpfade vorhanden | Kein Self-Mode-D0 gegen den S.A.M.U.E.L.-Core | **Nicht real gegen den Core qualifiziert**. Erst nach wirksamem Schutz von laufender Installation, Trust Roots, Updatepfad und Policy darf ein unabhängiges Zielprojekt als Candidate dienen. |
+| Evidenceart | Heutige Aussagegrenze |
+|---|---|
+| Required CI und Regression | Belegt geprüfte Codepfade und Verträge am exakten Commit; kein Kunden-/Golden-/D0-PASS. |
+| Veröffentlichte a29-Erstinstallation | Manifest-/OCI-gebundener Installations-, Setup-, Start-, Auth- und Recreate-Nachweis; keine positive Workflow-/Humanstrecke. |
+| Immutable a29-Komponentenabnahmen #978/#962 | Doctor-/Planning-Toolchain, gebundener Candidate-Verifier und öffentliche State-CLI mit ausdrücklich begrenzten positiven/negativen Claims; keine vollständige Gate11-, Recovery- oder Isolationsqualification. |
+| Positive Golden-/D0-Strecke | Benötigt einen frischen Lauf mit exakter Release-/Projekt-/Provider-/Policy-/Toolchainbindung und echten menschlichen Freigaben, MANUAL-Receipts und Mergehandlungen. Für a29 nicht vollständig ausgeführt. |
+| Externer Required-Provider / Self-Mode | Ausgelieferter Provider deaktiviert und unqualifiziert; externe Isolation und Core-Self-Mode dürfen nicht aus lokalem CI oder anderen Referenzläufen abgeleitet werden. |
 
-Ein veröffentlichter Tag darf erst als für diese Referenzstrecke qualifiziert
-bezeichnet werden, wenn ein frischer Install, ein positiver Golden Path und ein
-echter Blockierfall mit genau diesem Paket-/Image-Digest abgeschlossen sind.
-a15 erfüllt diese Grenze wegen des Bot-Merges nicht vollständig; grüne Tests,
-andere Releases und geänderte Provider-/Policy-/Toolchainkombinationen bleiben
-getrennte Aussagen. `v2.0.0a26` ist mit Tag-CI #1166, Prerelease #40, vier
-remote hashgeprüften Assets, korrekter OCI-Source und grünem ersten Required
-Smoke der jüngste veröffentlichte Kandidat. Golden-D0 und
-Capabilityqualifications wurden für a26 nicht ausgeführt. Er ist daher
-**PUBLISHED — NOT QUALIFIED**; eine spätere Qualification benötigt einen
-eigenen ausdrücklich freigegebenen Auftrag. Die nach #962 übertragenen eigenen
-Altlastenabnahmen sind auf Maintainerentscheidung kein Blocker für diesen
-Release. Die administrative Schließung von #658/#694 ist kein Abnahme-PASS;
-ihre fehlenden Referenz-/Betriebsnachweise bleiben dort einzeln erhalten.
-Das vollständige Testkonzept entsteht erst nach separater Erstinstallation.
+Ein veröffentlichter Tag darf erst als für eine Referenzstrecke qualifiziert
+bezeichnet werden, wenn der frische Install, positive Golden Path und echte
+Blockierfall mit genau dieser gebundenen Kombination abgeschlossen sind.
+`v2.0.0a29` ist **PUBLISHED — INSTALLATION VERIFIED, NOT GOLDEN/D0 QUALIFIED**.
+Die ursprünglichen Einzelabnahmen werden in #962 geführt; #994 beauftragt
+bereits die aktuelle Inventur und Tamagotchi-Testplanung. Die erfüllte separate
+Erstinstallation ist keine heutige Warteforderung vor dieser Planung.
+Administrative Issueschließung, neuere Regressionen und engere Teilabnahmen
+ersetzen keine fehlende gleichwertige reale Evidence.
 
-> **Quellengebundener Abschnitt:** [`technische Beschreibungen/pipeline_planning.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/technische%20Beschreibungen/pipeline_planning.md#kontextaktualit%C3%A4t-werkzeuge-und-grenzen) · Runtime-Referenz · `wiki.pipeline.planning-context`
+Historische Referenzbefunde bleiben im
+[a15-Evidencearchiv](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/archive/A15_REFERENCE_EVIDENCE_2026-09-21.md)
+unverändert erhalten; sie erklären keine heutige Lauf- oder Bedienblockade.
+
+> **Quellengebundener Abschnitt:** [`technische Beschreibungen/pipeline_planning.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/pipeline_planning.md#kontextaktualit%C3%A4t-werkzeuge-und-grenzen) · Runtime-Referenz · `wiki.pipeline.planning-context`
 
 ### Kontextaktualität, Werkzeuge und Grenzen
 
@@ -225,6 +254,18 @@ bestätigten Widerruf einmalig als abgegrenztes Feedback in den Prompt des
 Ersatzplans. Ein gewöhnlicher `PlanIssueCommand` kann diesen internen Pfad
 nicht über sein Payload aktivieren; das Feedback erweitert weder den
 strukturierten Scope noch die Freigabeauthority.
+
+Für den Ersatzplan verlangt
+[R25](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/OPERATING_RULES.md#r25--re-planning-widerruft-plan-und-freigabe-explizit)
+ein neues menschliches Freigabeereignis nach seiner Veröffentlichung.
+Davon ist die derzeitige Ableitung im Handler zu unterscheiden:
+`plan_approval_required=False` ohne Klärungsbasis ergibt auch im begrenzt
+geprüften Replan-Pfad `policy_approved`; bei `True` entsteht `human_pending`.
+Dieser Komponentenbefund belegt keinen vollständigen Live-Bypass und keine
+Ausnahme von R25. Die [CLI-Befundbeschreibung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/README_technical.md#argumente-voraussetzungen-und-ergebnisgrenzen)
+nennt Quellen, Nachweis und Aussagegrenze; P9 beschreibt die aktuelle
+Workflowableitung.
+
 Vor dem ersten Planning- oder Retry-Call persistiert der Handler zusätzlich
 eine Workflow-Tokenzulassung. Deren Schlüssel bindet Repository, Issue,
 akzeptierte Command-Invocation, Source-Snapshot und die Workflow-/Budgetpolicy;
@@ -270,7 +311,7 @@ Befehl wird erst am konkreten Candidate angeboten.
 
 ---
 
-> **Quellengebundener Abschnitt:** [`technische Beschreibungen/pipeline_issue_to_llm.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/technische%20Beschreibungen/pipeline_issue_to_llm.md#kontextlebenszyklus-und-werkzeuggrenzen) · Runtime-Referenz · `wiki.pipeline.implementation-context`
+> **Quellengebundener Abschnitt:** [`technische Beschreibungen/pipeline_issue_to_llm.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/pipeline_issue_to_llm.md#kontextlebenszyklus-und-werkzeuggrenzen) · Runtime-Referenz · `wiki.pipeline.implementation-context`
 
 ### Kontextlebenszyklus und Werkzeuggrenzen
 
@@ -369,132 +410,134 @@ Fact-Digest: `sha256:e9785312fbf0b1056654a266ceba4aeb057ecca8d724bb1d25019a507b2
 - [Architektur und Verantwortungsgrenzen](Architecture) — `wiki.architecture`
 - [Gates, Controls und Evidence](Assurance) — `wiki.assurance`
 - [Komponentenreferenz](Components) — `wiki.components`
+- [Start und Systemüberblick](Home) — `wiki.home`
 
 ## Gebundene Quellen und Vertiefung
 
 ### Technische Beschreibungen — S.A.M.U.E.L. v2
 
-- **Quelle:** [`technische Beschreibungen/README.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/technische%20Beschreibungen/README.md)
+- **Quelle:** [`technische Beschreibungen/README.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/README.md)
 - **Klasse:** Runtime-Referenz
 - **Pflegemodus:** manuell gepflegt
 - **Rolle:** primäre Quelle dieser Wiki-Projektion; die Wiki-Seite ist nicht autoritativ
 
 **Inhaltsweg:**
 
-- [Pipeline-Übersicht](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/technische%20Beschreibungen/README.md#pipeline-%C3%BCbersicht)
-- [End-to-End-Ablauf, Authority und Sichtbarkeit](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/technische%20Beschreibungen/README.md#end-to-end-ablauf-authority-und-sichtbarkeit)
-- [Belegreife der realen Referenzstrecke](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/technische%20Beschreibungen/README.md#belegreife-der-realen-referenzstrecke)
-- [Operator: von Meldung zur Ursache](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/technische%20Beschreibungen/README.md#operator-von-meldung-zur-ursache)
-- [Pipeline-Dokumente](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/technische%20Beschreibungen/README.md#pipeline-dokumente)
-- [Übergreifende Komponenten (nicht Pipeline-spezifisch)](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/technische%20Beschreibungen/README.md#%C3%BCbergreifende-komponenten-nicht-pipeline-spezifisch)
-- [Historische Gap-Referenzen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/technische%20Beschreibungen/README.md#historische-gap-referenzen)
-- [Lese-Tipps nach Persona](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/technische%20Beschreibungen/README.md#lese-tipps-nach-persona)
-- [Konfigurations-Dateien](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/technische%20Beschreibungen/README.md#konfigurations-dateien)
-- [Pflege-Regel](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/technische%20Beschreibungen/README.md#pflege-regel)
+- [Pipeline-Übersicht](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/README.md#pipeline-%C3%BCbersicht)
+- [End-to-End-Ablauf, Authority und Sichtbarkeit](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/README.md#end-to-end-ablauf-authority-und-sichtbarkeit)
+- [Belegreife der realen Referenzstrecke](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/README.md#belegreife-der-realen-referenzstrecke)
+- [Operator: von Meldung zur Ursache](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/README.md#operator-von-meldung-zur-ursache)
+- [Pipeline-Dokumente](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/README.md#pipeline-dokumente)
+- [Übergreifende Komponenten (nicht Pipeline-spezifisch)](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/README.md#%C3%BCbergreifende-komponenten-nicht-pipeline-spezifisch)
+- [Historische Gap-Referenzen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/README.md#historische-gap-referenzen)
+- [Lese-Tipps nach Persona](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/README.md#lese-tipps-nach-persona)
+- [Konfigurations-Dateien](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/README.md#konfigurations-dateien)
+- [Pflege-Regel](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/README.md#pflege-regel)
 
 ### Pipeline: Evaluation (gebundene Qualitätsbeobachtung)
 
-- **Quelle:** [`technische Beschreibungen/pipeline_evaluation.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/technische%20Beschreibungen/pipeline_evaluation.md)
+- **Quelle:** [`technische Beschreibungen/pipeline_evaluation.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/pipeline_evaluation.md)
 - **Klasse:** Runtime-Referenz
 - **Pflegemodus:** manuell gepflegt
 - **Rolle:** primäre Quelle dieser Wiki-Projektion; die Wiki-Seite ist nicht autoritativ
 
 **Inhaltsweg:**
 
-- [Verantwortungsgrenze](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/technische%20Beschreibungen/pipeline_evaluation.md#verantwortungsgrenze)
-- [Getrennter externer Advisory-Pfad](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/technische%20Beschreibungen/pipeline_evaluation.md#getrennter-externer-advisory-pfad)
-- [Autorität](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/technische%20Beschreibungen/pipeline_evaluation.md#autorit%C3%A4t)
-- [Gebundene Rohbeobachtung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/technische%20Beschreibungen/pipeline_evaluation.md#gebundene-rohbeobachtung)
-- [Ableitung und Replay](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/technische%20Beschreibungen/pipeline_evaluation.md#ableitung-und-replay)
-- [Persistenz und Darstellung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/technische%20Beschreibungen/pipeline_evaluation.md#persistenz-und-darstellung)
-- [Laufzeit- und Budgetwirkung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/technische%20Beschreibungen/pipeline_evaluation.md#laufzeit--und-budgetwirkung)
-- [Evidence-basiertes Healing](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/technische%20Beschreibungen/pipeline_evaluation.md#evidence-basiertes-healing)
-- [Abgelaufenes Legacy-Fenster und Rollout-Nachweis](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/technische%20Beschreibungen/pipeline_evaluation.md#abgelaufenes-legacy-fenster-und-rollout-nachweis)
-- [Verbindliche Quellen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/technische%20Beschreibungen/pipeline_evaluation.md#verbindliche-quellen)
+- [Verantwortungsgrenze](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/pipeline_evaluation.md#verantwortungsgrenze)
+- [Gebundene Provider-Beobachtung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/pipeline_evaluation.md#gebundene-provider-beobachtung)
+- [Getrennter externer Advisory-Pfad](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/pipeline_evaluation.md#getrennter-externer-advisory-pfad)
+- [Autorität](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/pipeline_evaluation.md#autorit%C3%A4t)
+- [Gebundene Rohbeobachtung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/pipeline_evaluation.md#gebundene-rohbeobachtung)
+- [Ableitung und Replay](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/pipeline_evaluation.md#ableitung-und-replay)
+- [Persistenz und Darstellung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/pipeline_evaluation.md#persistenz-und-darstellung)
+- [Laufzeit- und Budgetwirkung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/pipeline_evaluation.md#laufzeit--und-budgetwirkung)
+- [Evidence-basiertes Healing](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/pipeline_evaluation.md#evidence-basiertes-healing)
+- [Abgelaufenes Legacy-Fenster und Rollout-Nachweis](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/pipeline_evaluation.md#abgelaufenes-legacy-fenster-und-rollout-nachweis)
+- [Verbindliche Quellen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/pipeline_evaluation.md#verbindliche-quellen)
 
 ### Pipeline: Issue → LLM-Prompt
 
-- **Quelle:** [`technische Beschreibungen/pipeline_issue_to_llm.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/technische%20Beschreibungen/pipeline_issue_to_llm.md)
+- **Quelle:** [`technische Beschreibungen/pipeline_issue_to_llm.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/pipeline_issue_to_llm.md)
 - **Klasse:** Runtime-Referenz
 - **Pflegemodus:** manuell gepflegt
 - **Rolle:** primäre Quelle dieser Wiki-Projektion; die Wiki-Seite ist nicht autoritativ
 
 **Inhaltsweg:**
 
-- [Inhalt](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/technische%20Beschreibungen/pipeline_issue_to_llm.md#inhalt)
-- [Übersichts-Flussdiagramm](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/technische%20Beschreibungen/pipeline_issue_to_llm.md#%C3%BCbersichts-flussdiagramm)
-- [Kontextlebenszyklus und Werkzeuggrenzen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/technische%20Beschreibungen/pipeline_issue_to_llm.md#kontextlebenszyklus-und-werkzeuggrenzen)
-- [K1 — Issue-Input](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/technische%20Beschreibungen/pipeline_issue_to_llm.md#k1--issue-input)
-- [K2 — iter_project_files()](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/technische%20Beschreibungen/pipeline_issue_to_llm.md#k2--iter_project_files)
-- [K3 — extract_keywords()](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/technische%20Beschreibungen/pipeline_issue_to_llm.md#k3--extract_keywords)
-- [K4 — extract_plan_files()](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/technische%20Beschreibungen/pipeline_issue_to_llm.md#k4--extract_plan_files)
-- [K5 — Architecture-Context](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/technische%20Beschreibungen/pipeline_issue_to_llm.md#k5--architecture-context)
-- [K6 — expand_via_symbol_references()](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/technische%20Beschreibungen/pipeline_issue_to_llm.md#k6--expand_via_symbol_references)
-- [K7 — Skeleton-Builders](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/technische%20Beschreibungen/pipeline_issue_to_llm.md#k7--skeleton-builders)
-- [K8 — filter_skeleton()](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/technische%20Beschreibungen/pipeline_issue_to_llm.md#k8--filter_skeleton)
-- [K9 — grep_keywords()](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/technische%20Beschreibungen/pipeline_issue_to_llm.md#k9--grep_keywords)
-- [K10 — render_files_section()](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/technische%20Beschreibungen/pipeline_issue_to_llm.md#k10--render_files_section)
-- [K11 — build_full_context()](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/technische%20Beschreibungen/pipeline_issue_to_llm.md#k11--build_full_context)
-- [K12 — _build_implement_prompt()](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/technische%20Beschreibungen/pipeline_issue_to_llm.md#k12--_build_implement_prompt)
-- [K13 — validate_context()](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/technische%20Beschreibungen/pipeline_issue_to_llm.md#k13--validate_context)
-- [K14 — run_llm_loop()](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/technische%20Beschreibungen/pipeline_issue_to_llm.md#k14--run_llm_loop)
-- [K15 — patch_parser + Applier](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/technische%20Beschreibungen/pipeline_issue_to_llm.md#k15--patch_parser--applier)
-- [K16 — Git-Operationen + CodeGenerated-Event](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/technische%20Beschreibungen/pipeline_issue_to_llm.md#k16--git-operationen--codegenerated-event)
-- [Anhang: Config-Dateien](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/technische%20Beschreibungen/pipeline_issue_to_llm.md#anhang-config-dateien)
-- [Pipeline-Lesetipps für verschiedene Personas](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/technische%20Beschreibungen/pipeline_issue_to_llm.md#pipeline-lesetipps-f%C3%BCr-verschiedene-personas)
+- [Inhalt](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/pipeline_issue_to_llm.md#inhalt)
+- [Übersichts-Flussdiagramm](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/pipeline_issue_to_llm.md#%C3%BCbersichts-flussdiagramm)
+- [Kontextlebenszyklus und Werkzeuggrenzen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/pipeline_issue_to_llm.md#kontextlebenszyklus-und-werkzeuggrenzen)
+- [K1 — Issue-Input](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/pipeline_issue_to_llm.md#k1--issue-input)
+- [K2 — iter_project_files()](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/pipeline_issue_to_llm.md#k2--iter_project_files)
+- [K3 — extract_keywords()](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/pipeline_issue_to_llm.md#k3--extract_keywords)
+- [K4 — extract_plan_files()](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/pipeline_issue_to_llm.md#k4--extract_plan_files)
+- [K5 — Architecture-Context](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/pipeline_issue_to_llm.md#k5--architecture-context)
+- [K6 — expand_via_symbol_references()](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/pipeline_issue_to_llm.md#k6--expand_via_symbol_references)
+- [K7 — Skeleton-Builders](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/pipeline_issue_to_llm.md#k7--skeleton-builders)
+- [K8 — filter_skeleton()](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/pipeline_issue_to_llm.md#k8--filter_skeleton)
+- [K9 — grep_keywords()](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/pipeline_issue_to_llm.md#k9--grep_keywords)
+- [K10 — render_files_section()](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/pipeline_issue_to_llm.md#k10--render_files_section)
+- [K11 — build_full_context()](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/pipeline_issue_to_llm.md#k11--build_full_context)
+- [K12 — _build_implement_prompt()](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/pipeline_issue_to_llm.md#k12--_build_implement_prompt)
+- [K13 — validate_context()](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/pipeline_issue_to_llm.md#k13--validate_context)
+- [K14 — run_llm_loop()](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/pipeline_issue_to_llm.md#k14--run_llm_loop)
+- [K15 — patch_parser + Applier](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/pipeline_issue_to_llm.md#k15--patch_parser--applier)
+- [K16 — Git-Operationen + CodeGenerated-Event](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/pipeline_issue_to_llm.md#k16--git-operationen--codegenerated-event)
+- [Anhang: Config-Dateien](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/pipeline_issue_to_llm.md#anhang-config-dateien)
+- [Pipeline-Lesetipps für verschiedene Personas](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/pipeline_issue_to_llm.md#pipeline-lesetipps-f%C3%BCr-verschiedene-personas)
 
 ### Pipeline: Planning (Issue → Plan-Kommentar)
 
-- **Quelle:** [`technische Beschreibungen/pipeline_planning.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/technische%20Beschreibungen/pipeline_planning.md)
+- **Quelle:** [`technische Beschreibungen/pipeline_planning.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/pipeline_planning.md)
 - **Klasse:** Runtime-Referenz
 - **Pflegemodus:** manuell gepflegt
 - **Rolle:** primäre Quelle dieser Wiki-Projektion; die Wiki-Seite ist nicht autoritativ
 
 **Inhaltsweg:**
 
-- [Inhalt](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/technische%20Beschreibungen/pipeline_planning.md#inhalt)
-- [Übersicht](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/technische%20Beschreibungen/pipeline_planning.md#%C3%BCbersicht)
-- [Kontextaktualität, Werkzeuge und Grenzen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/technische%20Beschreibungen/pipeline_planning.md#kontextaktualit%C3%A4t-werkzeuge-und-grenzen)
-- [P1 — PlanIssueCommand-Eingang](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/technische%20Beschreibungen/pipeline_planning.md#p1--planissuecommand-eingang)
-- [P2 — Issue laden](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/technische%20Beschreibungen/pipeline_planning.md#p2--issue-laden)
-- [P2a — Security-Signal und Planungskontext](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/technische%20Beschreibungen/pipeline_planning.md#p2a--security-signal-und-planungskontext)
-- [P2b — Deterministische Readiness und gebundene Klärung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/technische%20Beschreibungen/pipeline_planning.md#p2b--deterministische-readiness-und-gebundene-kl%C3%A4rung)
-- [P3 — PlanCreated-Event](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/technische%20Beschreibungen/pipeline_planning.md#p3--plancreated-event)
-- [P4 — _build_plan_prompt()](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/technische%20Beschreibungen/pipeline_planning.md#p4--_build_plan_prompt)
-- [P5 — LLM-Call (1. Runde)](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/technische%20Beschreibungen/pipeline_planning.md#p5--llm-call-1-runde)
-- [P6 — validate_plan()](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/technische%20Beschreibungen/pipeline_planning.md#p6--validate_plan)
-- [P7 — Score-, Pre-Check- und Scope-Gates](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/technische%20Beschreibungen/pipeline_planning.md#p7--score--pre-check--und-scope-gates)
-- [P8 — Retry-Loop](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/technische%20Beschreibungen/pipeline_planning.md#p8--retry-loop)
-- [P9 — Plan posten und validieren](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/technische%20Beschreibungen/pipeline_planning.md#p9--plan-posten-und-validieren)
-- [P10 — Menschliche Freigabe](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/technische%20Beschreibungen/pipeline_planning.md#p10--menschliche-freigabe)
-- [Event-Flow-Übersicht](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/technische%20Beschreibungen/pipeline_planning.md#event-flow-%C3%BCbersicht)
-- [Unterschiede zu Implementation-Pipeline](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/technische%20Beschreibungen/pipeline_planning.md#unterschiede-zu-implementation-pipeline)
-- [Tests](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/technische%20Beschreibungen/pipeline_planning.md#tests)
+- [Inhalt](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/pipeline_planning.md#inhalt)
+- [Übersicht](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/pipeline_planning.md#%C3%BCbersicht)
+- [Kontextaktualität, Werkzeuge und Grenzen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/pipeline_planning.md#kontextaktualit%C3%A4t-werkzeuge-und-grenzen)
+- [P1 — PlanIssueCommand-Eingang](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/pipeline_planning.md#p1--planissuecommand-eingang)
+- [P2 — Issue laden](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/pipeline_planning.md#p2--issue-laden)
+- [P2a — Security-Signal und Planungskontext](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/pipeline_planning.md#p2a--security-signal-und-planungskontext)
+- [P2b — Deterministische Readiness und gebundene Klärung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/pipeline_planning.md#p2b--deterministische-readiness-und-gebundene-kl%C3%A4rung)
+- [P3 — PlanCreated-Event](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/pipeline_planning.md#p3--plancreated-event)
+- [P4 — _build_plan_prompt()](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/pipeline_planning.md#p4--_build_plan_prompt)
+- [P5 — LLM-Call (1. Runde)](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/pipeline_planning.md#p5--llm-call-1-runde)
+- [P6 — validate_plan()](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/pipeline_planning.md#p6--validate_plan)
+- [P7 — Score-, Pre-Check- und Scope-Gates](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/pipeline_planning.md#p7--score--pre-check--und-scope-gates)
+- [P8 — Retry-Loop](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/pipeline_planning.md#p8--retry-loop)
+- [P9 — Plan posten und validieren](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/pipeline_planning.md#p9--plan-posten-und-validieren)
+- [P10 — Menschliche Freigabe](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/pipeline_planning.md#p10--menschliche-freigabe)
+- [Event-Flow-Übersicht](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/pipeline_planning.md#event-flow-%C3%BCbersicht)
+- [Unterschiede zu Implementation-Pipeline](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/pipeline_planning.md#unterschiede-zu-implementation-pipeline)
+- [Tests](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/pipeline_planning.md#tests)
 
 ### Pipeline: PR-Gates (Code → PR erstellen)
 
-- **Quelle:** [`technische Beschreibungen/pipeline_pr_gates.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/technische%20Beschreibungen/pipeline_pr_gates.md)
+- **Quelle:** [`technische Beschreibungen/pipeline_pr_gates.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/pipeline_pr_gates.md)
 - **Klasse:** Runtime-Referenz
 - **Pflegemodus:** manuell gepflegt
 - **Rolle:** primäre Quelle dieser Wiki-Projektion; die Wiki-Seite ist nicht autoritativ
 
 **Inhaltsweg:**
 
-- [Inhalt](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/technische%20Beschreibungen/pipeline_pr_gates.md#inhalt)
-- [Übersicht](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/technische%20Beschreibungen/pipeline_pr_gates.md#%C3%BCbersicht)
-- [G0 — CreatePRCommand-Eingang](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/technische%20Beschreibungen/pipeline_pr_gates.md#g0--createprcommand-eingang)
-- [G1 — Acceptance Contract und Revisionen binden](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/technische%20Beschreibungen/pipeline_pr_gates.md#g1--acceptance-contract-und-revisionen-binden)
-- [G2 — vollständigen Commit-Diff ermitteln](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/technische%20Beschreibungen/pipeline_pr_gates.md#g2--vollst%C3%A4ndigen-commit-diff-ermitteln)
-- [G3 — GateContext aufbauen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/technische%20Beschreibungen/pipeline_pr_gates.md#g3--gatecontext-aufbauen)
-- [G4 — 13 interne Gates](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/technische%20Beschreibungen/pipeline_pr_gates.md#g4--13-interne-gates)
-- [G5 — External Gates](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/technische%20Beschreibungen/pipeline_pr_gates.md#g5--external-gates)
-- [G6 — PR erstellen oder fail-closed beenden](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/technische%20Beschreibungen/pipeline_pr_gates.md#g6--pr-erstellen-oder-fail-closed-beenden)
-- [Gate-Ausführungsmodell und Status](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/technische%20Beschreibungen/pipeline_pr_gates.md#gate-ausf%C3%BChrungsmodell-und-status)
-- [Gates im Detail](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/technische%20Beschreibungen/pipeline_pr_gates.md#gates-im-detail)
-- [Acceptance-Tags im Detail](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/technische%20Beschreibungen/pipeline_pr_gates.md#acceptance-tags-im-detail)
-- [External Gates im Detail](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/technische%20Beschreibungen/pipeline_pr_gates.md#external-gates-im-detail)
-- [Config: config/gates.json](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/technische%20Beschreibungen/pipeline_pr_gates.md#config-configgatesjson)
-- [Durchsetzungsgrenze](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/technische%20Beschreibungen/pipeline_pr_gates.md#durchsetzungsgrenze)
+- [Inhalt](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/pipeline_pr_gates.md#inhalt)
+- [Übersicht](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/pipeline_pr_gates.md#%C3%BCbersicht)
+- [G0 — CreatePRCommand-Eingang](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/pipeline_pr_gates.md#g0--createprcommand-eingang)
+- [G1 — Acceptance Contract und Revisionen binden](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/pipeline_pr_gates.md#g1--acceptance-contract-und-revisionen-binden)
+- [G2 — vollständigen Commit-Diff ermitteln](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/pipeline_pr_gates.md#g2--vollst%C3%A4ndigen-commit-diff-ermitteln)
+- [G3 — GateContext aufbauen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/pipeline_pr_gates.md#g3--gatecontext-aufbauen)
+- [G4 — 13 interne Gates](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/pipeline_pr_gates.md#g4--13-interne-gates)
+- [G5 — External Gates](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/pipeline_pr_gates.md#g5--external-gates)
+- [G6 — PR erstellen oder fail-closed beenden](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/pipeline_pr_gates.md#g6--pr-erstellen-oder-fail-closed-beenden)
+- [Gate-Ausführungsmodell und Status](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/pipeline_pr_gates.md#gate-ausf%C3%BChrungsmodell-und-status)
+- [Gates im Detail](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/pipeline_pr_gates.md#gates-im-detail)
+- [Acceptance-Tags im Detail](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/pipeline_pr_gates.md#acceptance-tags-im-detail)
+- [External Gates im Detail](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/pipeline_pr_gates.md#external-gates-im-detail)
+- [Config: config/gates.json](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/pipeline_pr_gates.md#config-configgatesjson)
+- [Durchsetzungsgrenze](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/pipeline_pr_gates.md#durchsetzungsgrenze)
 
 ## Aussagegrenze
 

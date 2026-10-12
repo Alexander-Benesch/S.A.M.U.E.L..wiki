@@ -3,10 +3,10 @@
 
 > **Nicht autoritative Wiki-Projektion.** Code, ausgelieferte Konfiguration,
 > gebundene Resolver und aktive Quelldokumente bleiben maßgeblich.
-> Subject: `example-owner/S.A.M.U.E.L@7a03d34f6f2b21aefb533aef08ca00835c394bcc` · Buildstand: `2026-10-09T12:45:39Z`
-> Dokumentvertrag: `sha256:0e406ca5586bbbf5f899e0eeca559db71e97e9d6b289b6e878cf724a7a12be16` · Quelldigest: `sha256:f0c8c541dffc1e4ffb7959eb16bdf80df0f9ce4a52d7521a11146a3c669e73be`
+> Subject: `example-owner/S.A.M.U.E.L@197a6b0e9ca76b73eb143d185f521a475301cacc` · Buildstand: `2026-10-12T09:41:55Z`
+> Dokumentvertrag: `sha256:d0bec1c4bab5409df28155135dddf49cccf9f050557dfa4fcb2735001060bff6` · Quelldigest: `sha256:7ab0e8f50519427b2a4998bd3ee7973313217acf33c8b1d0977577f3b90400bc`
 
-[Startseite](Home) · [Dokumentstatus](Document-Status) · [Quellenvertrag](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/docs/capabilities/document-contract.json)
+[Startseite](Home) · [Dokumentstatus](Document-Status) · [Quellenvertrag](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/capabilities/document-contract.json)
 
 ## Aufgabe dieser Seite
 
@@ -23,37 +23,661 @@ Einstieg, Produktgrenze und aufgabenorientierte Wege durch die technische Dokume
 
 ## Stand des aktiven Inventars
 
-Der Build erschließt **90 aktive Dokumente**: 15 ADR / Entscheidung, 39 Historie, 19 Betrieb, 15 Runtime-Referenz, 2 Zielarchitektur.
+Der Build erschließt **91 aktive Dokumente**: 15 ADR / Entscheidung, 37 Historie, 17 Betrieb, 20 Runtime-Referenz, 2 Zielarchitektur.
 
-Pflegemodi: 87 manuell gepflegt, 3 deterministisch generiert. [Vollständiges Inventar](Document-Status).
+Pflegemodi: 88 manuell gepflegt, 3 deterministisch generiert. [Vollständiges Inventar](Document-Status).
 
 ## Kerninhalt
 
-> **Quellengebundener Abschnitt:** [`README.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/README.md#wofuer-samuel-da-ist) · Runtime-Referenz · `wiki.home.product-purpose`
+> **Quellengebundener Abschnitt:** [`README.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/README.md#samuel) · Runtime-Referenz · `wiki.home.product-purpose`
 
-### Wofuer S.A.M.U.E.L. da ist
+### S.A.M.U.E.L.
 
-Entwicklerteams beschreiben Aufgaben in Issues. S.A.M.U.E.L. greift Issues mit
-einem Workflow-Label, plant die Loesung, schreibt den Code, prueft das
-Ergebnis und oeffnet einen Pull Request. Der Mensch bleibt im Review-Loop —
-aber Recherche, Boilerplate, Tests und Linter-Roboterarbeit sind weg.
+> **Public snapshot · 12.10.2026:** Bereinigte Projektion des aktuellen integrierten Entwicklungsstands. Herkunft, Public-Bindung und Releasestand: [PUBLIC_SNAPSHOT.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/PUBLIC_SNAPSHOT.md).
 
-S.A.M.U.E.L. ist gebaut fuer Teams, die:
+S.A.M.U.E.L. verbindet einen Softwareänderungsauftrag mit dem konkreten
+Candidate, den passenden Prüfnachweisen und der dafür geltenden Policy.
+Teams können dadurch nachvollziehen, **was geändert werden durfte, was
+wirklich geprüft wurde und worauf eine Entscheidung beruht**. Ein
+mitgelieferter Referenz-Worker kann zusätzlich den Weg vom Issue über Planung
+und Codeerzeugung bis zum Pull Request übernehmen.
 
-- LLM-Output nachvollziehbar prüfen und für eigene Audits dokumentieren wollen
-- mit **mehreren LLM-Providern** arbeiten wollen (lokal + Cloud, Cost-Saving im Nacht-Schedule)
-- klar unterscheiden müssen, welche Kontrolle blockiert, warnt oder nur misst
-- den Bot **nachvollziehbar** im Repo arbeiten lassen wollen, mit jedem Schritt als Audit-Event
+Der Produktkern bleibt auch dann relevant, wenn Code anderswo entsteht:
+Ein passiv eingereichter Git-Candidate verwendet den bestehenden gebundenen
+Approval-, Subject- und Gatepfad. Producer und ihre eigenen Bewertungen
+verleihen einer Änderung keine Freigabeauthority.
 
-Was S.A.M.U.E.L. nicht ist: kein Code-Assistent in der IDE, kein interaktiver
-Chatbot, kein Generic-Function-Caller. Der Fokus liegt auf der
-**End-to-End-Strecke Issue → PR** im Team-Repo. S.A.M.U.E.L. erteilt keine
-Compliance-Zertifizierung; die Rechts- und Betriebsbewertung bleibt
-deploymentabhängig.
+[S.A.M.U.E.L. Manifest](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/MANIFESTO.md) — Produktthese und Richtung ·
+[Technischer Überblick: Architektur begreifen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/TECHNICAL_OVERVIEW.md) ·
+[Advanced: Funktionen und Implementierung nachvollziehen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/README_technical.md)
 
----
+#### Wofuer S.A.M.U.E.L. da ist
 
-> **Quellengebundener Abschnitt:** [`MANIFESTO.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/MANIFESTO.md#unsere-these) · Zielarchitektur · `wiki.home.manifesto-thesis`
+Ein grüner Testlauf, ein Scannerbefund und ein Review können sich auf
+unterschiedliche Commits oder Voraussetzungen beziehen. Der Kern verbindet
+deshalb den Änderungsauftrag und Acceptance Contract mit einem unveränderlichen
+Prüfgegenstand: Repository, vollständige Base-/Head-SHA, Contract und Policy.
+Prüfungen und Entscheidungen müssen zu diesem Gegenstand passen. Fehlende
+oder widersprüchliche Bindungen werden an ihren definierten Grenzen sichtbar
+und blockieren dort, wo der Vertrag dies verlangt.
+
+Der Nutzen liegt in einer prüfbaren Entscheidungskette: Welche Bedingung war
+maßgeblich? Welche Evidence liegt dafür vor? Welche Kontrolle hat blockiert,
+nur gewarnt oder ausschließlich beobachtet? Ein LLM-Score oder Dashboardstatus
+kann fehlende Authority nicht ersetzen.
+
+#### Was S.A.M.U.E.L. bereits mitbringt
+
+Der Governance-Core hält Auftrag, Änderung und Nachweise zusammen. Der
+Referenz-Worker erzeugt passende Candidates; Routing und Codekontext
+unterstützen seine Arbeit. Dashboard, CLI, API und Audit machen den Ablauf
+bedienbar und nachvollziehbar. Die folgende Übersicht beschreibt vorhandene
+Fähigkeiten und ihren praktischen Einsatz. Welche Konfiguration sie aktiviert
+und welche Wirkung im Einzelnen geprüft ist, steht in den verlinkten Referenzen
+und der [Capability-/Wirksamkeitsmatrix](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/CAPABILITY_MATRIX.md).
+
+##### Änderungen steuern und nachvollziehbar entscheiden
+
+| Fähigkeit | Was sie ermöglicht und wozu sie dient | Technische Vertiefung |
+|---|---|---|
+| **Acceptance Contracts, Policy und Candidatebindung** | Erlaubten Umfang und Erfolgskriterien vor der Änderung festhalten; anschließend Repository, Base/Head, Contract und Policy zusammen prüfen. So kann das Team den vollständigen Diff seinem Auftrag zuordnen. | [Contracts und Acceptance](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/README_technical.md#10-akzeptanzkriterien-verifier) |
+| **Evidence und Gates** | Kriteriumsbezogene Nachweise prüfen und Required-, advisory- und Beobachtungswirkung unterscheiden. Statische Preflights stehen vor der kandidatenkontrollierten Acceptance-Ausführung. | [Gates und Evidence](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/pipeline_pr_gates.md) |
+| **Menschliche Freigaben und MANUAL-Acceptance** | Erforderliche Planfreigaben und manuelle Kriterien an ihren konkreten Gegenstand binden. PR und Review zeigen, welche Nachweise eine menschliche Entscheidung tragen und was noch offen ist. | [Freigabe- und Prüfablauf](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/README.md) |
+| **Workflowsteuerung** | Konfigurierte Ereignisse, Bedingungen und Arbeitsschritte verknüpfen Planning, Implementation, Prüfung und Review. Workflowprofile steuern, wann der nächste Schritt stattfinden darf. Dieser Ablaufgraph ist die vorhandene Workflow-Engine. | [Workflow-Engine und Profile](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/README_technical.md#5-workflow-engine) |
+| **Vorhandene SCM-Prüfergebnisse einordnen** | Gitea-Actions-Facts eines konkreten Runs lesend beurteilen und ihrem Prüfgegenstand zuordnen. Dieses advisory Assessment ergänzt die Nachweissicht; es startet keinen Job und erteilt keine Required- oder Mutationsauthority. | [Externe SCM-Check-Evidence](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/README_technical.md#externe-scm-check-evidence-advisory) |
+| **Integrierter Referenz-Worker** | Ein Issue in einen Plan, Änderungen im eigenen Run-Worktree und einen PR übersetzen. Planning, Implementation, Healing und Review verwenden ihre jeweiligen LLM-Aufgaben und Formatverträge. | [Issue → Plan → Code → PR](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/README.md) |
+| **Planprüfung und Klärung** | Explizit offene Anforderungen und beweisbare Widersprüche erkennen; bei Bedarf begrenzt Rückfragen stellen und Antworten revisionsgebunden in die Planbasis aufnehmen. | [Planning](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/pipeline_planning.md) |
+| **Healing und Patchverarbeitung** | Für unterstützte Fehler einen begrenzten Reparaturversuch durchführen; strukturierte Änderungen auf Scope, Ziel und Syntax prüfen und fehlgeschlagene Patchschritte zurückrollen. | [Implementation und Patchpfad](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/pipeline_issue_to_llm.md), [Evidence-Healing](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/pipeline_pr_gates.md) |
+| **Checkpoints, Replan und Recovery** | Laufzustand und Bindungen sichern, einen Auftrag neu planen und unterstützte Finalisierung nach erneuter Bindungsprüfung fortsetzen. Das hilft, Fehler und Neustarts gezielt zu bearbeiten. | [State und Wiederaufnahme](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/STATE_STORE.md), [Replan-Vertrag](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/OPERATING_RULES.md#r25--re-planning-widerruft-plan-und-freigabe-explizit) |
+| **SCM und externe Candidates** | Gitea-/GitHub-Adapter für Issues, Kommentare, Branches, PRs und SCM-Ereignisse nutzen. Separat erzeugte Git-Candidates können über den vorhandenen passiven Anschluss denselben gebundenen Prüfpfad nutzen. | [Adapter und Ports](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/README_technical.md#7-adapter-katalog), [Produktgrenze](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/adr/0678-product-boundary-and-integration-profile.md) |
+| **Watch, Idempotenz und Fehlerbehandlung** | Geeignete SCM-Aufträge beobachten, wiederholte Ereignisse behandeln und fehlgeschlagene Nachrichten über die Dead-Letter-Queue untersuchen. Notifications melden vorhandene Workflowereignisse. | [Slice-Katalog](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/README_technical.md#6-slice-katalog-31-slices), [Watch-Betriebsgrenze](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/OPERATING_RULES.md#watch-betriebsgrenze--genau-ein-synchroner-in-process-slot) |
+
+##### Modelle, Prompts und Ressourcen passend einsetzen
+
+| Fähigkeit | Was sie ermöglicht und wozu sie dient | Technische Vertiefung |
+|---|---|---|
+| **Mehrere LLM-Provider** | Adapter für Anthropic/Claude, DeepSeek, Gemini, OpenAI und OpenRouter sowie lokale Ollama-/LM-Studio-Endpunkte nutzen. Eine dateibasierte manuelle Request-/Response-Brücke ist ebenfalls vorhanden. | [Provider einrichten](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/agents/AGENT_CONFIGURATION_REFERENCE.md#provider-einrichten-und-gezielt-wechseln) |
+| **Per-Task-Routing und Fallbacks** | Provider, Modell, Timeout und Ausgabegrenze je Aufgabe konfigurieren. Explizite Fallbacks, begrenzte Retries und Circuit Breaker behandeln definierte Providerfehler. | [Effektive Route und Priorität](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/agents/AGENT_CONFIGURATION_REFERENCE.md#configquelle-und-tats%C3%A4chlich-gew%C3%A4hlte-route) |
+| **Tag-/Nacht-Routing** | Mit konfigurierten Task-Zeitfenstern, auch über Mitternacht, eine andere Provider-/Modellroute wählen. Die Zeitfenster folgen der lokalen Runtimezeit; im ausgelieferten Profil sind keine Schedules aktiv. | [Schedules](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/agents/AGENT_CONFIGURATION_REFERENCE.md#configquelle-und-tats%C3%A4chlich-gew%C3%A4hlte-route) |
+| **Rollenbezogene, editierbare Prompts** | Planning, Implementation, Review und Healing mit eigenen Systemprompts führen. Im Setup lassen sich allgemeine, provider- und modellspezifische Overrides pflegen; der Quellenindikator zeigt die tatsächlich aufgelöste Datei. | [Promptauflösung und Consumer](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/agents/AGENT_PROMPTS_AND_INSTRUCTIONS.md), [Dashboardeditor](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/DASHBOARD.md#schedule-und-systemprompt) |
+| **Token- und Workflowbudgets** | Sichtbare Ausgabe je Call und kumulative Tokenzulassung eines Workflows getrennt begrenzen. Reservierungen berücksichtigen auch Retries und Fallbacks; Metering macht Verbrauch und Preisprojektionen sichtbar. | [Budgets](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/README_technical.md#12-routing-schedules-und-budgets) |
+| **Qualitätsmetriken und passive Evaluation** | Gebundene Gate-/Providerbeobachtungen als Score-Serie nach Task, Provider und Modell untersuchen. Evaluation berechnet diese Werte ohne zusätzlichen produktiven LLM-Aufruf; Benchmark- und Kostenhinweise helfen bei der Modellkonfiguration. | [Qualitätsbeobachtung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/pipeline_evaluation.md), [Modellinformationen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/agents/AGENT_CONFIGURATION_REFERENCE.md) |
+
+##### Codekontext und Änderungen gezielt bearbeiten
+
+| Fähigkeit | Was sie ermöglicht und wozu sie dient | Technische Vertiefung |
+|---|---|---|
+| **AST-Analyse und Code-Skeletons** | Python per AST in Klassen, Funktionen, Variablen und lokale Aufrufbezüge zerlegen. JavaScript/TypeScript nutzt den optionalen tree-sitter-Parser; Go, SQL und strukturierte Konfiguration haben begrenzte Regex-/Struktur-Builder. Signaturen und Zeilenbereiche orientieren den Worker im Projekt. | [Skeleton-Builder und Sprachumfang](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/pipeline_issue_to_llm.md#k7--skeleton-builders) |
+| **Kontextaufbau, Suche und Dateiauswahl** | Issue-/Planpfade, Symbolreferenzen, Keyword-Grep und Architekturrollen kombinieren, um relevante Dateien und Ausschnitte bereitzustellen. Große Dateien liefern begrenzte Trefferregionen oder ein Signaturverzeichnis; gezielte SLICE-Anfragen laden Zeilen nach. | [Kontextwerkzeuge und Grenzen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/pipeline_issue_to_llm.md#kontextlebenszyklus-und-werkzeuggrenzen) |
+| **Scope- und Syntaxprüfung** | Änderungen gegen erlaubte und gesperrte Pfade, Contractscope und unterstützte Syntax prüfen. Python-AST und vorhandene Quality-Checks helfen, ungültige Änderungen früh zu erkennen. | [Quality-Adapter](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/README_technical.md#7-adapter-katalog), [PR-Gates](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/README_technical.md#9-pr-gates-13) |
+
+Die Symbolsuche erweitert Kontext heuristisch; sie ist kein allgemeiner
+semantischer Code-Abhängigkeitsgraph. Die Python-Aufrufbezüge gehören zum
+Skeleton, nicht zu einer vollständigen projektweiten Callgraphanalyse. Ein
+CSV-Import, CSV-Export oder eigener CSV-Auswertungspfad ist im aktuellen
+Produktbestand nicht implementiert; vorhandene Daten- und Exportwege verwenden
+unter anderem JSON, JSONL, SARIF und Markdown.
+
+##### Security, Privacy und Audit unterstützen
+
+| Fähigkeit | Was sie ermöglicht und wozu sie dient | Technische Vertiefung |
+|---|---|---|
+| **Security-Gates und Scanneranschlüsse** | Unter anderem hinzugefügte Diffzeilen auf Secrets prüfen, Pfadrisiken behandeln und konfigurierte externe Gate-/Scanner-Ergebnisse unter ihrem Evidencevertrag einbeziehen. Die konkrete Gate-/Profilwirkung ist einsehbar. | [Security-Model](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/README_technical.md#13-security-model), [Gates](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/README_technical.md#9-pr-gates-13) |
+| **Audit-Trail und Integritätsprüfung** | Ereignisse samt Korrelation und fachlicher Zuordnung in JSONL protokollieren; optional eine HMAC-Kette verwenden und mit `samuel audit verify` prüfen. Candidate-/SHA-/Contractbindungen machen die Herkunft einer Entscheidung untersuchbar. | [Audit](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/README_technical.md#14-audit-trail) |
+| **SARIF-Export und OWASP-Mappings** | Auditfindings als SARIF für weitere Analyse bereitstellen und passende Ereignisse mit versionierten OWASP-Risikozuordnungen erläutern. Das verbindet technische Befunde mit ihrer dokumentierten Risikoeinordnung. | [SARIF](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/README_technical.md#14-audit-trail), [Framework-Mappings](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/COMPLIANCE_FRAMEWORK_MAPPINGS.md) |
+| **DSGVO-/Privacyhilfen** | Konfigurierbares PII-Scrubbing vor LLM-Übermittlung, explizite Anonymisierung und Retentionplanung einsetzen. Die ausgelieferte Retention arbeitet report-only; begrenzte Erkennung und Betreiberpflichten sind dokumentiert. | [Privacy und Verarbeitung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/DSGVO_VVT.md) |
+| **AI-Act-bezogene Attribution** | Modellbeteiligung über Attribution, Git-Trailer, LLM-Telemetrie und Artikel-/Risikoklassenprojektionen sichtbar machen. Damit lassen sich technische Beiträge und Nachweise zuordnen. | [Attribution und rechtliche Einordnung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/AI_ACT_COMPLIANCE.md) |
+| **CRA-Querverweise** | Vorhandene technische Kontrollen und Evidence-Referenzen zu Risikoanalyse, sicherer Entwicklung, Schwachstellenbehandlung, Tests und Komponenteninformationen einordnen. Die Complianceansicht zeigt die versionierten Mappingdefinitionen; ihr Nutzen liegt in der nachvollziehbaren technischen Zuordnung. | [CRA-Mapping und tatsächlicher Umfang](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/COMPLIANCE_FRAMEWORK_MAPPINGS.md) |
+
+##### Bedienen, betreiben und erweitern
+
+| Fähigkeit | Was sie ermöglicht und wozu sie dient | Technische Vertiefung |
+|---|---|---|
+| **Dashboard** | Status, Activity, Workflow/Stages, Gates/Acceptance, Probleme, Logs, Security und Compliance verfolgen. LLM-/Kosten- und Qualityansichten zeigen Routen, Calls, Verbrauch und Score-Serien; Self-Check bietet eine aktive Diagnose. | [Ansichten und reale datierte Aufnahmen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/DASHBOARD.md) |
+| **Setup und Settings** | SCM-/Projekt-/LLM-Konfiguration, Tasks, Schedules, Prompts, Flags, Labels, DLQ und vorhandene Identityoptionen bedienen. Setup schreibt mit passender Permission; Production zeigt gespeicherte und effektive Konfiguration im eingefrorenen Modus. | [Settings](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/DASHBOARD.md#settings-vollst%C3%A4ndig-erkl%C3%A4rt), [Installation und Konfiguration](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/INSTALL.md) |
+| **REST-API und CLI** | Aufträge, Planfreigaben und Diagnose über definierte Bedienwege ausführen; Status, Konfiguration und Evidence über permissiongebundene HTTP-Routen abfragen. `samuel doctor`, Health und Auditprüfung erschließen den Betrieb. | [CLI](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/README_technical.md#16-cli-reference), [API](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/README_technical.md#18-api-endpoints) |
+| **Persistenz und Betriebsdiagnose** | Authorityrecords, Intents, Checkpoints und Beobachtungen in SQLite bewahren; Workspace-Registry, Health-/Readinessprojektion und Restore-/Reconcilepfade unterstützen Neustart und Fehlersuche. | [State Store](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/STATE_STORE.md), [Installations-/Restorevertrag](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/INSTALL.md) |
+| **Dokumentation und Wiki** | Drei Verständnistiefen, vollständigen Dokumentindex, generierte Runtime-Referenz und quellgebundene Abschnitte nutzen. Bestehende Prüfwerkzeuge erkennen Struktur-/Quelldrift; der Wiki-Build projiziert gepflegte Dokumente und veröffentlicht ausschließlich integrierten Main. | [Dokumentindex](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/README.md), [Docs-as-Code/Wiki](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/README_technical.md#23-deterministischer-wiki-build) |
+| **Erweiterungen** | Bestehende Ports/Registries für Provider, Gates und Skeleton-Builder verwenden. Der öffentliche Extension-Datenvertrag nimmt exakt gebundene statische Dokumentinventare an; die optionale Documentation Extension ist ausgeliefert deaktiviert. | [Erweiterungspunkte](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/README_technical.md#22-erweiterung), [Extension Contract](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/EXTENSION_CONTRACT.md) |
+| **Self-Mode** | Im dafür eingerichteten Sourcecheckout Änderungen an S.A.M.U.E.L. selbst als reguläre Candidates bearbeiten und diagnostizieren. Auch hier gelten Auftrag, Prüfungen und Freigaben. | [Self-Mode](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/README_technical.md#11-self-mode) |
+
+#### Für wen das hilfreich ist
+
+| Zielgruppe | Konkrete Aufgaben mit S.A.M.U.E.L. |
+|---|---|
+| Softwareentwicklung und Engineering | Einen Auftrag planen und bearbeiten; Candidate, Scope und Acceptance gemeinsam prüfen und Fehler einem konkreten Schritt zuordnen. |
+| DevOps und Infrastruktur | Installation und wirksame Konfiguration betreiben; Läufe, Diagnose, Checkpoints und unterstützte Wiederaufnahme nachvollziehen. |
+| Plattformteams | Vorhandene Producer- und Evidencepfade an einen gemeinsamen Prüfgegenstand anschließen und ihre Rechte und Profile sichtbar machen. |
+| Security und DevSecOps | Kontrollwirkung, Scannerbefunde und Risiken demselben Candidate und derselben Policy zuordnen. |
+| Compliance, Audit und Risikomanagement | Herkunft von Entscheidungen, Attribution und Nachweisen untersuchen sowie technische Privacyhilfen einsetzen. |
+| Engineering-Leitung und technische Produktverantwortliche | Offene Kriterien, Prüfergebnisse und die Grundlage einer menschlichen Mergeentscheidung finden. |
+| Unternehmen mit besonderen Nachweisanforderungen | Version, Policy, Konfiguration und Evidence einer benannten Referenzkombination zuordnen. |
+
+Diese Aufgaben gibt es auch außerhalb regulierter Branchen. Der zusätzliche
+Aufwand für Verträge, Betrieb und Nachweise muss zum Anwendungsfall passen.
+[Anwendungsfälle, Alternativen und offene Nutzenbelege](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/PRODUCT_VALUE_AND_EVIDENCE.md)
+erklären Voraussetzungen, Stakeholderaufwand und Fälle, in denen eine bestehende
+SCM-/CI-/Reviewtoolchain ausreicht. Vergleichbare praktische Wirksamkeits- und
+Aufwandsmessungen bleiben dort ausdrücklich als offene Nachweise erkennbar.
+
+#### Ein Beispiel
+
+##### KI schreibt Code. Wer behält die Änderung bis zum Merge im Blick?
+
+Coding-Agenten wie Claude Code, Codex oder aider können Änderungen entwerfen,
+Tests ergänzen und Code für einen Pull Request vorbereiten. Das Team übernimmt
+anschließend die Verantwortung: Was wurde verändert? Passt es zum Auftrag?
+Welche Prüfungen tragen die Entscheidung, und was muss ein Mensch beurteilen?
+
+Diese Arbeit ist in der Praxis sichtbar: In der
+[Stack-Overflow-Entwicklerbefragung 2025](https://survey.stackoverflow.co/2025/ai#ai-tool-frustrations)
+schildern Befragte zusätzliche Fehlersuche an fast richtigen KI-Lösungen.
+[DORA 2025](https://dora.dev/research/2025/dora-report/) betrachtet den gesamten
+Entwicklungsprozess und beschreibt KI als Verstärker vorhandener Stärken und
+Schwächen. Die [Quellenauswertung mit Forschung und konkreten Praxisberichten](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/PRODUCT_VALUE_AND_EVIDENCE.md#ki-code-im-review-und-betrieb-forschung-und-praxisberichte)
+unterscheidet Befragung, beobachtete Zusammenhänge und einzelne Erfahrungen.
+
+##### Ein Arbeitstag mit mehreren Änderungen
+
+Stellen wir uns ein Team vor, das eine Webanwendung mit REST-API, Datenbank und
+angebundenen Diensten betreibt. Vier Issues stehen an:
+
+- Eine neue API-Funktion für den Datenexport.
+- Ein Fehler in der Berechtigungsprüfung.
+- Eine Änderung am Datenbankschema.
+- Ein dringender Bugfix an einer bestehenden Schnittstelle.
+
+Menschen und unterschiedliche Coding-Agenten bearbeiten diese Aufträge und
+bereiten Pull Requests vor. Währenddessen müssen dieselben Reviewer und
+DevOps-Teams die Ergebnisse verstehen, prüfen und integrieren. Im folgenden
+Beispiel begleitet S.A.M.U.E.L. den Exportauftrag; die parallelen Änderungen
+kommen aus dem übrigen Teamprozess.
+
+**Im Review geht es um den Auftrag und den ganzen Diff.** Für den Export soll
+etwa gelten: Nur berechtigte Nutzer erhalten die vorgesehenen Daten, vorhandene
+API-Antworten bleiben kompatibel und die vereinbarten Tests prüfen diese Fälle.
+Auch bei grüner CI muss der Reviewer beurteilen, ob der Code diese Anforderungen
+umsetzt und ob zusätzliche Dateien oder Abhängigkeiten zum Auftrag gehören.
+
+**Parallele Änderungen verändern die Prüfgrundlage.** Während der Export-PR
+geprüft wird, landet die Berechtigungskorrektur im gemeinsamen Branch. Oder ein
+Agent verändert nach einem fehlgeschlagenen Test seinen eigenen PR noch einmal.
+Das Team muss prüfen, welche Tests und Freigaben zum neuen Stand passen. SCM,
+Branchschutz, Merge Queues und erneute CI-Läufe liefern dafür bereits wichtige
+Bausteine.
+
+**DevOps und Security brauchen den Zusammenhang.** CI, Tests und Scanner
+liefern unterschiedliche Ergebnisse. Für den Exportauftrag muss erkennbar sein,
+welcher Check verpflichtend war, welcher nur einen Hinweis lieferte und auf
+welchen Code sich der Befund bezieht. Bei einem unterbrochenen Lauf hilft die
+Zuordnung, den betroffenen Arbeitsschritt und seine Fehler zu finden.
+
+**Später zählt die Entstehung der Entscheidung.** Bei einem Fehler oder einem
+Audit möchte das Team wissen: Wer hat den Export beauftragt? Welcher Diff wurde
+geprüft? Welche Modell- und Werkzeuginformationen wurden erfasst? Welche
+Kriterien waren erfüllt, welche Freigaben lagen vor? Diese Informationen sollen
+während der Arbeit zusammenpassen und anschließend auffindbar bleiben.
+
+##### Wie S.A.M.U.E.L. das Team dabei unterstützt
+
+**Der Auftrag gibt die Richtung vor.** Das Issue enthält den gewünschten Export,
+seinen erlaubten Umfang und überprüfbare Akzeptanzkriterien. Der integrierte
+Referenz-Worker kann daraus einen Plan, Änderungen und Tests erstellen und den
+Pull Request vorbereiten. Das aktive Workflowprofil bestimmt die erforderlichen
+Freigaben. Ein eingerichteter Watchpfad kann ein mit `ready-for-agent` markiertes
+Issue aufnehmen; Projektbindung, Konfiguration und Readiness gehören zum Einstieg.
+
+**Die Prüfungen gehören zu einer bestimmten Änderung.** S.A.M.U.E.L. bindet den
+Candidate – den konkreten Änderungsvorschlag – an Repository, Ausgangs- und
+Änderungscommit, Acceptance Contract und Policy. Der Contract hält Auftrag und
+Kriterien fest; die Policy bestimmt die Wirkung der Prüfungen. Statische
+Preflights stehen vor der Ausführung kandidatenkontrollierter Acceptance-Tests.
+Required-Fehler blockieren an ihrer vorgesehenen Grenze, advisory Ergebnisse
+liefern Hinweise. So kann das Team unterscheiden, was tatsächlich geprüft wurde
+und welche Bedeutung das Ergebnis für diesen Candidate hat.
+
+**Bestehende Werkzeuge arbeiten weiter mit.** Git, CI/CD und Scanner behalten
+ihre Aufgaben. Unterstützte Prüfergebnisse werden über ihre vorhandenen
+Evidenceverträge einbezogen. Alternativ lässt sich ein extern erzeugter
+Git-Candidate über den passiven Anschluss bewerten, wenn Auftrags-, Freigabe-
+und Quellenbindungen passen. Dieser passive Prüfweg bleibt von der aktiven
+PR-Erstellung des Referenz-Workers getrennt.
+
+**Der Reviewer erhält eine zusammenhängende Entscheidungsgrundlage.** Der PR
+verbindet den Auftrag mit dem Diff, den Akzeptanzkriterien, Gate-Ergebnissen und
+den zugehörigen Commit-/Contract-/Policyinformationen. Offene MANUAL-Kriterien
+benötigen ihre passenden menschlichen Nachweise. Passive Qualitätsbeobachtungen
+lassen sich getrennt im Dashboard und ihren Score-Serien untersuchen. Der
+Reviewer kann damit gezielt entscheiden, welche fachlichen Fragen noch offen
+sind, statt Prüfergebnisse ohne Zusammenhang zusammensuchen zu müssen.
+
+**Neue Änderungen bekommen eine passende Neubewertung.** Wenn der Agent den
+Export-Diff verändert oder relevante Grundlagen wechseln, prüft der bestehende
+Vertrag die Gültigkeit der zugeordneten Nachweise und Freigaben erneut. Ein
+früherer grüner Lauf wird nicht ungeprüft auf einen anderen Head übertragen.
+Der Mensch prüft die Änderung und entscheidet im beschriebenen Reviewweg über
+den Merge. Der optionale Produkt-Auto-Merge ist standardmäßig ausgeschaltet und
+hat eigene Voraussetzungen.
+
+**Die Laufspur entsteht während der Entwicklung.** Gebundene Prüfresultate,
+Entscheidungen und Auditereignisse lassen sich zum jeweiligen Auftrag und
+Änderungsstand zurückverfolgen. DevOps findet Laufzustände, Konfiguration und
+Fehler; Security die Befunde und ihre Kontrollwirkung; Engineering-Leitung den
+Prüf- und Freigabestand. Compliance und Audit können die vorhandenen zugeordneten
+Nachweise untersuchen. Diese Funktionen sind auch für ein gewöhnliches
+Webentwicklungsteam nützlich.
+
+##### Vom Einstieg zur späteren Nachvollziehbarkeit
+
+Für das Beispiel führt der praktische Weg durch sechs Schritte. Jeder Einstieg
+verweist auf die vorhandene Fachanleitung für genau diese Aufgabe:
+
+| Schritt | Was du konkret tust | Einstieg |
+|---|---|---|
+| **1. Einrichten** | Release installieren, Projekt/SCM/Modelle konfigurieren und Diagnose prüfen. | [Installation und Setup](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/INSTALL.md) |
+| **2. Auftrag vorbereiten** | Issue, erlaubte Änderungen und prüfbare Kriterien festhalten; Plan und nötige Freigabe verstehen. | [Referenzstrecke: Auftrag und Plan](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/README.md#end-to-end-ablauf-authority-und-sichtbarkeit) |
+| **3. Bearbeitung starten** | Das vorbereitete Issue über `samuel run` oder den eingerichteten Watchpfad bearbeiten lassen. | [CLI: Workflow starten](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/README_technical.md#16-cli-reference) |
+| **4. Verlauf und Fehler ansehen** | Lauf, Stages, Gates und offene Kriterien im Dashboard verfolgen; Fehler dem Arbeitsschritt zuordnen. | [Dashboard: Wege nach Aufgabe](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/DASHBOARD.md#aufgabenweg-und-wirksame-konfiguration) |
+| **5. PR prüfen und mergen** | Diff, Pflichtprüfungen, offene MANUAL-Kriterien und Review zusammen beurteilen; menschlich entscheiden. | [Acceptance und Gates](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/pipeline_pr_gates.md) |
+| **6. Später nachvollziehen** | Zugeordnete Prüfresultate und Auditspur lesen; die vorhandene Auditkette mit `samuel audit verify` prüfen. | [Audit-Trail](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/README_technical.md#14-audit-trail) |
+
+Bei einem expliziten Replan verlangt R25 eine neue menschliche Freigabe. Die
+[Replan-Referenz](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/README_technical.md#argumente-voraussetzungen-und-ergebnisgrenzen)
+beschreibt die bekannte begrenzte Durchsetzungslücke. Die vollständige
+[Referenzstrecke](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/README.md) erklärt außerdem
+begrenztes Healing und unterstützte Wiederaufnahme.
+
+##### Softwareänderungen im Zusammenhang verstehen
+
+Der Governance-Core verbindet Auftrag, Änderung, Prüfungen und Entscheidungen.
+Der Referenz-Worker bietet einen ausführbaren Weg innerhalb dieser Architektur;
+der Core kann auch einen passend gebundenen externen Candidate bewerten. Das
+Team erhält damit eine gemeinsame Grundlage für Entwicklung, Review, Betrieb
+und spätere Nachvollziehbarkeit.
+
+*Trust the change, not the producer.*
+
+<a id="was-vorhanden-ist-und-wo-die-grenzen-liegen"></a>
+#### Heutige Einsatzgrenzen
+
+S.A.M.U.E.L. ist im veröffentlichten Alpha-/Referenzstadium. Für neue
+Testinstallationen gilt der neueste veröffentlichte Alpha-Release mit seinem verifizierten Manifest. [Produktstatus](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/status/CURRENT_PRODUCT_STATUS.md),
+[Capability-/Wirksamkeitsmatrix](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/CAPABILITY_MATRIX.md) und
+[Versionspolitik](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/VERSIONING.md) unterscheiden Implementierung, aktive
+Konfiguration, Tests und die Reichweite realer Abnahmen. Eine erfolgreiche Installation oder grüne CI ist kein vollständiger
+Golden-/D0- oder Einsatznachweis.
+Wheel- und OCI-Nachweise gelten für ihre jeweilige Installation: ein OCI-Nachweis qualifiziert
+keine Wheelinstallation;
+`container.reference` im Manifest bindet das unveränderliche Image.
+
+Für den heutigen Einsatz sind besonders diese Grenzen relevant:
+
+- **Freigabe:** Score, Dashboardanzeige und Producerurteil erteilen keine
+  Freigabe. MANUAL-Kriterien benötigen echte menschliche Receipts; in diesem
+  Projekt bleibt der Merge menschlich. Die relevante R25-Replan-Lücke steht
+  im Beispiel und in der technischen Referenz.
+- **Ausführung und Integration:** Lokale Candidateausführung ist keine
+  allgemeine Prozesssandbox. Passive Candidate-/SCM-Evidenceanschlüsse
+  steuern keinen universellen aktiven Fremdworker. Externe Ausführung benötigt
+  ihre eigene qualifizierte Bindung.
+- **Betrieb:** Modellzugang, SCM-Rechte und effektive Konfiguration sind
+  installationsbezogen. Tokenbudgets sind keine Geldkostengarantie;
+  Checkpoints erlauben kein beliebiges Resume eines halben LLM-Aufrufs.
+- **Security und Compliance:** Begrenzte Scanner-/PII-Erkennung, SARIF-Export,
+  OWASP-/AI-Act-Mappings und Attribution unterstützen Prüfung und Betrieb;
+  sie ersetzen keine vollständige Sicherheits- oder Rechtsabnahme. SARIF ist
+  Export, kein allgemeiner Scanner-Ingest.
+- **Erweiterungen und Dokumentation:** Ports und Datenverträge sind konkrete
+  Anschlusswege, kein allgemeiner Pluginhost. Dokument- und Bildbindungen
+  erkennen Quelldrift; fachliche Wirkung und Verständlichkeit brauchen Review.
+
+Die verlinkten Fachreferenzen halten Einzelgrenzen und historische Evidence
+vollständig erreichbar. `v2.0.0a15` bleibt historische Teilevidence ohne
+vollständigen Funktions- oder D0-PASS; die
+[damaligen Nachweise](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/status/CURRENT_PRODUCT_STATUS.md) bleiben erhalten. Zielbilder bleiben im
+[Produktgrenzen-ADR](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/adr/0678-product-boundary-and-integration-profile.md)
+als Zielbilder erkennbar.
+
+#### Zusammenspiel mit anderen Werkzeugen
+
+Die folgenden Einordnungen beschreiben Aufgaben, keine allgemeine
+Rangfolge. Funktionen können sich überschneiden. Ein Werkzeug kann eigene
+Policies und Freigaben besitzen; seine Nennung bedeutet noch keinen aktiven
+S.A.M.U.E.L.-Adapter.
+
+| Werkzeugart | Typischer dokumentierter Schwerpunkt | Einordnung zu S.A.M.U.E.L. |
+|---|---|---|
+| [aider](https://aider.chat/docs/index.html) | Terminalgestützte Zusammenarbeit am Code, einschließlich [Lint-/Testintegration](https://aider.chat/docs/usage/lint-test.html). | Kann eine Änderung erzeugen und prüfen; die zusätzliche Frage ist, wie Auftrag, Candidate und Evidence im Teamprozess zusammengebunden werden. |
+| [Claude Code](https://code.claude.com/docs/en/overview) | Agentische Codearbeit mit Datei-, Befehls- und Git-/PR-Werkzeugen sowie eigenen Integrationsmöglichkeiten. | Überlappung mit Workeraufgaben; keine Behauptung fehlender eigener Steuerung oder eines universellen aktiven Anschlusses. |
+| [Codex](https://developers.openai.com/api/docs/guides/code-generation) | Schreiben, Review und Debugging von Code; der [Harness](https://developers.openai.com/blog/codex-as-a-platform) besitzt auch Werkzeug-, Zustands-, Sandbox- und Approvalmechanismen. | Coding-Agent und mögliche vorhandene Prozessbausteine; S.A.M.U.E.L. muss seinen zusätzlichen Nutzen am konkreten gebundenen Änderungsprozess zeigen. |
+| [LangGraph](https://docs.langchain.com/oss/python/langgraph/overview) | Agentenorchestrierung mit dauerhafter Ausführung, Persistenz und menschlichen Eingriffen. | Allgemeine Orchestrierung; S.A.M.U.E.L. implementiert einen konkreten Änderungs-, Evidence- und Entscheidungsvertrag. |
+| [CI/CD, etwa GitHub Actions](https://docs.github.com/en/actions/get-started/understand-github-actions) | Build-, Test- und Deploymentabläufe mit konfigurierbaren Regeln. | Ausführungs-/Integrationsinfrastruktur; ein Ergebnis muss für den jeweiligen S.A.M.U.E.L.-Claim passend gebunden sein. |
+| [Scanner, etwa CodeQL](https://docs.github.com/en/code-security/concepts/code-scanning/code-scanning) | Security-/Fehleranalyse und Befunde, auch über SARIF. | Fachliche Evidence; ihre Annahme, Reichweite und Wirkung folgen dem konkreten Vertrag. |
+| [Policywerkzeuge, etwa OPA](https://www.openpolicyagent.org/docs) | Strukturierte Eingaben mit Rego auswerten; die Anwendung setzt die Entscheidung durch. | Eigene Gate-/Policyverträge erfüllen einen konkreten Zweck; eine vorhandene Policyintegration kann bereits ausreichen. Keine aktive OPA-Anbindung zugesagt. |
+| [Provenance, etwa in-toto](https://in-toto.io/) und [SLSA v1.2](https://slsa.dev/spec/v1.2/verifying-artifacts) | Herkunft, Schritte und erwartete Herstellungsbedingungen überprüfen. | Vergleichbare Nachweisbindungen ersetzen keine fachliche Acceptance; kein aktiver Anschluss oder erreichtes SLSA-Level aus dieser Nennung. |
+
+Der [Vergleich konkreter Aufgaben](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/PRODUCT_VALUE_AND_EVIDENCE.md)
+bezieht bestehende Branchschutz-/Reviewregeln und Fälle ohne ausreichenden
+Zusatznutzen ein. Er ist kein ausgeführter Vergleichsbenchmark.
+
+Primärquellenstand: 11.10.2026. Keine Preis-,
+Benchmark-, Integrations- oder Sicherheitsüberlegenheit wird daraus abgeleitet.
+
+#### Einstieg und Vertiefung
+
+- **Installieren und betreiben:** [INSTALL](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/INSTALL.md), einschließlich
+  offiziellem OCI-Weg, Projektbindung, Konfiguration und Restoregrenzen.
+- **Architektur verstehen:** [Technischer Überblick](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/TECHNICAL_OVERVIEW.md).
+- **Eine Funktion nachvollziehen:** [Advanced-Referenz](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/README_technical.md),
+  [Dashboard](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/DASHBOARD.md), [State/Recovery](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/STATE_STORE.md) und
+  [vollständiger Dokumentbestand](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/README.md).
+- **Beitragen:** [CONTRIBUTING](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/CONTRIBUTING.md). Dokumentationsrelevante
+  Änderungen pflegen Aussagen, Quellenbindungen und Prüfungen im selben PR;
+  auch neue Funktionen ohne bisheriges Binding und geänderte fachliche
+  Wirkungen werden geprüft. Automatische Strukturhinweise ersetzen diesen
+  Review nicht.
+
+Für einen Entwicklungs-/Evaluationscheckout beginnt die Installation so:
+
+```bash
+git clone <repo-url> samuel && cd samuel
+release_tag='<tag aus dem verifizierten neuesten Release-Manifest>'
+git checkout "$release_tag"
+./install.sh
+```
+
+Der manifestgebundene Wheel-/OCI-Betriebsweg und seine Voraussetzungen stehen
+in [INSTALL](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/INSTALL.md); dieser Checkout ist kein neuer Qualificationnachweis.
+
+Der Name S.A.M.U.E.L. ist zugleich eine persönliche Hommage des
+Projektgründers an seinen Sohn Samuel und ein technisches Wortspiel, das dem
+Projekt von Anfang an seinen Namen gegeben hat.
+
+Die Langform des Namens lautet „Sicheres Autonomes Mehrschichtiges
+Ueberwachungs- und Entwicklungs-Logiksystem“. Autonomie bezeichnet den
+optionalen Workerablauf und ist keine Sicherheits- oder Compliancegarantie.
+
+#### Frühere Detailabschnitte finden
+
+Die bisherigen Direktlinks bleiben gültig und führen zu den vollständigen
+Fachbeschreibungen. Produktzweck und aktueller Nachweisstatus stehen oben.
+
+| Bisheriger Einstieg | Maßgebliche Detailbeschreibung |
+|---|---|
+| <a id="wie-ein-issue-durch-samuel-laeuft"></a>Wie ein Issue durch S.A.M.U.E.L. laeuft | [Referenzablauf und getrennte Authorities](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/README.md) |
+| <a id="1-planning--issue--plan"></a>1. Planning — Issue → Plan | [Planning P1–P10](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/pipeline_planning.md) |
+| <a id="2-implementation--plan--code"></a>2. Implementation — Plan → Code | [Kontext und Implementation K1–K16](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/pipeline_issue_to_llm.md) |
+| <a id="3-pr-gates--candidate--freigabeentscheidung"></a>3. PR-Gates — Candidate → Freigabeentscheidung | [Subject, Preflight und Acceptance](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/pipeline_pr_gates.md) |
+| <a id="4-evaluation--gebundene-qualitätsbeobachtung"></a>4. Evaluation — gebundene Qualitätsbeobachtung | [Passive, nicht bindende Qualitätsbeobachtung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/pipeline_evaluation.md) |
+| <a id="querschnittsmechanismen"></a>Querschnittsmechanismen | [Security, Audit und Resilienz](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/README_technical.md#13-security-model) |
+| <a id="funktions-uebersicht"></a>Funktions-Uebersicht | [Vollständige Funktionswege](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/README.md) |
+| <a id="issue-zu-pr-pipeline"></a>Issue-zu-PR-Pipeline | [Referenz-Worker](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/README.md) |
+| <a id="multi-provider-llm"></a>Multi-Provider-LLM | [Provider, Fallback und effektive Konfiguration](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/agents/AGENT_CONFIGURATION_REFERENCE.md) |
+| <a id="per-task-routing-mit-tagnacht-schedule"></a>Per-Task-Routing mit Tag/Nacht-Schedule | [Taskrouting und deaktivierter Standard-Schedule](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/agents/AGENT_CONFIGURATION_REFERENCE.md) |
+| <a id="workflow-engine"></a>Workflow-Engine | [Workflows und Freigabegrenzen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/README_technical.md#5-workflow-engine) |
+| <a id="pr-gate-registry"></a>PR-Gate-Registry | [Gatewirkung und bekannte Grenzen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/CAPABILITY_MATRIX.md) |
+| <a id="llm-code-kennzeichnung-eu-ai-act-art-50"></a>LLM-Code-Kennzeichnung (EU-AI-Act Art. 50) | [Technische Attribution und Rechtsgrenzen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/AI_ACT_COMPLIANCE.md) |
+| <a id="llm-qualitaetsmetriken"></a>LLM-Qualitaetsmetriken | [Messreihen und Aussagegrenzen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/pipeline_evaluation.md) |
+| <a id="akzeptanzkriterien-verifier"></a>Akzeptanzkriterien-Verifier | [Kriterien und gebundene Evidence](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/README_technical.md#10-akzeptanzkriterien-verifier) |
+| <a id="evidence-healing"></a>Evidence-Healing | [Begrenzter Korrekturversuch](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/pipeline_pr_gates.md) |
+| <a id="self-mode--selbst-anpassung-an-die-umgebung"></a>Self-Mode — Selbst-Anpassung an die Umgebung | [Self-Mode und reguläre Freigaben](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/README_technical.md#11-self-mode) |
+| <a id="web-dashboard"></a>Web-Dashboard | [Dashboard, Settings und Betriebsmodus](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/DASHBOARD.md) |
+| <a id="historische-dashboardbilder"></a>Historische Dashboardbilder | [Historische Bilder und Provenienz](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/DASHBOARD.md#historische-dashboardbilder) |
+| <a id="rest-api"></a>REST-API | [Routen, Rechte und Antwortsemantik](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/README_technical.md#18-api-endpoints) |
+| <a id="audit-trail-mit-owasp--und-ai-act-mapping"></a>Audit-Trail mit OWASP- und AI-Act-Mapping | [Audit, HMAC, SARIF und advisory Mappings](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/README_technical.md#14-audit-trail) |
+| <a id="pii-scrubbing-und-dsgvo-unterstützung"></a>PII-Scrubbing und DSGVO-Unterstützung | [Technische Privacyhilfen und Betreibervertrag](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/DSGVO_VVT.md) |
+| <a id="token-budgetpfade"></a>Token-Budgetpfade | [Call- und Workflowbudget, keine Geldkostengarantie](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/README_technical.md#12-routing-schedules-und-budgets) |
+| <a id="system-prompt-konfiguration"></a>System-Prompt-Konfiguration | [Tatsächliche Consumer und wirksame Promptauflösung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/agents/AGENT_PROMPTS_AND_INSTRUCTIONS.md) |
+| <a id="schnellstart"></a>Schnellstart | [Installation und Einstieg](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/INSTALL.md) |
+| <a id="cli-in-kurzform"></a>CLI in Kurzform | [Vollständige CLI](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/README_technical.md#16-cli-reference) |
+| <a id="weitere-dokumentation"></a>Weitere Dokumentation | [Vollständiger Bestand und Geltung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/README.md) |
+
+#### Lizenz
+
+Der gesamte Inhalt dieses Repositorys steht unter der **Apache License 2.0**. Der
+vollständige, maßgebliche Lizenztext liegt in [`LICENSE`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/LICENSE); die
+Paketmetadaten spiegeln ihn als SPDX-Ausdruck `Apache-2.0`.
+
+Es gibt keine separate Entitlement-Lizenz oder Premium-Laufzeitstufe.
+Die gültige [Entscheidung und ihre Umsetzung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/SAMUEL_DESIGN_DECISIONS.md#e6--premium-entfernen-in-zwei-getrennten-schritten)
+bleiben nachvollziehbar dokumentiert.
+
+> **Quellengebundener Abschnitt:** [`docs/PRODUCT_VALUE_AND_EVIDENCE.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/PRODUCT_VALUE_AND_EVIDENCE.md#entwicklungsproblem-nutzen-und-offene-nachweise) · Runtime-Referenz · `wiki.home.product-value-and-evidence`
+
+### Entwicklungsproblem, Nutzen und offene Nachweise
+
+[Produkt](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/README.md) · [Technischer Überblick](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/TECHNICAL_OVERVIEW.md) · [Dokumentwege](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/README.md)
+
+S.A.M.U.E.L. adressiert ein konkretes Koordinationsproblem: Auftrag, Änderung,
+Prüfergebnis und Entscheidung müssen zum selben Gegenstand gehören. Der Core
+bindet diese Informationen; der mitgelieferte Referenz-Worker kann zusätzlich
+Änderungen erzeugen. Ob diese Kombination einem bestimmten Team genug Arbeit
+oder Risiko erspart, um ihren Betriebsaufwand zu rechtfertigen, ist **offen**.
+Ein implementierter Kontrollpfad belegt noch keinen wirtschaftlichen Nutzen.
+
+Diese Untersuchung trennt lokale Produktquellen von externer Forschung.
+Produktbasis ist der integrierte Stand `8d06763ff5f00e49eb6e14d845108330a945c06c`;
+der fortgeschriebene Document Contract bindet die maßgeblichen Quellen.
+Externe Quellen wurden am **11.10.2026** geprüft. Ihre Ergebnisse betreffen
+jeweils die untersuchten Werkzeuge und Populationen, nicht S.A.M.U.E.L.
+
+#### Welches heutige Problem wird bearbeitet?
+
+Die Beispiele sind prüfbare Anwendungsfälle, keine Behauptung neu ausgeführter
+Kundenläufe. Die [Capabilitymatrix](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/CAPABILITY_MATRIX.md) enthält die konkreten
+Kontrollquellen, Regressionen und getrennten Qualificationgrenzen.
+
+| Situation und betroffene Rolle | Bereits vorhandene Lösung | Zusätzlicher technischer Beitrag von S.A.M.U.E.L. | Was als Nutzen noch zu messen ist |
+|---|---|---|---|
+| Ein Reviewer erhält einen grünen Check, danach verändert sich der PR-Head. | SCM-Branchschutz, an Commits gebundene CI-Checks und erneutes Review. | Subjectbindung verbindet Repository, Base/Head, Acceptance Contract und Policy; passende Evidence muss dieselbe Bindung erfüllen. [Prüfpfad](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/README_technical.md#9-pr-gates-13). | Weniger übersehene Fehlzuordnungen oder kürzere Reviewzeit gegenüber einem gut konfigurierten bestehenden Prozess: **UNKNOWN**. |
+| Ein Entwickler erfüllt Tests, während ein fachliches MANUAL-Kriterium offenbleibt. | Issuevorlage, Checkliste, Reviewfreigabe und organisatorische Abnahme. | Kriteriumsweise Verifikation trennt maschinelle Nachweise von menschlichen Receipts. [Acceptance](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/README_technical.md#10-akzeptanzkriterien-verifier). | Weniger vergessene Kriterien oder Nacharbeit: **UNKNOWN**; unpräzise Kriterien werden nicht automatisch fachlich richtig. |
+| Ein Plattformteam übernimmt Ergebnisse eines externen Producers. | CI-Artefakte, Signaturen, Provenanceprüfung und projektspezifische Integrationsskripte. | Passive Candidate-Einreichung nutzt den gebundenen Prüfpfad; externe SCM-Facts werden nur im vorhandenen advisory Assessment bewertet. [Integrationsgrenzen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/README_technical.md#externe-scm-check-evidence-advisory). | Weniger Integrations-/Pflegeaufwand: **UNKNOWN**. Kein universeller Workerhost, kein allgemeiner Scanner-Ingest, keine SLSA-Zertifizierung. |
+| Security oder Audit muss eine Entscheidung später nachvollziehen. | SCM-/CI-Historie, Auditlogs und bestehende Policy-/Provenancewerkzeuge. | Evidence-, Policy- und Subjectbezug sowie Auditspur erklären, worauf ein konkretes Ergebnis beruht. [Audit](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/README_technical.md#14-audit-trail). | Zeit bis zur belastbaren Rekonstruktion, Vollständigkeit und Aufbewahrung im realen Betrieb: **UNKNOWN**. Ein Mapping ist keine Rechtskonformität. |
+| Engineering betreibt wiederholte agentische Änderungsversuche. | Coding-Agent, CI und Review mit bestehenden Budget-/Zugriffsregeln. | Referenzpipeline mit Plan-/Patchgrenzen, begrenztem Healing und persistenter Tokenzulassung. [Pipeline](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/README.md), [Budget](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/README_technical.md#12-routing-schedules-und-budgets). | End-to-End-Durchlaufzeit, Fehler-/Abbruchrate und Gesamtkosten: **UNKNOWN**. Tokenlimits sind keine Geldkostengarantie; Modellqualität bleibt extern. |
+
+Die Aufgabe existiert auch bei manuell geschriebenem Code. Ein LLM ist keine
+Voraussetzung dafür, Nachweise einem Candidate zuzuordnen. Gleichzeitig lösen
+SCM, CI, Policy- und Provenancewerkzeuge bereits wesentliche Teilprobleme.
+Der beanspruchte Beitrag ist deren **konkrete vertragliche Zusammenführung**
+im vorhandenen Produktpfad. Ein Alleinstellungsmerkmal oder ein kausaler
+Mehrwert gegenüber einer vergleichbar eingerichteten Toolchain ist nicht belegt.
+
+#### Zielgruppen: Aufgaben, Aufwand und Grenzen
+
+Die folgende Zuordnung beschreibt, welche vorhandenen Informationen eine Rolle
+nutzen kann. Sie belegt keine gemessene Zeitersparnis oder Risikoreduktion.
+Die [Funktionsübersicht](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/TECHNICAL_OVERVIEW.md) erschließt die tatsächlichen Wege;
+Controls und Referenzqualification bleiben in der Capabilitymatrix maßgeblich.
+
+| Rolle und konkrete Aufgabe | Nutzbarer Produktpfad und Beispiel | Voraussetzungen, Aufwand und Grenze |
+|---|---|---|
+| **Entwickler:** Eine beauftragte Änderung fachlich fertigstellen. | Subject und kriteriumsweise Acceptance zeigen, auf welchen Candidate sich ein Test bezieht und welches MANUAL-Kriterium offen ist. [Acceptance](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/README_technical.md#10-akzeptanzkriterien-verifier). | Aussagekräftige Kriterien, passende Verifier und Review pflegen. Der Referenz-Worker ist optional; eigener Code ist über den vorhandenen passiven Pfad möglich. Ein grüner Test ersetzt kein menschliches Kriterium. |
+| **DevOps:** Einen fehlgeschlagenen oder unterbrochenen Lauf untersuchen. | Dashboard, State und Audit helfen, gespeicherte Ergebnisse, Bindungen und zulässige Wiederaufnahme zu unterscheiden. [Betrieb](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/INSTALL.md), [State](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/STATE_STORE.md). | Installation, wirksame Konfiguration, Rechte, Backup und Reconciliation betreiben. Runtime-State, Workspace-Registry und Worktrees sind getrennt; kein allgemeines Fortsetzen eines halben Modellaufrufs. |
+| **Plattformteams:** Ergebnisse unterschiedlicher Producer einordnen. | Passive Git-Candidates durchlaufen den vorhandenen gebundenen Prüfpfad; Gitea-Actions-Facts besitzen einen getrennten advisory Assessmentpfad. [Anschlussgrenzen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/README_technical.md#externe-scm-check-evidence-advisory). | Konkrete Adapter, Trustprofile, Subject und Permissions konfigurieren. Architektur-Austauschbarkeit ist kein implementierter universeller Workerhost; vorhandener Adapter ist keine Qualification jeder Umgebung. |
+| **Security/DevSecOps:** Reichweite eines Findings oder einer Kontrolle bewerten. | Die Capabilitymatrix nennt aktive beziehungsweise advisory Wirkung und Fehlersemantik; Audit/SARIF machen passende Findings untersuchbar. [Security](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/README_technical.md#13-security-model), [Audit](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/README_technical.md#14-audit-trail). | Regeln, Profile und Fachprüfer pflegen. Diff-Secret-Scan und Promptheuristiken besitzen begrenzten Scope; SARIF-Export ist kein allgemeiner Scanner-Ingest. |
+| **Engineering-Leitung:** Über eine konkrete Änderung mit offenen Punkten entscheiden. | Auftrag, Evidence, erforderliche Kriterien und Reviewbezug erklären die verfügbare Freigabegrundlage. [Referenzablauf](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/README.md). | Fachliche Verantwortung und echte menschliche Receipts bleiben bestehen. Score und Dashboardstatus verleihen keine Authority; Nutzen, Pflegekosten und Fehlalarme müssen gegenüber dem eigenen Prozess gemessen werden. |
+| **Compliance, Audit und Risikomanagement:** Die Herkunft einer Entscheidung prüfen. | Subject-/Policybezug, Auditspur und technische Framework-Zuordnungen liefern untersuchbare Informationen. [Mappings](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/COMPLIANCE_FRAMEWORK_MAPPINGS.md), [Auditvertrag](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/README_technical.md#14-audit-trail). | Betreiber müssen konkrete Zwecke, Aufbewahrung, Zugriff und rechtliche Eignung bewerten. Mapping, Attribution, Installation und Tests sind keine regulatorische Konformitätsbescheinigung. |
+
+Besondere Nachweisanforderungen können diese Aufgaben bündeln. Auch dann
+bleibt die [Referenzqualification](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/CAPABILITY_MATRIX.md#reale-referenzqualification)
+an ihre konkrete Kombination aus Version, Umgebung und Attempt gebunden.
+Eine Branche allein begründet weder einen ausreichenden Zusatznutzen noch
+die Eignung einer neuen Installation.
+
+#### Dieselbe Aufgabe mit vorhandenen Werkzeugen vergleichen
+
+Quellenstand **11.10.2026**. Verglichen werden dokumentierte Fähigkeiten für
+benannte Aufgaben, keine Gesamtprodukte oder Preise. Dies ist kein ausgeführter
+Vergleichsbenchmark. Andere Werkzeuge können eigene Policies, Approvals und
+Erweiterungen haben; aus dieser Auswahl folgt keine Aussage über fehlende
+Funktionen außerhalb der betrachteten Aufgabe.
+
+| Vergleichsaufgabe | Bereits dokumentierte Fähigkeit mit Primärquelle | Konkreter Bezug zu S.A.M.U.E.L. und offene Vergleichsfrage |
+|---|---|---|
+| **Code erzeugen, testen und zum Review bringen — Coding-Agent** | [GitHub Copilot auf GitHub](https://docs.github.com/en/copilot/concepts/copilot-surfaces/copilot-on-github) kann Aufgaben planen, Dateien ändern, Tests ausführen und PRs bearbeiten; Code-Review ist ebenfalls ein eigener Weg. Verfügbarkeit hängt von Plan und Organisationsregeln ab. | Überschneidung mit dem Referenz-Worker. Der eigene Core bindet zusätzlich Auftrag, Contract, Subject und Evidence an seinen Entscheidungsvertrag. Ob dies gegenüber der eingerichteten Agent-/SCM-Kombination hilft, muss konkret geprüft werden; keine Behauptung fehlender Governance beim Vergleichswerkzeug. |
+| **Geprüften Stand und Freigaben vor dem Merge absichern — SCM/CI** | [GitHub Branchschutz](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches) bietet erforderliche Statuschecks und Reviews sowie konfigurierbare Regeln zum Verwerfen veralteter Approvals bei Diffänderungen. | Ein bereits eingerichteter Prozess löst wesentliche Teile des Problems. Zu vergleichen ist, ob die zusätzliche kriteriumsweise Contract-/Policy-/Evidencebindung eine konkrete Lücke schließt. Grün allein ist weder hier noch im eigenen Produkt ein Nachweis aller fachlichen Kriterien. |
+| **Bestimmte Codeprobleme erkennen — Scanner** | [Semgrep-Regeln](https://docs.semgrep.dev/running-rules) definieren untersuchte Codemuster und erzeugen bei Treffern Findings; lokale YAML-Regeln und ausgewählte Regelsätze sind ausführbar. | Fachanalyse und Einordnung ihrer Evidence sind verschiedene Aufgaben. S.A.M.U.E.L. ersetzt keinen universellen Scanner. Sein SARIF-Pfad exportiert Findings; eine Semgrep-Nennung belegt weder einen aktiven Adapter noch allgemeinen SARIF-Ingest. |
+| **Strukturierte Eingaben anhand einer Policy entscheiden — Policywerkzeug** | [Open Policy Agent](https://www.openpolicyagent.org/docs) wertet strukturierte Eingaben mit Rego und Daten aus; die Anwendung setzt die Entscheidung durch. | Das eigene Produkt hat konkrete Policy-/Gateverträge für Softwareänderungen. Ein vorhandener OPA-basierter Prozess kann passende Regeln bereits umsetzen. Keine aktive OPA-Integration oder Überlegenheit wird daraus abgeleitet. |
+| **Herkunft und erwarteten Herstellungsweg prüfen — Provenance** | [in-toto](https://in-toto.io/) ordnet Lieferkettenschritte und zugehörige Nachweise; [SLSA v1.2](https://slsa.dev/spec/v1.2/verifying-artifacts) beschreibt unter anderem die Prüfung von Signatur, vertrauenswürdiger Builderidentität, Artefaktbezug und erwarteten Parametern. | Vergleichbar ist die explizite Bindung von Nachweis und Gegenstand, nicht automatisch dieselbe fachliche Acceptance. Provenance allein beweist keine Codekorrektheit. Weder ein aktiver in-toto-/SLSA-Anschluss noch ein erreichtes SLSA-Level ist hier zugesagt. |
+
+Für die Auswahl zählt die konkrete Lücke: Wer nur Codeassistenz, einen
+Fachscanner oder eine einzelne Provenanceprüfung benötigt, kann mit dem
+jeweiligen vorhandenen Werkzeug auskommen. Wer bereits verlässliche Kriterien,
+Headbindung, Reviewregeln und auffindbare Nachweise besitzt, sollte den
+zusätzlichen State-, Integrations- und Pflegeaufwand zuerst rechtfertigen.
+Ein negatives Ergebnis dieses Vergleichs ist zulässig. Fehlende empirische
+Nutzen-/Aufwandsdaten bleiben **UNKNOWN**; Produktumfang und Forschung ersetzen
+sie nicht.
+
+#### Welche Evidenz trägt welche Aussage?
+
+- **Technisch belegt:** Implementierung und benannte Regressionen zeigen
+  definierte Annahme-, Ablehnungs- und Fehlerpfade. Profil, Konfiguration und
+  Permissions bestimmen, welche Kontrolle tatsächlich wirkt.
+- **Begrenzt praktisch belegt:** Historische Installations- und
+  Referenznachweise gelten ausschließlich für ihr Subject, ihren Attempt und
+  ihre Umgebung. Die [Referenzqualification](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/CAPABILITY_MATRIX.md#reale-referenzqualification)
+  und das [Qualification-Runbook](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/runbooks/TEST_AND_QUALIFICATION_RUNBOOK.md)
+  bestimmen die Grenzen. Solche Nachweise sind kein kontrollierter Nutzenvergleich.
+- **Hypothese:** Gemeinsame Bindungen könnten Reviewfehler und manuelle
+  Nachweissuche reduzieren. Ohne Vergleichsdaten ist die Größe dieses Effekts
+  ebenso offen wie die Möglichkeit, dass zusätzlicher Aufwand überwiegt.
+- **Nicht belegt:** Allgemeine Produktivitätssteigerung, geringere Gesamtkosten,
+  vollständiger Schutz gegen Prompt Injection, allgemeine Fremdworkerqualification
+  oder regulatorische Konformität. Ein positiver Dokumentverständnistest würde
+  keine dieser Produktwirkungen messen.
+
+Die [Produktgrenzen-ADR](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/adr/0678-product-boundary-and-integration-profile.md)
+trennt Core, Referenzimplementierung und tatsächlich benötigte Adapter.
+Bestehende Grenzen gelten weiter: lokales IMPORT/TEST ist keine allgemeine
+Prozesssandbox; externe Evidence erhält nicht durch ihre Existenz Authority.
+Der passive Score ersetzt keine Freigabe. Die dokumentierte R25-Grenze im
+[CLI-Vertrag](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/README_technical.md#argumente-voraussetzungen-und-ergebnisgrenzen)
+bleibt ein tatsächlicher Vorbehalt, kein freigegebener Ausnahmeweg.
+
+#### Wann reicht ein bestehender Prozess aus?
+
+Bei einem kleinen Repository mit klaren Verantwortlichen, passenden
+Branchschutzregeln, verlässlicher CI und wenigen manuellen Abnahmen kann die
+vorhandene Toolchain ausreichen. Wenn Reviewende die benötigten Informationen
+bereits zuverlässig finden, ist zusätzlicher S.A.M.U.E.L.-Betrieb möglicherweise
+nicht gerechtfertigt. Gleiches gilt, wenn hauptsächlich Codevervollständigung,
+ein einzelner Scanner oder Build-Provenance gebraucht wird: Die jeweiligen
+Fachwerkzeuge bearbeiten diese Aufgaben direkt.
+
+Voraussetzungen und Aufwand sind konkret: Acceptance-Kriterien pflegen,
+aktive Profile und Rechte prüfen, SCM-/Providerzugänge betreiben, State und
+Arbeitsbereiche sichern, Updates und Fehlfälle bearbeiten sowie menschliche
+Reviews leisten. [Installation](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/INSTALL.md), [Dashboard](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/DASHBOARD.md) und
+[State/Recovery](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/STATE_STORE.md) beschreiben diese Aufgaben. Es liegen hier
+keine belastbaren gemessenen Personalstunden oder Total-Cost-of-Ownership-
+Werte vor. Auch ein Team mit hohen Nachweisanforderungen benötigt einen
+Vergleich mit seinen vorhandenen Kontrollen, statt allein deshalb einen
+positiven Zusatznutzen anzunehmen.
+
+Für eine spätere Nutzenmessung wären vorab gleichartige Aufgaben und eine
+vergleichbare Ausgangstoolchain festzulegen. Zu erheben wären Durchlauf- und
+Reviewzeit, übersehene Bindungs-/Acceptancefehler, Nacharbeit, Fehlalarme,
+Providerkosten sowie Einrichtungs- und Wartungsaufwand. Unterschiedliche
+Aufgabenschwierigkeit und Lernphasen müssen berücksichtigt werden. Dies ist
+ein Vorschlag für fehlende empirische Evidence, kein durchgeführter Versuch
+und keine neue blockierende Entwicklungsprüfung.
+
+#### Forschung und technische Entwicklung
+
+Die folgende Auswahl untersucht agentische Entwicklung, Governance,
+Software-Supply-Chain-Security und Nachweisbarkeit. Studien, Benchmarks und
+technische Empfehlungen haben unterschiedliche Aussagekraft; sie werden
+nicht zu einem gemeinsamen Wirksamkeitswert verrechnet.
+
+| Primärquelle und Stand | Tatsächlicher Befund bzw. Gegenstand | Methodische Grenze und Bezug zum Produkt |
+|---|---|---|
+| [Cui et al., drei Feldexperimente, Autorinnenverzeichnis / Management Science 2026](https://soniajaffe.com/research) | Randomisierter Zugang zu Codeassistenz in drei Unternehmen, zusammen 4.867 Entwickler; berichtet werden 26,08 % mehr erledigte Aufgaben, Standardfehler 10,3 %. | Misst einen anderen Eingriff und Output, nicht S.A.M.U.E.L., Reviewqualität oder agentische Governance. Kein übertragbares Einsparversprechen. |
+| [METR, Early-2025-RCT](https://metr.org/Early_2025_AI_Experienced_OS_Devs_Study-paper.pdf) | 16 erfahrene Open-Source-Entwickler bearbeiteten 246 Aufgaben in vertrauten Projekten; zugelassene damalige AI-Werkzeuge verlängerten die Bearbeitungszeit im Mittel um 19 %. | Spezifische Population und Werkzeuge von Februar–Juni 2025. Keine allgemeine Aussage über heutige Modelle, andere Teams oder sämtliche Entwicklungstätigkeiten. |
+| [METR, Methodenupdate vom 24.02.2026](https://metr.org/blog/2026-02-24-uplift-update/) | Die Folgestudie berichtet Selektionsprobleme bei Teilnehmenden und eingereichten Aufgaben sowie Messprobleme bei parallelen Agenten. METR bewertet die Daten als unzuverlässiges Signal für die aktuelle Effektgröße. | Weder die frühere Verlangsamung unverändert fortschreiben noch aus den neuen Rohschätzungen einen gesicherten heutigen Gewinn ableiten. Lokale Vergleichsmessung bleibt erforderlich. |
+| [AgentDojo, Debenedetti et al., NeurIPS 2024 / Originalarbeit](https://arxiv.org/abs/2406.13352) | Benchmark für Tool-Agenten mit 97 Aufgaben und 629 Sicherheitstestfällen untersucht Prompt-Injection-Angriffe und Abwehr. Angriffe verletzen einige, nicht sämtliche untersuchten Sicherheitsbedingungen. | Kontrollierte Aufgaben und konkrete getestete Modelle; keine universelle Angriffsrate. Begründet Prüfung untrusted Toolinhalte, beweist aber keinen Schutz des S.A.M.U.E.L.-Referenz-Workers. |
+| [NIST NCCoE, DevSecOps-Referenzmodell, Abschnitt 2.7; abgerufen 11.10.2026](https://pages.nist.gov/nccoe-devsecops/notational-reference-model.html#artificial-intelligence-new) | Behandelt übermäßige Agentenrechte, Kontextmanipulation und AI-Artefakte ohne Provenance/Freigabe. Die beschriebene aktuelle Demonstration arbeitet unter menschlicher Leitung; agentische Erweiterungen werden als spätere Phase benannt. | Technisches Referenzmodell, keine Vergleichsstudie und kein Gesetz. Stützt die Relevanz kontrollierter Übergänge; bestätigt keine konkrete Produktimplementation oder Wirksamkeit. |
+| [NIST SSDF 1.1, SP 800-218 / Projektübersicht](https://csrc.nist.gov/Projects/ssdf) | Risikobasierte sichere Entwicklung umfasst unter anderem dokumentierte Sicherheitsanforderungen und Provenance für Releasekomponenten. Auswahl berücksichtigt Aufwand, Anwendbarkeit und vorhandene Grundlagen. | Empfehlungen sind keine vollständige Checkliste oder Produktzertifizierung. Die Zuordnung eigener Controls muss separat geprüft werden; bloße Begriffsähnlichkeit reicht nicht. |
+| [SLSA v1.2, Build: Verifying artifacts](https://slsa.dev/spec/v1.2/verifying-artifacts) | Provenance muss geprüft werden: unter anderem Signatur, Artefaktdigest, vertrauenswürdige Builderidentität und erwartete Parameter. Die Vertrauensbasis ist explizit. | Herkunftsnachweis beweist keine fachliche Codekorrektheit. Vergleichbares Bindungsprinzip ist keine Behauptung einer aktiven SLSA-Integration oder eines erreichten SLSA-Levels. |
+
+#### KI-Code im Review und Betrieb: Forschung und Praxisberichte
+
+Ergänzender Quellenabgleich **12.10.2026** für das
+[README-Praxisbeispiel](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/README.md#ein-beispiel). Betrachtet wird die Arbeit
+nach der Codeerzeugung: fachliches Review, Integration, Fehlersuche und spätere
+Verantwortung. Die vorstehenden Studien und ihre Grenzen bleiben erhalten.
+
+| Quelle und tatsächlich geprüfter Stand | Aussage für Review und Betrieb | Aussagegrenze |
+|---|---|---|
+| [DORA 2024, Bericht v.2024.3](https://dora.dev/research/2024/dora-report/2024-dora-accelerate-state-of-devops-report.pdf), S.37–40; [Errata](https://dora.dev/research/2024/errata/) | Der untersuchte höhere AI-Adoptionswert hängt mit schnellerem Review und zugleich schlechteren Deliverykennzahlen zusammen. Die Autoren diskutieren größere Änderungen als mögliche Erklärung und betonen kleine Batches und robuste Tests. | Beobachtete Zusammenhänge, keine Messung zusätzlicher DevOps-Arbeitsstunden und kein experimenteller Nachweis dieser Erklärung. Belegt weder generell langsamere Reviews noch die Wirkung von S.A.M.U.E.L. |
+| [DORA 2025, öffentliche Berichtszusammenfassung](https://dora.dev/research/2025/dora-report/); [Versions-/Erratastand](https://dora.dev/research/2025/errata/) | KI wird als Verstärker bestehender organisatorischer Stärken und Schwächen eingeordnet. Der gesamte Entwicklungsprozess ist für die Wirkung relevant. | Die öffentlich gelesene Zusammenfassung ist kein eigener Reviewzeitbenchmark. Keine allgemeinen Mehraufwandszahlen daraus ableiten; der vollständige2025-PDF-Report wurde für diese Ergänzung nicht ausgewertet. |
+| [Stack Overflow Developer Survey 2025: AI tool frustrations](https://survey.stackoverflow.co/2025/ai#ai-tool-frustrations), [Methodik](https://survey.stackoverflow.co/2025/methodology) | Befragte nennen fast richtige KI-Ausgaben und zeitaufwendigere Fehlersuche als Frustrationen. | Selbstauskunft, Mehrfachauswahl, über eigene Kanäle rekrutierte Stichprobe. Keine objektive Zeitmessung oder repräsentative Aussage über sämtliche Entwickler/Teams. |
+| [Reddit: Reviewing coworkers’ AI-generated PRs](https://www.reddit.com/r/ExperiencedDevs/comments/1jfhqye/reviewing_coworkers_aigenerated_prs/), 20.03.2025 | Der Autor berichtet unnötige Änderungen, aufwendiges Review und Nacharbeit; er beschreibt auch einen nach Merge beschädigten Main. | Einzelner anonymer, nicht unabhängig verifizierter Erfahrungsbericht; keine Häufigkeitsstatistik, keine allgemeine Aussage über Coding-Agenten. |
+| [Reddit: Reviewing 2000 line AI Slop Pull Request](https://www.reddit.com/r/ExperiencedDevs/comments/1osyyci/reviewing_2000_line_ai_slop_pull_request/), 09.11.2025 | Der Autor beschreibt Reviewaufwand und ein paralleles Architekturpattern; zusätzliche Wartung, Support und Fehlersuche befürchtet er für das Team. | Der KI-Ursprung ist seine Einschätzung. Späterer Betriebsaufwand ist eine Erwartung, keine beobachtete Ausfall- oder DevOps-Zeitmessung. Nicht repräsentativ. |
+
+**Ableitung für das Beispiel:** Nacharbeiten und Zuordnungsprobleme sind
+konkret berichtete Erfahrungen; ihre Größe hängt von Aufgabe, Team und Prozess
+ab. Die bestehende METR-Studie ergänzt eine auf ihre Population begrenzte
+experimentelle Zeitmessung. Die Befunde tragen ein Beispielszenario, in dem
+mehrere Änderungen Review und Betrieb beanspruchen. Sie tragen keine allgemeine
+Behauptung, dass KI immer schneller programmiert oder überall mehr
+DevOps-Arbeit erzeugt.
+
+**Konkreter Produktbeitrag:** Die vorhandene Subject-/Contract-/Policybindung,
+PR-Auftrags-/Gate-/Acceptanceinformationen und Lauf-/Auditsicht ordnen
+Änderungen und Nachweise im unterstützten Workflow zu. Große PRs werden dadurch
+nicht automatisch sinnvoll klein, parallele Agenten nicht universell gesteuert
+und das fachliche Review nicht ersetzt. Ob diese Zuordnung im Team tatsächlich
+Such-, Review- oder Betriebszeit spart, bleibt durch einen passenden Vergleich
+zu messen; die oben genannten Messgrößen gelten weiter.
+
+**CRA im selben Zusammenhang:** Das vorhandene
+[CRA-Mapping](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/COMPLIANCE_FRAMEWORK_MAPPINGS.md) bietet technische Querverweise zu
+Controls und Evidence-Referenzen, zum Beispiel für sichere Entwicklung,
+Schwachstellenbehandlung, Tests und Komponenteninformationen. Das Dashboard
+zeigt die Definitions-/Mappingversionen. Das ist die implementierte advisory
+Zuordnung; der aktive Pack-/Policy-Vollumfang und seine eigene Runtimeabnahme
+bleiben im zuständigen #873-Scope. Fehlende SBOM- oder Incidentnachweise
+entstehen nicht durch ein Mapping. Anwendungsbereich und rechtliche Erfüllung
+sind gesondert zu beurteilen.
+
+#### Was folgt daraus für die zukünftige Relevanz?
+
+**Belegte Entwicklung:** Es gibt empirische Untersuchungen von Codeassistenz,
+Agenten-Sicherheitsbenchmarks und ausgearbeitete Vertrauens-/Provenanceverträge.
+Die Quellen zeigen zugleich, dass gemessene Produktivität nicht aus einer
+Modellbenchmark oder subjektivem Eindruck abgeleitet werden darf.
+
+**Begründete Erwartung:** Wenn Teams mehr Änderungen durch unterschiedliche
+Producer erzeugen lassen, können eindeutig gebundene Aufträge, Prüfungen und
+Entscheidungen wichtiger werden. Diese Schlussfolgerung verbindet die oben
+beschriebenen Risiken mit dem vorhandenen Produktkern. Sie setzt voraus, dass
+Teams diese Übergänge tatsächlich nutzen und der Pflegeaufwand tragbar bleibt.
+Ob S.A.M.U.E.L. dafür die passende Lösung ist, bleibt installations- und
+vergleichsabhängig.
+
+**Ungesicherte Prognose:** Künftige Marktanteile, eine allgemein notwendige
+zusätzliche Governanceplattform, garantierte Kostensenkungen oder eine
+regulatorisch vorgeschriebene Nutzung dieses Produkts sind nicht belegt und
+werden nicht als Produktversprechen verwendet.
+
+Die heute überprüfbare Relevanz liegt in vorhandenen, begrenzten technischen
+Kontrollen. Praktischer Zusatznutzen und langfristige Eignung benötigen eigene
+Nachweise. Ein negatives Ergebnis einer solchen Prüfung ist zulässig.
+
+#### Quellenpflege
+
+Produktänderungen folgen der bestehenden
+[Documentation acceptance](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/CONTRIBUTING.md#documentation-acceptance):
+Aussagen, Bindungen und betroffene Prüfungen werden im verursachenden PR
+geprüft. Der Document Contract erkennt Änderungen seiner lokalen Quellen;
+er überwacht keine externen Webseiten und bewertet keine wissenschaftliche
+Semantik. Bei Änderungen dieser Nutzen-/Zukunftsaussagen sind verlinkte
+Primärquellen, Version, Untersuchungszeitraum und Übertragungsgrenze erneut zu
+prüfen und der Abrufstand fortzuschreiben. Zuständig bleiben die bestehenden
+Repository-Maintainer, ohne zusätzliche Dokumentationsauthority.
+
+> **Quellengebundener Abschnitt:** [`MANIFESTO.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/MANIFESTO.md#unsere-these) · Zielarchitektur · `wiki.home.manifesto-thesis`
 
 ### Unsere These
 
@@ -111,12 +735,13 @@ auswertet und welche Grenzen tatsächlich technisch durchgesetzt werden.
 
 Fact-Digest: `sha256:a71951c39898938ec757dfc5fcc13d61a723f23afbc7ec7911d87cbb46c7f6ee`
 
-> **Quellengebundener Abschnitt:** [`technische Beschreibungen/README.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/technische%20Beschreibungen/README.md#pipeline-%C3%BCbersicht) · Runtime-Referenz · `wiki.home.system-flow`
+> **Quellengebundener Abschnitt:** [`technische Beschreibungen/README.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/README.md#pipeline-%C3%BCbersicht) · Runtime-Referenz · `wiki.home.system-flow`
 
 ### Pipeline-Übersicht
 
-Der vollständige E2E-Flow von Issue bis PR besteht aus 4 Pipelines, die über
-das Bus-System verkettet sind:
+Der hier beschriebene Referenzpfad von Issue bis PR verbindet vier Pipelines
+über den Bus. Externe Candidateübergabe und advisory Evidencebewertung haben
+eigene unten beschriebene Grenzen:
 
 ```
 ┌─────────────────────────────────────────────────────────────┐
@@ -134,7 +759,7 @@ das Bus-System verkettet sind:
 │                                                             │
 │  Details: pipeline_planning.md                              │
 └────────────────────┬────────────────────────────────────────┘
-                     │  PlanValidated Event
+                     │  PlanApproved / policygebunden PlanValidated
                      ▼
 ┌─────────────────────────────────────────────────────────────┐
 │  PIPELINE 2:  IMPLEMENTATION (Context-Building)             │
@@ -153,7 +778,7 @@ das Bus-System verkettet sind:
                      │  CodeGenerated Event
                      ▼
 ┌─────────────────────────────────────────────────────────────┐
-│  PIPELINE 3:  PR-GATES (einzige Freigabeautorität)          │
+│  PIPELINE 3:  PR-GATES (PR-Erzeugung)                       │
 │                                                             │
 │  CreatePRCommand                                            │
 │   → G1 Repository/Base/Head/Contract/Policy binden          │
@@ -212,6 +837,257 @@ Zulassung aus der Correlation-ID.
 Details der Finalisierung stehen in K16 und G6; Score und Healing bleiben von
 Resume-Ereignissen unabhängig.
 
+> **Quellengebundener Abschnitt:** [`docs/README.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/README.md#dokumentation-funktionswege-und-vollst%C3%A4ndiger-bestand) · Runtime-Referenz · `wiki.home.complete-document-inventory`
+
+### Dokumentation: Funktionswege und vollständiger Bestand
+
+Diese Liste umfasst alle projektspezifischen Markdown-Dokumente einschließlich
+Projektroot, Agentenanweisungen, Promptbibliothek und historischem Archiv.
+Die Einordnung trennt aktuelle Referenzen, Entwicklungsanweisungen und
+historische Nachweise. Eine Bestandsliste beweist allein keine vollständige
+semantische Funktionsabdeckung oder reale Qualification. Wiki-Veröffentlichung
+und Remote-Readback bleiben an den jeweiligen integrierten Main gebunden.
+Der [historische Dokumentabgleich](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/archive/CURRENT_PRODUCT_STATUS_2026-10-11.md#dokumentation-integriert--abgleich-nach-1002-10102026)
+erhält die früheren Commit-/Integrationsnachweise.
+
+#### Drei Ebenen für unterschiedliche Fragen
+
+| Frage | Einstieg | Aufgabe |
+|---|---|---|
+| Welches Produkt ist das und wem hilft es? | [Root-README](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/README.md), [Manifest](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/MANIFESTO.md) | Problem, Mehrwert, Stakeholder und belegte Grenzen verstehen; Manifest als Produktthese lesen. |
+| Wie greifen seine Teile ineinander? | [Technischer Überblick](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/TECHNICAL_OVERVIEW.md) | Core, Referenz-Worker, externe Anschlüsse, Verantwortung und operativen Ablauf begreifen. |
+| Wie funktioniert eine konkrete Oberfläche? | [Advanced-Referenz](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/README_technical.md) und folgende Fachwege | Parameter, Quellen, Wirkung, Rechte, Fehler, Recovery und Nachweise nachvollziehen. |
+
+[Entwicklungsproblem, Nutzen und offene Nachweise](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/PRODUCT_VALUE_AND_EVIDENCE.md)
+prüft konkrete Anwendungsfälle, Alternativen, Aufwand und Forschungsgrenzen.
+
+##### Wege nach Aufgabe
+
+- **Engineering:** Überblick → [Referenzpipeline](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/README.md)
+  → [CLI/API und Komponenten](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/README_technical.md) → [Beitragsworkflow](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/CONTRIBUTING.md).
+- **DevOps, Plattform und Infrastruktur:** [INSTALL](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/INSTALL.md) →
+  [Dashboard/Settings](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/DASHBOARD.md) → [State/Recovery](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/STATE_STORE.md) →
+  [Containerbetrieb](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/CONTAINER_RELEASE_OPERATIONS.md).
+- **Security und DevSecOps:** [Securitygrenzen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/SECURITY.md) →
+  [Capabilitywirkung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/CAPABILITY_MATRIX.md) → [technische Quellen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/README_technical.md#13-security-model).
+- **Compliance, Audit und Risiko:** [Capability-/Evidenzgrenzen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/CAPABILITY_MATRIX.md)
+  → [Framework-Mappings](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/COMPLIANCE_FRAMEWORK_MAPPINGS.md) →
+  [Auditnachweise](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/audits/INDEX.md). Zuordnungen sind keine Konformitätsabnahme.
+- **Engineering-Leitung und technische Produktverantwortliche:** Root-README →
+  [Produktstatus](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/status/CURRENT_PRODUCT_STATUS.md) → [Entscheidungen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/adr/README.md).
+- **Unternehmen mit besonderen Nachweisanforderungen:** Überblick →
+  [Test-/Qualification-Runbook](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/runbooks/TEST_AND_QUALIFICATION_RUNBOOK.md) →
+  [Releasebindung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/VERSIONING.md) und installationsbezogene Evidence.
+
+##### Begriffe und Geltung
+
+Acceptance Contract, Subject, Evidence, Policy und Authority erklärt der
+[Überblick](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/TECHNICAL_OVERVIEW.md#was-gebunden-bedeutet). Die
+[Capability-Matrix](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/CAPABILITY_MATRIX.md#statusmodell) erklärt ihre
+Wirksamkeitsbegriffe. Code und ausgelieferte Konfiguration bestimmen das
+Verhalten; Regeln und angenommene ADRs behalten ihren bestehenden
+Geltungsbereich. Leserreihenfolge, Wiki und ein erfolgreicher Linkcheck
+verleihen keiner Quelle zusätzliche Authority.
+
+Der nachfolgende Vollbestand bleibt erhalten: aktuelle Beschreibungen,
+Entwicklungsanweisungen, Product-LLM-Eingaben, historische Nachweise und
+zusätzliche Dokumentquellen/Bilder. Neue dokumentationsrelevante Änderungen
+folgen der [Documentation acceptance](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/CONTRIBUTING.md#documentation-acceptance)
+im selben PR; eine neue Leserstruktur ersetzt keine fachliche Quellenprüfung.
+
+#### Funktionen finden
+
+[Technischer Überblick: Gesamtarchitektur verstehen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/TECHNICAL_OVERVIEW.md)
+verbindet den Produkteinstieg mit den folgenden Advanced-Funktionswegen.
+
+| Thema | Beschreibung und bestehender Vertrag |
+|---|---|
+| Installation, Setup, Upgradegrenzen | [Installation](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/INSTALL.md), [Containerbetrieb](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/CONTAINER_RELEASE_OPERATIONS.md) |
+| Dashboard: alle Ansichten, Settings, Felder und Wirkungen | [Dashboard](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/DASHBOARD.md) |
+| SQLite: Runtime-State und Workspace-Registry, Tabellen/Spalten/Constraints und getrennte Backupgrenzen | [State Store](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/STATE_STORE.md) |
+| CLI, HTTP-API, Rechte, Core/Slices/Adapter und Repositorytools | [Technische Referenz](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/README_technical.md) |
+| Provider, Routing, Modelle, Prompts, Konfiguration | [Technische Referenz](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/README_technical.md), [Agentenkonfiguration](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/agents/AGENT_CONFIGURATION_REFERENCE.md), [Prompts](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/agents/AGENT_PROMPTS_AND_INSTRUCTIONS.md) |
+| Issue → Planning → Implementation → PR/Gates → Evaluation | [Pipelineübersicht](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/README.md) |
+| Doctor, Health, Readiness, Qualification und Tests | [Test-/Qualification-Runbook](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/runbooks/TEST_AND_QUALIFICATION_RUNBOOK.md), [Technische Referenz](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/README_technical.md) |
+| Audit, Identity, Security, State, Retention | [Security](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/SECURITY.md), [State Store](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/STATE_STORE.md), [Technische Referenz](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/README_technical.md) |
+| Releases, CI-Runner, Wiki und öffentliche Synchronisation | [Versionierung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/VERSIONING.md), [CI-Runner](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/CI_RUNNER_OPERATIONS.md), [GitHub-Abgleich](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/github/GITHUB_SYNC_READINESS.md) |
+| Capability-/Issue-/Statusgrenzen und offene Entscheidungen | [Produktstatus](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/status/CURRENT_PRODUCT_STATUS.md), [Issue-Matrix](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/status/ISSUE_IMPLEMENTATION_MATRIX.md), [ADRs](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/adr/README.md) |
+| Engineering-/Operatorauthority | [Operating Rules](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/OPERATING_RULES.md), [Engineering Workflow](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/governance/CURRENT_ENGINEERING_WORKFLOW.md) |
+
+#### Alle Dokumentdateien
+
+`history` und `HISTORICAL / AUDIT_EVIDENCE` sind historische Quellen, keine
+aktuelle Runtime-Authority. `target_architecture` beschreibt Ziele, keine
+Existenzgarantie; angenommene ADRs bleiben verbindlich. Promptbibliotheksdateien
+sind Laufzeiteingaben und keine Bedienungsanleitung.
+
+| Datei | Einordnung |
+|---|---|
+| [.claude/CLAUDE.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/.claude/CLAUDE.md) | operations |
+| [CHANGELOG.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/CHANGELOG.md) | history |
+| [CONTRIBUTING.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/CONTRIBUTING.md) | operations |
+| [MANIFESTO.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/MANIFESTO.md) | target_architecture |
+| [PUBLIC_SNAPSHOT.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/PUBLIC_SNAPSHOT.md) | Public-Projektion / Provenienz, keine operative Authority |
+| [README.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/README.md) | runtime_reference |
+| [SECURITY.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/SECURITY.md) | operations |
+| [docs/AI_ACT_COMPLIANCE.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/AI_ACT_COMPLIANCE.md) | operations |
+| [docs/AI_ACT_TECHNICAL_DOC.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/AI_ACT_TECHNICAL_DOC.md) | runtime_reference |
+| [docs/CAPABILITY_MATRIX.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/CAPABILITY_MATRIX.md) | runtime_reference |
+| [docs/CI_RUNNER_OPERATIONS.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/CI_RUNNER_OPERATIONS.md) | operations |
+| [docs/COMPLIANCE_FRAMEWORK_MAPPINGS.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/COMPLIANCE_FRAMEWORK_MAPPINGS.md) | operations |
+| [docs/CONTAINER_RELEASE_OPERATIONS.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/CONTAINER_RELEASE_OPERATIONS.md) | operations |
+| [docs/DASHBOARD.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/DASHBOARD.md) | runtime_reference |
+| [docs/DSGVO_VVT.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/DSGVO_VVT.md) | operations |
+| [docs/EXTENSION_CONTRACT.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/EXTENSION_CONTRACT.md) | runtime_reference |
+| [docs/GATE_COMPLIANCE_MATRIX.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/GATE_COMPLIANCE_MATRIX.md) | runtime_reference |
+| [docs/INSTALL.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/INSTALL.md) | operations |
+| [docs/OPERATING_RULES.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/OPERATING_RULES.md) | operations |
+| [docs/PRODUCT_BOUNDARY_HANDOVER_PROMPT.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/PRODUCT_BOUNDARY_HANDOVER_PROMPT.md) | operations |
+| [docs/PRODUCT_VALUE_AND_EVIDENCE.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/PRODUCT_VALUE_AND_EVIDENCE.md) | runtime_reference |
+| [docs/PROMPT_CONTRACT_AUDIT.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/PROMPT_CONTRACT_AUDIT.md) | history |
+| [docs/README.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/README.md) | runtime_reference |
+| [docs/README_technical.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/README_technical.md) | runtime_reference |
+| [docs/RUNTIME_REFERENCE.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/RUNTIME_REFERENCE.md) | runtime_reference |
+| [docs/SAMUEL_ARCHITECTURE_V2.1.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/SAMUEL_ARCHITECTURE_V2.1.md) | target_architecture |
+| [docs/SAMUEL_DESIGN_DECISIONS.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/SAMUEL_DESIGN_DECISIONS.md) | adr |
+| [docs/STATE_STORE.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/STATE_STORE.md) | runtime_reference |
+| [docs/TECHNICAL_OVERVIEW.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/TECHNICAL_OVERVIEW.md) | runtime_reference |
+| [docs/VERSIONING.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/VERSIONING.md) | operations |
+| [docs/adr/0399-score-authority.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/adr/0399-score-authority.md) | adr |
+| [docs/adr/0422-local-dashboard-identity.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/adr/0422-local-dashboard-identity.md) | adr |
+| [docs/adr/0482-runtime-state-store.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/adr/0482-runtime-state-store.md) | adr |
+| [docs/adr/0583-installed-cli-entrypoint.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/adr/0583-installed-cli-entrypoint.md) | adr |
+| [docs/adr/0618-worktree-manager.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/adr/0618-worktree-manager.md) | adr |
+| [docs/adr/0619-candidate-sandbox.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/adr/0619-candidate-sandbox.md) | adr |
+| [docs/adr/0620-preflight-gate-state.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/adr/0620-preflight-gate-state.md) | adr |
+| [docs/adr/0635-wiki-pilot.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/adr/0635-wiki-pilot.md) | adr |
+| [docs/adr/0643-repository-wiki-materialization.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/adr/0643-repository-wiki-materialization.md) | adr |
+| [docs/adr/0649-wiki-content-projection.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/adr/0649-wiki-content-projection.md) | adr |
+| [docs/adr/0678-product-boundary-and-integration-profile.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/adr/0678-product-boundary-and-integration-profile.md) | adr |
+| [docs/adr/0693-health-readiness-qualification.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/adr/0693-health-readiness-qualification.md) | adr |
+| [docs/adr/0706-atomic-release-layout.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/adr/0706-atomic-release-layout.md) | adr |
+| [docs/adr/README.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/adr/README.md) | adr |
+| [docs/agents/AGENT_CONFIGURATION_REFERENCE.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/agents/AGENT_CONFIGURATION_REFERENCE.md) | runtime_reference |
+| [docs/agents/AGENT_PROMPTS_AND_INSTRUCTIONS.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/agents/AGENT_PROMPTS_AND_INSTRUCTIONS.md) | runtime_reference |
+| [docs/archive/2026-10-09/ACTIVE_DOCUMENT_RECONCILIATION.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/archive/2026-10-09/ACTIVE_DOCUMENT_RECONCILIATION.md) | HISTORICAL / AUDIT_EVIDENCE |
+| [docs/archive/2026-10-09/CLOSED_ISSUE_CLASSIFICATION.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/archive/2026-10-09/CLOSED_ISSUE_CLASSIFICATION.md) | HISTORICAL / AUDIT_EVIDENCE |
+| [docs/archive/2026-10-09/REHEARSAL_REPOSITORY_CLEANUP.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/archive/2026-10-09/REHEARSAL_REPOSITORY_CLEANUP.md) | HISTORICAL / AUDIT_EVIDENCE |
+| [docs/archive/2026-10-09/WORKING_DECISIONS_TO_ISSUES.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/archive/2026-10-09/WORKING_DECISIONS_TO_ISSUES.md) | HISTORICAL / AUDIT_EVIDENCE |
+| [docs/archive/A15_REFERENCE_EVIDENCE_2026-09-21.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/archive/A15_REFERENCE_EVIDENCE_2026-09-21.md) | HISTORICAL / AUDIT_EVIDENCE |
+| [docs/archive/HANDOVER_2026-05-05.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/archive/HANDOVER_2026-05-05.md) | HISTORICAL / AUDIT_EVIDENCE |
+| [docs/archive/HANDOVER_2026-05-06.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/archive/HANDOVER_2026-05-06.md) | HISTORICAL / AUDIT_EVIDENCE |
+| [docs/archive/HANDOVER_2026-05-29.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/archive/HANDOVER_2026-05-29.md) | HISTORICAL / AUDIT_EVIDENCE |
+| [docs/archive/PHASE_1_HARDENING_CHARTER.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/archive/PHASE_1_HARDENING_CHARTER.md) | HISTORICAL / AUDIT_EVIDENCE |
+| [docs/archive/reader-history-2026-10-12/EDITORIAL_CONTEXT.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/archive/reader-history-2026-10-12/EDITORIAL_CONTEXT.md) | HISTORICAL / AUDIT_EVIDENCE |
+| [docs/archive/CURRENT_PRODUCT_STATUS_2026-10-11.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/archive/CURRENT_PRODUCT_STATUS_2026-10-11.md) | HISTORICAL / AUDIT_EVIDENCE |
+| [docs/archive/reader-history-2026-10-11/INSTALL.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/archive/reader-history-2026-10-11/INSTALL.md) | HISTORICAL / AUDIT_EVIDENCE |
+| [docs/archive/reader-history-2026-10-11/VERSIONING.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/archive/reader-history-2026-10-11/VERSIONING.md) | HISTORICAL / AUDIT_EVIDENCE |
+| [docs/archive/reader-history-2026-10-11/CONTAINER_RELEASE_OPERATIONS.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/archive/reader-history-2026-10-11/CONTAINER_RELEASE_OPERATIONS.md) | HISTORICAL / AUDIT_EVIDENCE |
+| [docs/archive/reader-history-2026-10-11/TEST_AND_QUALIFICATION_RUNBOOK.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/archive/reader-history-2026-10-11/TEST_AND_QUALIFICATION_RUNBOOK.md) | HISTORICAL / AUDIT_EVIDENCE |
+| [docs/archive/reader-history-2026-10-11/ISSUE_IMPLEMENTATION_MATRIX.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/archive/reader-history-2026-10-11/ISSUE_IMPLEMENTATION_MATRIX.md) | HISTORICAL / AUDIT_EVIDENCE |
+| [docs/archive/reader-history-2026-10-11/ISSUE_WORKSTREAM_MAP.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/archive/reader-history-2026-10-11/ISSUE_WORKSTREAM_MAP.md) | HISTORICAL / AUDIT_EVIDENCE |
+| [docs/archive/reader-history-2026-10-11/SAMUEL_ARCHITECTURE_V2.1.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/archive/reader-history-2026-10-11/SAMUEL_ARCHITECTURE_V2.1.md) | HISTORICAL / AUDIT_EVIDENCE |
+| [docs/archive/README.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/archive/README.md) | HISTORICAL / AUDIT_EVIDENCE |
+| [docs/archive/SAMUEL_V2_UMSETZUNGSPLAN.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/archive/SAMUEL_V2_UMSETZUNGSPLAN.md) | HISTORICAL / AUDIT_EVIDENCE |
+| [docs/archive/SELF_MODE_PROMPT_QUALITY_MEMO.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/archive/SELF_MODE_PROMPT_QUALITY_MEMO.md) | HISTORICAL / AUDIT_EVIDENCE |
+| [docs/archive/V2.1_GAP_ANALYSE_THEMATISCH.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/archive/V2.1_GAP_ANALYSE_THEMATISCH.md) | HISTORICAL / AUDIT_EVIDENCE |
+| [docs/archive/V2_GAP_ANALYSE_KOMPLETT.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/archive/V2_GAP_ANALYSE_KOMPLETT.md) | HISTORICAL / AUDIT_EVIDENCE |
+| [docs/archive/housekeeping/2026-09-26/HOUSEKEEPING_ACTION_MATRIX.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/archive/housekeeping/2026-09-26/HOUSEKEEPING_ACTION_MATRIX.md) | HISTORICAL / AUDIT_EVIDENCE |
+| [docs/archive/housekeeping/2026-09-26/HOUSEKEEPING_EXECUTIVE_SUMMARY.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/archive/housekeeping/2026-09-26/HOUSEKEEPING_EXECUTIVE_SUMMARY.md) | HISTORICAL / AUDIT_EVIDENCE |
+| [docs/archive/housekeeping/2026-09-26/HOUSEKEEPING_RECONCILIATION_REPORT.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/archive/housekeeping/2026-09-26/HOUSEKEEPING_RECONCILIATION_REPORT.md) | HISTORICAL / AUDIT_EVIDENCE |
+| [docs/archive/phases/PHASE_0b.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/archive/phases/PHASE_0b.md) | HISTORICAL / AUDIT_EVIDENCE |
+| [docs/audits/INDEX.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/audits/INDEX.md) | history |
+| [docs/audits/completed/BACKLOG_STORY_MATERIALIZATION.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/audits/completed/BACKLOG_STORY_MATERIALIZATION.md) | history |
+| [docs/audits/completed/EXTERNAL_CHALLENGE_RECONCILIATION.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/audits/completed/EXTERNAL_CHALLENGE_RECONCILIATION.md) | history |
+| [docs/audits/completed/ISSUE_COMMENT_RECONCILIATION.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/audits/completed/ISSUE_COMMENT_RECONCILIATION.md) | history |
+| [docs/audits/completed/P4_CHALLENGE_RECONCILIATION.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/audits/completed/P4_CHALLENGE_RECONCILIATION.md) | history |
+| [docs/audits/completed/SAMUEL_AUDIT_ERRATA_2026-09-27.json.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/audits/completed/SAMUEL_AUDIT_ERRATA_2026-09-27.json.md) | history |
+| [docs/audits/completed/SAMUEL_AUDIT_INTEGRITY_RECONCILIATION_2026-09-27.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/audits/completed/SAMUEL_AUDIT_INTEGRITY_RECONCILIATION_2026-09-27.md) | history |
+| [docs/audits/completed/SAMUEL_AUDIT_SOURCE_INDEX_2026-09-26.json.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/audits/completed/SAMUEL_AUDIT_SOURCE_INDEX_2026-09-26.json.md) | history |
+| [docs/audits/completed/SAMUEL_TARGETED_FALSIFICATION_CHALLENGE_2026-09-28.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/audits/completed/SAMUEL_TARGETED_FALSIFICATION_CHALLENGE_2026-09-28.md) | history |
+| [docs/audits/completed/SAMUEL_TARGETED_FALSIFICATION_RESULTS_2026-09-28.json.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/audits/completed/SAMUEL_TARGETED_FALSIFICATION_RESULTS_2026-09-28.json.md) | history |
+| [docs/audits/historical/BACKLOG_AUDIT_INDEX.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/audits/historical/BACKLOG_AUDIT_INDEX.md) | history |
+| [docs/audits/historical/BACKLOG_CHALLENGE_BUNDLE.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/audits/historical/BACKLOG_CHALLENGE_BUNDLE.md) | history |
+| [docs/audits/historical/P1_CHALLENGE_PACKAGE.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/audits/historical/P1_CHALLENGE_PACKAGE.md) | history |
+| [docs/audits/historical/P2_AUDIT_PACKAGE.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/audits/historical/P2_AUDIT_PACKAGE.md) | history |
+| [docs/audits/historical/P2_CHALLENGE_PACKAGE.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/audits/historical/P2_CHALLENGE_PACKAGE.md) | history |
+| [docs/audits/historical/P3_CHALLENGE_PACKAGE.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/audits/historical/P3_CHALLENGE_PACKAGE.md) | history |
+| [docs/audits/historical/P4_CHALLENGE_PACKAGE.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/audits/historical/P4_CHALLENGE_PACKAGE.md) | history |
+| [docs/audits/historical/P5_CHALLENGE_PACKAGE.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/audits/historical/P5_CHALLENGE_PACKAGE.md) | history |
+| [docs/audits/historical/P6_CHALLENGE_PACKAGE.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/audits/historical/P6_CHALLENGE_PACKAGE.md) | history |
+| [docs/audits/historical/P7_CHALLENGE_PACKAGE.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/audits/historical/P7_CHALLENGE_PACKAGE.md) | history |
+| [docs/audits/historical/P8_CHALLENGE_PACKAGE.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/audits/historical/P8_CHALLENGE_PACKAGE.md) | history |
+| [docs/audits/historical/RELEASE_LINEAGE_DRIFT_AUDIT.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/audits/historical/RELEASE_LINEAGE_DRIFT_AUDIT.md) | history |
+| [docs/audits/historical/checkpoint.json.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/audits/historical/checkpoint.json.md) | history |
+| [docs/audits/historical/verification-ledger.jsonl.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/audits/historical/verification-ledger.jsonl.md) | history |
+| [docs/audits/partial/D0_BOOTSTRAP_CONTRACT_AUDIT.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/audits/partial/D0_BOOTSTRAP_CONTRACT_AUDIT.md) | history |
+| [docs/audits/partial/EXECUTION_CONFORMANCE_AUDIT.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/audits/partial/EXECUTION_CONFORMANCE_AUDIT.md) | history |
+| [docs/audits/partial/OPERATIONAL_CONTRACTS.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/audits/partial/OPERATIONAL_CONTRACTS.md) | history |
+| [docs/audits/partial/POST_AUDIT_CONSOLIDATION.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/audits/partial/POST_AUDIT_CONSOLIDATION.md) | history |
+| [docs/audits/partial/REMEDIATION_MATRIX.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/audits/partial/REMEDIATION_MATRIX.md) | history |
+| [docs/audits/partial/SAMUEL_FULL_AUTHORITY_HISTORY_DRIFT_AUDIT_2026-09-26.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/audits/partial/SAMUEL_FULL_AUTHORITY_HISTORY_DRIFT_AUDIT_2026-09-26.md) | history |
+| [docs/audits/partial/SAMUEL_GOLDEN_PREPARATION_ISSUE_LEDGER.json.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/audits/partial/SAMUEL_GOLDEN_PREPARATION_ISSUE_LEDGER.json.md) | history |
+| [docs/audits/partial/SAMUEL_GOLDEN_PREPARATION_RECONCILIATION.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/audits/partial/SAMUEL_GOLDEN_PREPARATION_RECONCILIATION.md) | history |
+| [docs/audits/partial/SAMUEL_WORKING_DECISIONS_v8.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/audits/partial/SAMUEL_WORKING_DECISIONS_v8.md) | history |
+| [docs/github/GITHUB_SYNC_READINESS.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/github/GITHUB_SYNC_READINESS.md) | operations |
+| [docs/governance/CURRENT_ENGINEERING_WORKFLOW.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/governance/CURRENT_ENGINEERING_WORKFLOW.md) | operations |
+| [docs/governance/DRIFT_HISTORY_AND_LESSONS.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/governance/DRIFT_HISTORY_AND_LESSONS.md) | history |
+| [docs/governance/PROCESS_DEVIATIONS_AND_SHORTCUTS.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/governance/PROCESS_DEVIATIONS_AND_SHORTCUTS.md) | history |
+| [docs/runbooks/TEST_AND_QUALIFICATION_RUNBOOK.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/runbooks/TEST_AND_QUALIFICATION_RUNBOOK.md) | operations |
+| [docs/status/CURRENT_PRODUCT_STATUS.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/status/CURRENT_PRODUCT_STATUS.md) | runtime_reference |
+| [docs/status/ISSUE_IMPLEMENTATION_MATRIX.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/status/ISSUE_IMPLEMENTATION_MATRIX.md) | operations |
+| [docs/status/ISSUE_WORKSTREAM_MAP.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/status/ISSUE_WORKSTREAM_MAP.md) | operations |
+| [samuel/core/prompts/analyst.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/samuel/core/prompts/analyst.md) | Laufzeit-Promptbibliothek |
+| [samuel/core/prompts/docs_writer.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/samuel/core/prompts/docs_writer.md) | Laufzeit-Promptbibliothek |
+| [samuel/core/prompts/healer.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/samuel/core/prompts/healer.md) | Laufzeit-Promptbibliothek |
+| [samuel/core/prompts/log_analyst.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/samuel/core/prompts/log_analyst.md) | Laufzeit-Promptbibliothek |
+| [samuel/core/prompts/planner.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/samuel/core/prompts/planner.md) | Laufzeit-Promptbibliothek |
+| [samuel/core/prompts/reviewer.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/samuel/core/prompts/reviewer.md) | Laufzeit-Promptbibliothek |
+| [samuel/core/prompts/senior_python.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/samuel/core/prompts/senior_python.md) | Laufzeit-Promptbibliothek |
+| [technische Beschreibungen/README.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/README.md) | runtime_reference |
+| [technische Beschreibungen/pipeline_evaluation.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/pipeline_evaluation.md) | runtime_reference |
+| [technische Beschreibungen/pipeline_issue_to_llm.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/pipeline_issue_to_llm.md) | runtime_reference |
+| [technische Beschreibungen/pipeline_planning.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/pipeline_planning.md) | runtime_reference |
+| [technische Beschreibungen/pipeline_pr_gates.md](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/technische%20Beschreibungen/pipeline_pr_gates.md) | runtime_reference |
+
+#### Weitere Dokumentquellen und Abbildungen
+
+Maschinenlesbare Verträge, Nachweisbeispiele und historische Bilder gehören
+ebenfalls zum Dokumentbestand. Sie ersetzen keine Funktionsbeschreibung.
+
+| Datei | Aufgabe / Status |
+|---|---|
+| [docs/capabilities/control-matrix.json](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/capabilities/control-matrix.json) | Bestehender maschinenlesbarer Dokument-/Capability-/Wikivertrag |
+| [docs/capabilities/document-contract.json](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/capabilities/document-contract.json) | Bestehender maschinenlesbarer Dokument-/Capability-/Wikivertrag |
+| [docs/capabilities/wiki-manifest.json](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/capabilities/wiki-manifest.json) | Bestehender maschinenlesbarer Dokument-/Capability-/Wikivertrag |
+| [docs/images/issue-to-human-merge.svg](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/images/issue-to-human-merge.svg) | Fachdiagramm: Auftrag, Prüfbindungen und menschlicher Merge; Erklärung, kein Laufnachweis. |
+| [docs/images/dashboard-settings-2026-10-10.png](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/images/dashboard-settings-2026-10-10.png) | Reale datierte Dashboardaufnahme vom10.10.2026; synthetischer Installationstest, kein aktueller Lauf-/Qualificationnachweis. |
+| [docs/images/dashboard-status-2026-10-10.png](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/images/dashboard-status-2026-10-10.png) | Reale datierte Dashboardaufnahme vom10.10.2026; synthetischer Installationstest, kein aktueller Lauf-/Qualificationnachweis. |
+| [docs/demo/dashboard-tour.gif](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/demo/dashboard-tour.gif) | HISTORICAL: Bild/GIF, kein aktueller UI-Nachweis |
+| [docs/demo/llm-routing-night.png](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/demo/llm-routing-night.png) | HISTORICAL: Bild/GIF, kein aktueller UI-Nachweis |
+| [docs/demo/settings-llm-config.png](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/demo/settings-llm-config.png) | HISTORICAL: Bild/GIF, kein aktueller UI-Nachweis |
+| [docs/demo/workflow-drilldown.png](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/demo/workflow-drilldown.png) | HISTORICAL: Bild/GIF, kein aktueller UI-Nachweis |
+| [docs/examples/findings.sarif](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/examples/findings.sarif) | Gebundenes Schema bzw. Beispiel-/Rolloutnachweis; kein allgemeiner Qualification-PASS |
+| [docs/rollout/issue-399.json](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/rollout/issue-399.json) | Gebundenes Schema bzw. Beispiel-/Rolloutnachweis; kein allgemeiner Qualification-PASS |
+| [docs/rollout/issue-399.schema.json](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/rollout/issue-399.schema.json) | Gebundenes Schema bzw. Beispiel-/Rolloutnachweis; kein allgemeiner Qualification-PASS |
+| [docs/rollout/issue-620.json](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/rollout/issue-620.json) | Gebundenes Schema bzw. Beispiel-/Rolloutnachweis; kein allgemeiner Qualification-PASS |
+| [docs/rollout/issue-620.schema.json](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/rollout/issue-620.schema.json) | Gebundenes Schema bzw. Beispiel-/Rolloutnachweis; kein allgemeiner Qualification-PASS |
+
+#### Lokale Root-Unterlagen und historische Nachweise
+
+Die 41 zuvor unversionierten Abschlussberichte, Analyse-/Entscheidungsentwürfe
+und privaten Nachweisarchive wurden getrennt vom Produktrepository archiviert.
+Sie sind nicht Wikiquellen. Der lokale Archivindex enthält ursprünglichen Pfad,
+Archivpfad und SHA-256 je Datei; die Dateien wurden weder gelöscht noch in
+aktuelle PASS-Nachweise umgedeutet. Dies folgt der bestehenden
+[Archivgrenze](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/archive/README.md). Private Archive und Zugangsdaten werden nicht
+in die öffentliche Dokumentation übernommen.
+
+Vier historische Statussnapshots vom September liegen jetzt unter
+`docs/archive/2026-10-09/`; ihre alten Claims bleiben historische Evidence.
+Sie sind aus dem aktiven Dokumentvertrag und der aktuellen Wikiprojektion
+entfernt. Aktuelle Restumfänge stehen in den Live-Issues und Statusdokumenten.
+
 ## Verwandte Wiki-Seiten
 
 - [Architektur und Verantwortungsgrenzen](Architecture) — `wiki.architecture`
@@ -222,53 +1098,89 @@ Resume-Ereignissen unabhängig.
 
 ### S.A.M.U.E.L. Manifest
 
-- **Quelle:** [`MANIFESTO.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/MANIFESTO.md)
+- **Quelle:** [`MANIFESTO.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/MANIFESTO.md)
 - **Klasse:** Zielarchitektur
 - **Pflegemodus:** manuell gepflegt
 - **Rolle:** primäre Quelle dieser Wiki-Projektion; die Wiki-Seite ist nicht autoritativ
 
 **Inhaltsweg:**
 
-- [Unsere These](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/MANIFESTO.md#unsere-these)
-- [Leitprinzipien](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/MANIFESTO.md#leitprinzipien)
-- [Benötigte Ebenen austauschbarer Nicht-Core-Capabilities](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/MANIFESTO.md#ben%C3%B6tigte-ebenen-austauschbarer-nicht-core-capabilities)
-- [Was heute existiert](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/MANIFESTO.md#was-heute-existiert)
-- [Wohin das Projekt geht](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/MANIFESTO.md#wohin-das-projekt-geht)
-- [Was wir bewusst nicht bauen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/MANIFESTO.md#was-wir-bewusst-nicht-bauen)
-- [Mitarbeit und Diskussion](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/MANIFESTO.md#mitarbeit-und-diskussion)
+- [Unsere These](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/MANIFESTO.md#unsere-these)
+- [Leitprinzipien](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/MANIFESTO.md#leitprinzipien)
+- [Benötigte Ebenen austauschbarer Nicht-Core-Capabilities](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/MANIFESTO.md#ben%C3%B6tigte-ebenen-austauschbarer-nicht-core-capabilities)
+- [Was heute existiert](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/MANIFESTO.md#was-heute-existiert)
+- [Wohin das Projekt geht](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/MANIFESTO.md#wohin-das-projekt-geht)
+- [Was wir bewusst nicht bauen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/MANIFESTO.md#was-wir-bewusst-nicht-bauen)
+- [Mitarbeit und Diskussion](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/MANIFESTO.md#mitarbeit-und-diskussion)
 
 ### S.A.M.U.E.L.
 
-- **Quelle:** [`README.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/README.md)
+- **Quelle:** [`README.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/README.md)
 - **Klasse:** Runtime-Referenz
 - **Pflegemodus:** manuell gepflegt
 - **Rolle:** primäre Quelle dieser Wiki-Projektion; die Wiki-Seite ist nicht autoritativ
 
 **Inhaltsweg:**
 
-- [Wofuer S.A.M.U.E.L. da ist](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/README.md#wofuer-samuel-da-ist)
-- [Wie ein Issue durch S.A.M.U.E.L. laeuft](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/README.md#wie-ein-issue-durch-samuel-laeuft)
-- [Funktions-Uebersicht](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/README.md#funktions-uebersicht)
-- [Schnellstart](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/README.md#schnellstart)
-- [CLI in Kurzform](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/README.md#cli-in-kurzform)
-- [Weitere Dokumentation](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/README.md#weitere-dokumentation)
-- [Lizenz](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/README.md#lizenz)
+- [Wofuer S.A.M.U.E.L. da ist](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/README.md#wofuer-samuel-da-ist)
+- [Was S.A.M.U.E.L. bereits mitbringt](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/README.md#was-samuel-bereits-mitbringt)
+- [Für wen das hilfreich ist](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/README.md#f%C3%BCr-wen-das-hilfreich-ist)
+- [Ein Beispiel](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/README.md#ein-beispiel)
+- [Heutige Einsatzgrenzen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/README.md#heutige-einsatzgrenzen)
+- [Zusammenspiel mit anderen Werkzeugen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/README.md#zusammenspiel-mit-anderen-werkzeugen)
+- [Einstieg und Vertiefung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/README.md#einstieg-und-vertiefung)
+- [Frühere Detailabschnitte finden](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/README.md#fr%C3%BChere-detailabschnitte-finden)
+- [Lizenz](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/README.md#lizenz)
 
 ### Contributing to S.A.M.U.E.L.
 
-- **Quelle:** [`CONTRIBUTING.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/CONTRIBUTING.md)
+- **Quelle:** [`CONTRIBUTING.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/CONTRIBUTING.md)
 - **Klasse:** Betrieb
 - **Pflegemodus:** manuell gepflegt
 - **Rolle:** primäre Quelle dieser Wiki-Projektion; die Wiki-Seite ist nicht autoritativ
 
 **Inhaltsweg:**
 
-- [Setup](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/CONTRIBUTING.md#setup)
-- [Development Workflow](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/CONTRIBUTING.md#development-workflow)
-- [Versioning and releases](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/CONTRIBUTING.md#versioning-and-releases)
-- [Architecture Rules](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/CONTRIBUTING.md#architecture-rules)
-- [Code Style](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/CONTRIBUTING.md#code-style)
-- [Tests](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/7a03d34f6f2b21aefb533aef08ca00835c394bcc/CONTRIBUTING.md#tests)
+- [Setup](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/CONTRIBUTING.md#setup)
+- [Development Workflow](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/CONTRIBUTING.md#development-workflow)
+- [Versioning and releases](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/CONTRIBUTING.md#versioning-and-releases)
+- [Architecture Rules](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/CONTRIBUTING.md#architecture-rules)
+- [Code Style](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/CONTRIBUTING.md#code-style)
+- [Tests](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/CONTRIBUTING.md#tests)
+
+### Dokumentation: Funktionswege und vollständiger Bestand
+
+- **Quelle:** [`docs/README.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/README.md)
+- **Klasse:** Runtime-Referenz
+- **Pflegemodus:** manuell gepflegt
+- **Rolle:** primäre Quelle dieser Wiki-Projektion; die Wiki-Seite ist nicht autoritativ
+
+**Inhaltsweg:**
+
+- [Drei Ebenen für unterschiedliche Fragen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/README.md#drei-ebenen-f%C3%BCr-unterschiedliche-fragen)
+- [Funktionen finden](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/README.md#funktionen-finden)
+- [Alle Dokumentdateien](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/README.md#alle-dokumentdateien)
+- [Weitere Dokumentquellen und Abbildungen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/README.md#weitere-dokumentquellen-und-abbildungen)
+- [Lokale Root-Unterlagen und historische Nachweise](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/README.md#lokale-root-unterlagen-und-historische-nachweise)
+
+### Entwicklungsproblem, Nutzen und offene Nachweise
+
+- **Quelle:** [`docs/PRODUCT_VALUE_AND_EVIDENCE.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/PRODUCT_VALUE_AND_EVIDENCE.md)
+- **Klasse:** Runtime-Referenz
+- **Pflegemodus:** manuell gepflegt
+- **Rolle:** primäre Quelle dieser Wiki-Projektion; die Wiki-Seite ist nicht autoritativ
+
+**Inhaltsweg:**
+
+- [Welches heutige Problem wird bearbeitet?](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/PRODUCT_VALUE_AND_EVIDENCE.md#welches-heutige-problem-wird-bearbeitet)
+- [Zielgruppen: Aufgaben, Aufwand und Grenzen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/PRODUCT_VALUE_AND_EVIDENCE.md#zielgruppen-aufgaben-aufwand-und-grenzen)
+- [Dieselbe Aufgabe mit vorhandenen Werkzeugen vergleichen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/PRODUCT_VALUE_AND_EVIDENCE.md#dieselbe-aufgabe-mit-vorhandenen-werkzeugen-vergleichen)
+- [Welche Evidenz trägt welche Aussage?](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/PRODUCT_VALUE_AND_EVIDENCE.md#welche-evidenz-tr%C3%A4gt-welche-aussage)
+- [Wann reicht ein bestehender Prozess aus?](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/PRODUCT_VALUE_AND_EVIDENCE.md#wann-reicht-ein-bestehender-prozess-aus)
+- [Forschung und technische Entwicklung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/PRODUCT_VALUE_AND_EVIDENCE.md#forschung-und-technische-entwicklung)
+- [KI-Code im Review und Betrieb: Forschung und Praxisberichte](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/PRODUCT_VALUE_AND_EVIDENCE.md#ki-code-im-review-und-betrieb-forschung-und-praxisberichte)
+- [Was folgt daraus für die zukünftige Relevanz?](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/PRODUCT_VALUE_AND_EVIDENCE.md#was-folgt-daraus-f%C3%BCr-die-zuk%C3%BCnftige-relevanz)
+- [Quellenpflege](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/197a6b0e9ca76b73eb143d185f521a475301cacc/docs/PRODUCT_VALUE_AND_EVIDENCE.md#quellenpflege)
 
 ## Aussagegrenze
 
