@@ -1,1 +1,1 @@
-Nicht autoritative Projektion · Subject `example-owner/S.A.M.U.E.L@b46ffaed150832658006792bc2e7dcfe2da666ee` · Artifact `sha256:7fae6819742ef16e9421898b122c71de3db3c4eaa56d321eca3c8412a1e9bce9`
+Nicht autoritative Projektion · Subject `example-owner/S.A.M.U.E.L@cfbe782ce05332860f9b1d38f5c340022dccce75` · Artifact `sha256:f9eb4b5ee878becd4e8078235ef4e07aa15e4f4a6528bcbb0f8619d0916e08a0`
