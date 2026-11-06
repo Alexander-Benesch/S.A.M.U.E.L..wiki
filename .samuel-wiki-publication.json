@@ -1,5 +1,5 @@
 {
-  "input_artifact_digest": "sha256:af539a343f82b7f8cbb7b79fcd9e6729984d9f27b437e8c35b13aa2b9131c611",
+  "input_artifact_digest": "sha256:603404006c95f560135de76a5b0e0a3e70e8679ec998dd9be792d3aff9df8698",
   "managed_files": [
     "Architecture.md",
     "Assurance.md",
@@ -14,7 +14,7 @@
     "_Footer.md",
     "_Sidebar.md"
   ],
-  "published_content_digest": "sha256:b286c51e7336652d1d6dc4c59e8823ac2e5e87fc866ce4d1933273d5ea2ce72f",
+  "published_content_digest": "sha256:096d3944c520521dcdf44f6a653f8a2fb0b2ebdccabbde0bf90312e3df000f62",
   "schema_version": "1.0",
-  "source_head_sha": "34d9c71e26f39bf682140915cfefaacb13493e57"
+  "source_head_sha": "f383bccc84a82c9518d07230b6b8b31f010a179c"
 }

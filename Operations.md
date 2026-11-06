@@ -3,10 +3,10 @@
 
 > **Nicht autoritative Wiki-Projektion.** Code, ausgelieferte Konfiguration,
 > gebundene Resolver und aktive Quelldokumente bleiben maßgeblich.
-> Subject: `example-owner/S.A.M.U.E.L@34d9c71e26f39bf682140915cfefaacb13493e57` · Buildstand: `2026-11-06T16:13:13Z`
-> Dokumentvertrag: `sha256:56fe213738dab68a6c4fed72981275bd31d501fb251d839e618862a8b4f3c80e` · Quelldigest: `sha256:d47480b493d5cd3c8f1e8bef72094aa29d95106692067dba56da1cee40861987`
+> Subject: `example-owner/S.A.M.U.E.L@f383bccc84a82c9518d07230b6b8b31f010a179c` · Buildstand: `2026-11-06T20:27:10Z`
+> Dokumentvertrag: `sha256:0425bd5d89adabef919fc82fa0f9a77bfc2850c3fba966cc27cfc77cc318fadb` · Quelldigest: `sha256:3f9c5753048f1ae02c5d5633c7bde2646d47a5129d7f82b3d9fe8375e327f2e5`
 
-[Startseite](Home) · [Dokumentstatus](Document-Status) · [Quellenvertrag](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/capabilities/document-contract.json)
+[Startseite](Home) · [Dokumentstatus](Document-Status) · [Quellenvertrag](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/capabilities/document-contract.json)
 
 ## Aufgabe dieser Seite
 
@@ -16,7 +16,7 @@ Installation, Deployment, CLI, Runtime-State, CI und verbindliche Arbeitsregeln 
 
 ## Kerninhalt
 
-> **Quellengebundener Abschnitt:** [`docs/status/CURRENT_PRODUCT_STATUS.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/status/CURRENT_PRODUCT_STATUS.md#ver%C3%B6ffentlichter-installationsstand-v200a29--09102026) · Runtime-Referenz · `wiki.operations.a27-installation-proof`
+> **Quellengebundener Abschnitt:** [`docs/status/CURRENT_PRODUCT_STATUS.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/status/CURRENT_PRODUCT_STATUS.md#ver%C3%B6ffentlichter-installationsstand-v200a29--09102026) · Runtime-Referenz · `wiki.operations.a27-installation-proof`
 
 ### Veröffentlichter Installationsstand v2.0.0a29 — 09.10.2026
 
@@ -63,7 +63,7 @@ FAILs bleiben erhalten. Kein Golden-/D0-PASS oder Produktionssupportclaim.
 Die GitHub-Projektion ist ein eigener Auslieferungsstand; dieser native OCI-
 Release behauptet keinen neuen Public-OCI- oder GitHub-a29-Publish.
 
-> **Quellengebundener Abschnitt:** [`docs/INSTALL.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/INSTALL.md#0-%C3%BCberblick) · Betrieb · `wiki.operations.install-overview`
+> **Quellengebundener Abschnitt:** [`docs/INSTALL.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/INSTALL.md#0-%C3%BCberblick) · Betrieb · `wiki.operations.install-overview`
 
 ### 0. Überblick
 
@@ -79,7 +79,7 @@ Drei Bausteine, die du konfigurierst:
 
 ---
 
-> **Quellengebundener Abschnitt:** [`docs/VERSIONING.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/VERSIONING.md#release-ist-kein-einzelner-boolean) · Betrieb · `wiki.operations.release-status`
+> **Quellengebundener Abschnitt:** [`docs/VERSIONING.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/VERSIONING.md#release-ist-kein-einzelner-boolean) · Betrieb · `wiki.operations.release-status`
 
 ### Release ist kein einzelner Boolean
 
@@ -129,37 +129,37 @@ Veröffentlichungsübersicht, abgeglichen am 9. Oktober 2026:
 
 #### Revisionsfester Nachweis des ersten Release-Ankers
 
-HISTORICAL — [damaliger Nachweis mit unveränderten Grenzen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/archive/reader-history-2026-10-11/VERSIONING.md#revisionsfester-nachweis-des-ersten-release-ankers).
+HISTORICAL — [damaliger Nachweis mit unveränderten Grenzen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/archive/reader-history-2026-10-11/VERSIONING.md#revisionsfester-nachweis-des-ersten-release-ankers).
 
 #### Revisionsfester Nachweis v2.0.0a3
 
-HISTORICAL — [damaliger Nachweis mit unveränderten Grenzen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/archive/reader-history-2026-10-11/VERSIONING.md#revisionsfester-nachweis-v200a3).
+HISTORICAL — [damaliger Nachweis mit unveränderten Grenzen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/archive/reader-history-2026-10-11/VERSIONING.md#revisionsfester-nachweis-v200a3).
 
 #### Revisionsfester Nachweis v2.0.0a6 und v2.0.0a7
 
-HISTORICAL — [damaliger Nachweis mit unveränderten Grenzen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/archive/reader-history-2026-10-11/VERSIONING.md#revisionsfester-nachweis-v200a6-und-v200a7).
+HISTORICAL — [damaliger Nachweis mit unveränderten Grenzen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/archive/reader-history-2026-10-11/VERSIONING.md#revisionsfester-nachweis-v200a6-und-v200a7).
 
 #### Revisionsfester Nachweis v2.0.0a8 und D0-Abbruch
 
-HISTORICAL — [damaliger Nachweis mit unveränderten Grenzen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/archive/reader-history-2026-10-11/VERSIONING.md#revisionsfester-nachweis-v200a8-und-d0-abbruch).
+HISTORICAL — [damaliger Nachweis mit unveränderten Grenzen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/archive/reader-history-2026-10-11/VERSIONING.md#revisionsfester-nachweis-v200a8-und-d0-abbruch).
 
 #### Revisionsfester Veröffentlichungsnachweis v2.0.0a9
 
-HISTORICAL — [damaliger Nachweis mit unveränderten Grenzen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/archive/reader-history-2026-10-11/VERSIONING.md#revisionsfester-ver%C3%B6ffentlichungsnachweis-v200a9).
+HISTORICAL — [damaliger Nachweis mit unveränderten Grenzen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/archive/reader-history-2026-10-11/VERSIONING.md#revisionsfester-ver%C3%B6ffentlichungsnachweis-v200a9).
 
 #### Revisionsfester Veröffentlichungsnachweis v2.0.0a10
 
-HISTORICAL — [damaliger Nachweis mit unveränderten Grenzen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/archive/reader-history-2026-10-11/VERSIONING.md#revisionsfester-ver%C3%B6ffentlichungsnachweis-v200a10).
+HISTORICAL — [damaliger Nachweis mit unveränderten Grenzen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/archive/reader-history-2026-10-11/VERSIONING.md#revisionsfester-ver%C3%B6ffentlichungsnachweis-v200a10).
 
 #### Revisionsfester Veröffentlichungs- und D0-Nachweis v2.0.0a11
 
-HISTORICAL — [damaliger Nachweis mit unveränderten Grenzen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/archive/reader-history-2026-10-11/VERSIONING.md#revisionsfester-ver%C3%B6ffentlichungs--und-d0-nachweis-v200a11).
+HISTORICAL — [damaliger Nachweis mit unveränderten Grenzen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/archive/reader-history-2026-10-11/VERSIONING.md#revisionsfester-ver%C3%B6ffentlichungs--und-d0-nachweis-v200a11).
 
 #### Revisionsfester Veröffentlichungs- und D0-Teilnachweis v2.0.0a15
 
-HISTORICAL — [damaliger Nachweis mit unveränderten Grenzen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/archive/reader-history-2026-10-11/VERSIONING.md#revisionsfester-ver%C3%B6ffentlichungs--und-d0-teilnachweis-v200a15).
+HISTORICAL — [damaliger Nachweis mit unveränderten Grenzen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/archive/reader-history-2026-10-11/VERSIONING.md#revisionsfester-ver%C3%B6ffentlichungs--und-d0-teilnachweis-v200a15).
 
-> **Quellengebundener Abschnitt:** [`docs/INSTALL.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/INSTALL.md#12-accounts-credentials-und-kleinste-rechte) · Betrieb · `wiki.operations.accounts-and-credentials`
+> **Quellengebundener Abschnitt:** [`docs/INSTALL.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/INSTALL.md#12-accounts-credentials-und-kleinste-rechte) · Betrieb · `wiki.operations.accounts-and-credentials`
 
 ### 1.2 Accounts, Credentials und kleinste Rechte
 
@@ -189,7 +189,7 @@ und die Registry-Namensform unter
 beschrieben. Ein `write`-Scope umfasst das jeweilige Leserecht, erteilt aber
 keine Mitgliedschaft beim gewählten Owner.
 
-> **Quellengebundener Abschnitt:** [`docs/INSTALL.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/INSTALL.md#3-schnellweg-empfohlen) · Betrieb · `wiki.operations.quickstart`
+> **Quellengebundener Abschnitt:** [`docs/INSTALL.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/INSTALL.md#3-schnellweg-empfohlen) · Betrieb · `wiki.operations.quickstart`
 
 ### 3. Schnellweg (empfohlen)
 
@@ -205,13 +205,13 @@ Die Details zu jedem Schritt folgen unten.
 
 ---
 
-> **Quellengebundener Abschnitt:** [`docs/INSTALL.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/INSTALL.md#6-verifikation) · Betrieb · `wiki.operations.verification`
+> **Quellengebundener Abschnitt:** [`docs/INSTALL.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/INSTALL.md#6-verifikation) · Betrieb · `wiki.operations.verification`
 
 ### 6. Verifikation
 
 Vor einem frischen Qualification- oder Release-Lauf gilt zusätzlich der
 selektive Operatorpreflight aus den
-[Operating Rules](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/OPERATING_RULES.md#qualification-operatorpreflight-vor-der-ersten-wirkung).
+[Operating Rules](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/OPERATING_RULES.md#qualification-operatorpreflight-vor-der-ersten-wirkung).
 Er übernimmt nur einzeln benannte Pflichtwerte aus der geschützten
 Operatorquelle und meldet secretfrei Präsenz, Ziel sowie
 `stored_effective=match|mismatch|not_applicable`. `missing` und `mismatch`
@@ -264,7 +264,7 @@ unvereinbarer `[TEST]`-Selektor blockiert vor `PlanPosted`.
 
 ---
 
-> **Quellengebundener Abschnitt:** [`docs/INSTALL.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/INSTALL.md#9-starten) · Betrieb · `wiki.operations.start-stop`
+> **Quellengebundener Abschnitt:** [`docs/INSTALL.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/INSTALL.md#9-starten) · Betrieb · `wiki.operations.start-stop`
 
 ### 9. Starten
 
@@ -808,13 +808,13 @@ bereits eingetretene Wirkung prüfen, bevor ein neuer Versuch erfolgt.
 
 Diese Hinweise starten keine weiteren Proben oder Workflows. Bestehende
 Doctor-/Releaseprüfungen und die separate Liveabnahme bleiben erforderlich.
-Der [gemeinsame Diagnosevertrag](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/README_technical.md#scm-berechtigungsdiagnosen-897)
+Der [gemeinsame Diagnosevertrag](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/README_technical.md#scm-berechtigungsdiagnosen-897)
 erklärt Felder, Beleggrenzen und die Trennung von bestätigtem Einzelzugriff und
 ungeprüften Gesamtberechtigungen.
 
 ---
 
-> **Quellengebundener Abschnitt:** [`docs/INSTALL.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/INSTALL.md#12-update--troubleshooting--deinstallation) · Betrieb · `wiki.operations.update-recovery`
+> **Quellengebundener Abschnitt:** [`docs/INSTALL.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/INSTALL.md#12-update--troubleshooting--deinstallation) · Betrieb · `wiki.operations.update-recovery`
 
 ### 12. Update / Troubleshooting / Deinstallation
 
@@ -842,9 +842,9 @@ eine eigene Prüfung; er ist kein Schritt der frischen Installation.
 **Frische Installation mit Docker (Fall B), Schritt für Schritt**
 
 Dieser Ablauf verwendet den Docker-Erstinstaller aus
-[Abschnitt 9.1](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/INSTALL.md#91-oci-erstinstallation-auf-einem-leeren-docker-host-970).
+[Abschnitt 9.1](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/INSTALL.md#91-oci-erstinstallation-auf-einem-leeren-docker-host-970).
 Wenn du ohne Docker aus lokalen Paketen installierst, folge stattdessen
-[Abschnitt 2.1](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/INSTALL.md#21-lokale-releaseinstallation-wheel-noch-d0-zu-qualifizieren).
+[Abschnitt 2.1](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/INSTALL.md#21-lokale-releaseinstallation-wheel-noch-d0-zu-qualifizieren).
 Die Regeln für übertragbare Einstellungen und zusammengehörige Auditdateien
 und Schlüssel gelten für beide Wege. Vermische ihre Startbefehle nicht.
 
@@ -852,7 +852,7 @@ und Schlüssel gelten für beide Wege. Vermische ihre Startbefehle nicht.
    gespeicherten Arbeitsstände und offene Aufgaben. Sichere Auditdateien
    zusammen mit ihrem bisherigen Audit-Schlüssel geschützt. Für eine laufende
    State-Datenbank nutze das vorhandene
-   [Backup-/Restore-Verfahren](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/README_technical.md), keine einfache
+   [Backup-/Restore-Verfahren](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/README_technical.md), keine einfache
    Dateikopie; `samuel retention backup --json` erzeugt ein SQLite-konsistentes
    State-Backup. Dieses allein enthält noch nicht Audit, Schlüssel und alle
    externen Dateien. Lösche die alte Installation nicht.
@@ -877,8 +877,8 @@ und Schlüssel gelten für beide Wege. Vermische ihre Startbefehle nicht.
 5. **Projekt verbinden und prüfen.** Registriere Zielprojekt und Testwerkzeuge
    über die vorhandenen `samuel-container project`- und `toolchain`-Befehle
    für genau dieses Release; siehe
-   [Projektbestand](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/INSTALL.md#registrierter-lokaler-oci-projektbestand-988) und
-   [Testwerkzeuge](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/INSTALL.md#oci-pythonpytest-toolchain-und-separater-doctor-pr%C3%BCfer-978).
+   [Projektbestand](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/INSTALL.md#registrierter-lokaler-oci-projektbestand-988) und
+   [Testwerkzeuge](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/INSTALL.md#oci-pythonpytest-toolchain-und-separater-doctor-pr%C3%BCfer-978).
    Prüfe mit `doctor` die neue Konfiguration und Projektbindung über den
    Launcher- und Prüferweg aus Abschnitt 9.1.
 6. **Kontrolliert starten und Ergebnis prüfen.** Wenn die neue Installation die
@@ -910,7 +910,7 @@ kompatiblen Corewechsel (Fall A) bleiben State, Audit, passender Schlüssel und
 externe Betreiberpfade dagegen zusammenhängend erhalten. Vor dem Wechsel
 prüfst du Schema, Policy, offene Aufgaben, Leases und Rückwechselmöglichkeit,
 sicherst den Bestand und stoppst den laufenden Dienst. Das vorhandene Verfahren
-steht in [ADR-0706](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/adr/0706-atomic-release-layout.md) und im anschließenden
+steht in [ADR-0706](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/adr/0706-atomic-release-layout.md) und im anschließenden
 Befehlsabschnitt. Ein Rückwechsel der Programmdateien setzt gespeicherte Daten
 nicht automatisch zurück. Die historischen Installations- und Wechseltests
 belegen jeweils ihren eigenen Versionsstand; sie sind keine allgemeine
@@ -1081,7 +1081,7 @@ publiziert.
 
 ---
 
-> **Quellengebundener Abschnitt:** [`docs/CI_RUNNER_OPERATIONS.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/CI_RUNNER_OPERATIONS.md#freigegebener-vertrag) · Betrieb · `wiki.operations.ci-contract`
+> **Quellengebundener Abschnitt:** [`docs/CI_RUNNER_OPERATIONS.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/CI_RUNNER_OPERATIONS.md#freigegebener-vertrag) · Betrieb · `wiki.operations.ci-contract`
 
 ### Freigegebener Vertrag
 
@@ -1120,7 +1120,7 @@ Quellen: [Runner 3.3.1](https://gitea.com/gitea/runner/releases/tag/v3.3.1),
 [Runner 3.2.0](https://gitea.com/gitea/runner/releases/tag/v3.2.0),
 [offizielle Prüfsumme](https://dl.gitea.com/gitea-runner/3.3.1/gitea-runner-3.3.1-linux-amd64.sha256).
 
-> **Quellengebundener Abschnitt:** [`docs/README_technical.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/README_technical.md#15-persistenz) · Runtime-Referenz · `wiki.operations.persistence-recovery`
+> **Quellengebundener Abschnitt:** [`docs/README_technical.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/README_technical.md#15-persistenz) · Runtime-Referenz · `wiki.operations.persistence-recovery`
 
 ### 15. Persistenz
 
@@ -1446,7 +1446,7 @@ er Quality-EWMA.
 
 ---
 
-> **Quellengebundener Abschnitt:** [`docs/agents/AGENT_CONFIGURATION_REFERENCE.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/agents/AGENT_CONFIGURATION_REFERENCE.md#provider-einrichten-und-gezielt-wechseln) · Runtime-Referenz · `wiki.operations.provider-setup`
+> **Quellengebundener Abschnitt:** [`docs/agents/AGENT_CONFIGURATION_REFERENCE.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/agents/AGENT_CONFIGURATION_REFERENCE.md#provider-einrichten-und-gezielt-wechseln) · Runtime-Referenz · `wiki.operations.provider-setup`
 
 ### Provider einrichten und gezielt wechseln
 
@@ -1466,7 +1466,7 @@ Provider oder beliebiger Modelle. `manual` ist auch keine Human Plan Approval
 oder MANUAL-Kriterienabnahme; diese Workflowentscheidungen bleiben getrennt.
 
 Keys gehören ausschließlich in die vorhandene deploymentlokale Secretquelle,
-wie in [INSTALL](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/INSTALL.md#12-accounts-credentials-und-kleinste-rechte)
+wie in [INSTALL](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/INSTALL.md#12-accounts-credentials-und-kleinste-rechte)
 beschrieben. Der Factory-Consumer liest sie über den Secrets-Port. Weder
 `providers.json` noch Task-Konfiguration, Prompts, Screenshots, Logs oder
 Receipts enthalten Keys. Lokale Container-Endpunkte müssen aus dem Container
@@ -1493,14 +1493,14 @@ Einrichtungsfolge für einen noch nicht gestarteten Subject:
 
 Bei Fehler oder Prozessabbruch den vorherigen Stand über das Dashboard
 wiederherstellen; die Sperre wird nicht durch einen Timeout aufgehoben.
-[Bedienung und Voraussetzungen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/INSTALL.md#43-dashboard-rekonfiguration-und-produktions-freeze).
+[Bedienung und Voraussetzungen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/INSTALL.md#43-dashboard-rekonfiguration-und-produktions-freeze).
 
-> **Quellengebundener Abschnitt:** [`docs/agents/AGENT_CONFIGURATION_REFERENCE.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/agents/AGENT_CONFIGURATION_REFERENCE.md#configquelle-und-tats%C3%A4chlich-gew%C3%A4hlte-route) · Runtime-Referenz · `wiki.operations.llm-effective-routing`
+> **Quellengebundener Abschnitt:** [`docs/agents/AGENT_CONFIGURATION_REFERENCE.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/agents/AGENT_CONFIGURATION_REFERENCE.md#configquelle-und-tats%C3%A4chlich-gew%C3%A4hlte-route) · Runtime-Referenz · `wiki.operations.llm-effective-routing`
 
 ### Configquelle und tatsächlich gewählte Route
 
 Die vollständige Dateizuständigkeit steht in der bestehenden
-[technischen Referenz](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/README_technical.md#llm-konfiguration-zustaendigkeit-und-prioritaet):
+[technischen Referenz](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/README_technical.md#llm-konfiguration-zustaendigkeit-und-prioritaet):
 `llm.json` liefert Default/Fallback und Providerparameter,
 `llm/defaults.json` liefert Task-/Aufruf-/Scheduleparameter,
 `llm/providers.json` liefert Setup-/Anzeigemetadaten. Der Providerkatalog ist
@@ -1529,7 +1529,7 @@ Provider und Fallback. Eine konfigurierte Primärroute ist daher von der
 wirklich konsumierten Route zu unterscheiden. Health, Benchmark oder ein
 Connection-Test schalten keine Ersatzroute frei.
 
-> **Quellengebundener Abschnitt:** [`docs/agents/AGENT_CONFIGURATION_REFERENCE.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/agents/AGENT_CONFIGURATION_REFERENCE.md#benchmark-katalog-und-anzeige-verstehen) · Runtime-Referenz · `wiki.operations.llm-benchmark`
+> **Quellengebundener Abschnitt:** [`docs/agents/AGENT_CONFIGURATION_REFERENCE.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/agents/AGENT_CONFIGURATION_REFERENCE.md#benchmark-katalog-und-anzeige-verstehen) · Runtime-Referenz · `wiki.operations.llm-benchmark`
 
 ### Benchmark, Katalog und Anzeige verstehen
 
@@ -1586,15 +1586,15 @@ Der vorhandene Operatorpfad für Metadatenrefresh heißt
 Dashboard-Button „Modell- und Benchmarkdaten aktualisieren“. Refresh ist ein
 expliziter externer Metadatenzugriff, keine neue Providerqualifikation.
 
-> **Quellengebundener Abschnitt:** [`docs/DASHBOARD.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/DASHBOARD.md#dashboard-funktionen-einstellungen-und-datenquellen) · Runtime-Referenz · `wiki.operations.dashboard-functions-and-settings`
+> **Quellengebundener Abschnitt:** [`docs/DASHBOARD.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/DASHBOARD.md#dashboard-funktionen-einstellungen-und-datenquellen) · Runtime-Referenz · `wiki.operations.dashboard-functions-and-settings`
 
 ### Dashboard: Funktionen, Einstellungen und Datenquellen
 
-[Produkt](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/README.md) · [Technischer Überblick](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/TECHNICAL_OVERVIEW.md) · [Dokumentwege](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/README.md)
+[Produkt](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/README.md) · [Technischer Überblick](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/TECHNICAL_OVERVIEW.md) · [Dokumentwege](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/README.md)
 
 Diese Anleitung beschreibt die versionierten UI-/Handler-/Permission- und
 Konfigurationsverträge aus der bestehenden
-[Quellenbindung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/capabilities/document-contract.json). Historische Screenshots
+[Quellenbindung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/capabilities/document-contract.json). Historische Screenshots
 bleiben Nachweise ihres damaligen Stands.
 
 #### Aufgabenweg und wirksame Konfiguration
@@ -1606,17 +1606,17 @@ Installation und Releasewechsel bleiben in ihren kanonischen Anleitungen.
 
 | Aufgabe | Einstieg | Zu prüfendes Ergebnis |
 |---|---|---|
-| Erstinstallation und Zugriff vorbereiten | [INSTALL: Voraussetzungen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/INSTALL.md#1-voraussetzungen), [Setup](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/INSTALL.md#4-konfiguration-via-wizard--samuel-setup) und [lokale Identitäten](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/INSTALL.md#44-lokale-dashboard-identit%C3%A4ten-und-cutover) | Runtimepfade, Zielprojekt, Credentials und konkrete Rechte; eine gespeicherte Konfiguration allein ist kein Betriebs-PASS. |
-| Bestehenden Prozess beobachten | Status, Workflow, Probleme und Logs; [alle Bereiche](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/DASHBOARD.md#alle-dashboardbereiche) | Quelle, Aktualität und Evidencebindung lesen. Aktive Self-Checks und Modellproben können zusätzliche Netz-/Provideraufrufe ausführen. |
-| Konfiguration ändern | [Operator-Konfiguration](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/DASHBOARD.md#operator-konfiguration) und [Produktions-Freeze](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/INSTALL.md#43-dashboard-rekonfiguration-und-produktions-freeze) | LLM-Konfigurationsmodus bei Leerlauf, Permission und Reauth; Entwurf und wirksamen Stand unterscheiden. |
-| OCI-Projekt oder Toolchain bereitstellen | [OCI-Installation](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/INSTALL.md#91-oci-erstinstallation-auf-einem-leeren-docker-host-970) | Manifestgebundene Registrierung und Doctor; kein impliziter Toolchaininstall durch einen Workflow. |
-| Core oder Release wechseln | [INSTALL: Updategrenze](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/INSTALL.md#121-ehrliche-updategrenze-der-alpha-serie), [Containerbetrieb](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/CONTAINER_RELEASE_OPERATIONS.md), [Versionierung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/VERSIONING.md) | Produktversion, Revision, Digest und State-/Auditbindung; kein allgemeiner Upgrade-PASS aus einer neuen Dashboardanzeige. |
-| Repository-CI betreiben | [Runnerbetrieb](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/CI_RUNNER_OPERATIONS.md) | Der externe CI-Runner hat eigene Betriebsregeln und wird nicht durch Dashboardsettings verwaltet. |
+| Erstinstallation und Zugriff vorbereiten | [INSTALL: Voraussetzungen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/INSTALL.md#1-voraussetzungen), [Setup](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/INSTALL.md#4-konfiguration-via-wizard--samuel-setup) und [lokale Identitäten](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/INSTALL.md#44-lokale-dashboard-identit%C3%A4ten-und-cutover) | Runtimepfade, Zielprojekt, Credentials und konkrete Rechte; eine gespeicherte Konfiguration allein ist kein Betriebs-PASS. |
+| Bestehenden Prozess beobachten | Status, Workflow, Probleme und Logs; [alle Bereiche](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/DASHBOARD.md#alle-dashboardbereiche) | Quelle, Aktualität und Evidencebindung lesen. Aktive Self-Checks und Modellproben können zusätzliche Netz-/Provideraufrufe ausführen. |
+| Konfiguration ändern | [Operator-Konfiguration](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/DASHBOARD.md#operator-konfiguration) und [Produktions-Freeze](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/INSTALL.md#43-dashboard-rekonfiguration-und-produktions-freeze) | LLM-Konfigurationsmodus bei Leerlauf, Permission und Reauth; Entwurf und wirksamen Stand unterscheiden. |
+| OCI-Projekt oder Toolchain bereitstellen | [OCI-Installation](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/INSTALL.md#91-oci-erstinstallation-auf-einem-leeren-docker-host-970) | Manifestgebundene Registrierung und Doctor; kein impliziter Toolchaininstall durch einen Workflow. |
+| Core oder Release wechseln | [INSTALL: Updategrenze](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/INSTALL.md#121-ehrliche-updategrenze-der-alpha-serie), [Containerbetrieb](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/CONTAINER_RELEASE_OPERATIONS.md), [Versionierung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/VERSIONING.md) | Produktversion, Revision, Digest und State-/Auditbindung; kein allgemeiner Upgrade-PASS aus einer neuen Dashboardanzeige. |
+| Repository-CI betreiben | [Runnerbetrieb](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/CI_RUNNER_OPERATIONS.md) | Der externe CI-Runner hat eigene Betriebsregeln und wird nicht durch Dashboardsettings verwaltet. |
 
 ##### Von der Datei zur Wirkung
 
-Die [Dateizuordnung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/README_technical.md#19-konfigurations-dateien) und die
-[generierte Runtime-Referenz](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/RUNTIME_REFERENCE.md) nennen ausgelieferte
+Die [Dateizuordnung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/README_technical.md#19-konfigurations-dateien) und die
+[generierte Runtime-Referenz](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/RUNTIME_REFERENCE.md) nennen ausgelieferte
 Oberflächen und Defaults. Folgende Consumergrenzen entscheiden, wann eine
 Änderung wirkt; die UI ist kein Editor für beliebige JSON-Schlüssel.
 
@@ -1627,8 +1627,8 @@ Oberflächen und Defaults. Folgende Consumergrenzen entscheiden, wann eine
 | `.env` und externer Secretpfad | Start-/Setupweg und jeweiliger Secretconsumer; der Watch-Reload importiert `.env` nicht erneut. | Secrets werden nicht aus dem Dashboard zurückgelesen und fehlen bewusst im Configdigest. Ein Digest-PASS belegt keine gültigen Credentials. |
 | `auth.json`, Identityverwaltung | Gewählter Authmodus und Identityservice; Rollen/Permissions bleiben unabhängig. | Der Authmodus ist Prozesskonfiguration. Benutzer-, Session- und Tokenaktionen haben hingegen eigene unmittelbare Verwaltungswirkungen und Reauth-/CSRF-Grenzen. |
 | `features.json`, `compliance.json`, `extensions.json` | Jeweiliger Flag-/Compliance-/Extensionconsumer; `SAMUEL_RISK_CLASS` kann die gespeicherte Risikoklasse übersteuern. | Settings speichern die Operatorwahl. Aktiviert/gespeichert beweist weder wirksame Capability noch Rechts- oder Qualificationabnahme. Extensionwahl wird beim Start gebunden. |
-| `llm.json`, `llm/defaults.json`, `llm/providers.json` | Factory/Taskrouting beziehungsweise Katalog; [Vorrang](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/README_technical.md#llm-konfiguration-zustaendigkeit-und-prioritaet) trennt Schedule, Task, globalen Default und Metadaten. | Save verändert Dateien. Der laufende Prozessdefault und echte Calls sind eigene Anzeigen; erst neu erzeugte Runtime und tatsächlicher Taskreadback belegen die neue Auswahl. |
-| Promptoverrides | Vorhandener [Promptresolver](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/agents/AGENT_PROMPTS_AND_INSTRUCTIONS.md) mit Paket-, generischen, Provider- und Modellquellen. | View liest, Edit/Delete verändern den ausdrücklich gewählten Override. Kein automatischer Agentenregelimport und keine Änderung des Product-LLM-Vertrags aus dieser Anleitung. |
+| `llm.json`, `llm/defaults.json`, `llm/providers.json` | Factory/Taskrouting beziehungsweise Katalog; [Vorrang](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/README_technical.md#llm-konfiguration-zustaendigkeit-und-prioritaet) trennt Schedule, Task, globalen Default und Metadaten. | Save verändert Dateien. Der laufende Prozessdefault und echte Calls sind eigene Anzeigen; erst neu erzeugte Runtime und tatsächlicher Taskreadback belegen die neue Auswahl. |
+| Promptoverrides | Vorhandener [Promptresolver](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/agents/AGENT_PROMPTS_AND_INSTRUCTIONS.md) mit Paket-, generischen, Provider- und Modellquellen. | View liest, Edit/Delete verändern den ausdrücklich gewählten Override. Kein automatischer Agentenregelimport und keine Änderung des Product-LLM-Vertrags aus dieser Anleitung. |
 | `eval.json`, Gates, Workflows und sonstige Dateien aus §19 | Bestehende fachliche Resolver und ihre Validierungen. | Kein universeller Settings-Save. Änderungen an Tests, Gate-/Workflowwirkungen oder neuen Feldern brauchen ihren eigenen freigegebenen Scope und fachlichen Dokumentationsreview. |
 
 Beispiel: Ein neuer globaler LLM-Default wird im Setup gespeichert. Die
@@ -1652,7 +1652,7 @@ Die Quelle dafür sind `Dockerfile` und `samuel.cli._resolve_runtime_config_dir`
 ##### Neue Settings und fachliche Änderungen pflegen
 
 Für jede Änderung an Config, UI, Resolver oder Wirkung gilt die bestehende
-[Documentation acceptance](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/CONTRIBUTING.md#documentation-acceptance):
+[Documentation acceptance](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/CONTRIBUTING.md#documentation-acceptance):
 Dateizuordnung, betroffene Bedienfelder, Voraussetzungen, Rechte, Defaults,
 Fehler und Restartwirkung im verursachenden PR prüfen und notwendige Texte,
 Sourcebindings und Prüfungen gemeinsam aktualisieren. Das betrifft auch neue
@@ -1666,7 +1666,7 @@ geprüften Suchumfang und konkreten Grund im selben PR.
 
 `samuel --config <config-dir> dashboard` startet standardmäßig in `production`.
 Die HTML-Shell `/` beziehungsweise `/dashboard` ist öffentlich; Betriebsdaten
-verlangen Anmeldung. Port/Bindadresse stehen in [INSTALL](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/INSTALL.md), der
+verlangen Anmeldung. Port/Bindadresse stehen in [INSTALL](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/INSTALL.md), der
 Authentisierungsmodus in `config/auth.json`.
 
 `legacy_api_key` verwendet den vorhandenen Dashboard-Key im Sessionstorage
@@ -1675,7 +1675,7 @@ Sessions und CSRF für Sessionwrites. Rollen sind unabhängig: Viewer liest
 Status, Auditor Diagnose/Audit, Operator führt erlaubte Operationen aus,
 Administrator verwaltet Identitäten. Administrator erbt keine Operatorrechte.
 Automation-Tokens erhalten ausdrücklich gewählte Permissions. Die
-[API-Referenz](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/README_technical.md#18-api-endpoints) ordnet jede Route zu.
+[API-Referenz](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/README_technical.md#18-api-endpoints) ordnet jede Route zu.
 
 Tab, Theme und Auto-Refresh sind Browserpräferenzen. Auto-Refresh aktualisiert
 den gewählten Tab alle zehn Sekunden, startet aber keine Issues. Ein aktiver
@@ -1696,7 +1696,7 @@ bleibt die Zeitzone ausdrücklich unbekannt.
 | Logs | Kategorie/Level/Textfilter, aufklappbare Metadaten; höchstens 200 UI-Zeilen, ungelöste Planfreigabehinweise bevorzugt | Begrenzte Auditprojektion und verdichtete Planfreigabehinweise, kein vollständiger Rohlogexport oder Authority-State. |
 | Security | Integritäts-/Signaturereignisse, OWASP-Kategoriezähler, Branchschutz und Schranken | OWASP-Zuordnung umfasst auch normale Auditereignisse und bestätigt keinen Angriff. Konkrete Prüfgründe stehen im Schranken-Protokoll und bei den Sicherheits-/Integritätsereignissen. 403 ist abgewiesener Read mit unbekanntem Mindestrecht, nicht automatisch fehlendes Adminrecht. |
 | Compliance | Risikoklasse, Attribution und aufklappbare Frameworklegenden | `config/compliance.json`, Mappings und Audit; keine Rechtsklassifikation, Zertifizierung oder vollständige CRA-/GDPR-Abnahme. |
-| Einrichtung | SCM-/Projekt-/LLM-/Dashboard-Grundkonfiguration, Tests und Speichern | [Vorhandener Setupweg](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/INSTALL.md#4-konfiguration-via-wizard--samuel-setup); Setupmodus und Permission, keine automatische Projektprovisionierung. Eingaben bleiben bis zur bestätigten Schreibfreigabe und während Save gesperrt; Backendfehler werden fokussiert und ins Sichtfeld gescrollt. |
+| Einrichtung | SCM-/Projekt-/LLM-/Dashboard-Grundkonfiguration, Tests und Speichern | [Vorhandener Setupweg](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/INSTALL.md#4-konfiguration-via-wizard--samuel-setup); Setupmodus und Permission, keine automatische Projektprovisionierung. Eingaben bleiben bis zur bestätigten Schreibfreigabe und während Save gesperrt; Backendfehler werden fokussiert und ins Sichtfeld gescrollt. |
 | Settings | Konfigurationsstatus, gemeinsame Betriebsdiagnose, Extension, Flags, Labels, DLQ, LLM-Default/Tasks, Identity, Key-Status und Transferwarnungen | Im folgenden Abschnitt erklärt. |
 | Self-Check | Technische Gesundheit, Readiness, Qualification, Audit-Schreibpfad und Einzelchecks | Aktive Probe wirksamer Taskrouten mit `RUN_PROVIDER_PROBES`; kein passiver Statusabruf oder Golden-/D0-PASS. Self-Mode-Diagnose ist ein eigener Operationspfad. |
 
@@ -1708,7 +1708,7 @@ helfen beim Einordnen. Fehlende, veraltete oder nach Neustart ungeprüfte Daten
 werden nicht grün. Ein technisches Health-OK ist kein Auditwriter-PASS.
 Kettenintegrität prüfst du separat mit `audit verify`; auch eine intakte Kette
 beweist keine vollständige Ereignishistorie. Details stehen in der
-[Audit-Schreibdiagnose](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/README_technical.md#audit-schreibdiagnose-986).
+[Audit-Schreibdiagnose](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/README_technical.md#audit-schreibdiagnose-986).
 
 ##### SCM-Berechtigungen einordnen (#897)
 
@@ -1724,7 +1724,7 @@ Mehrdeutige Antworten bleiben „nicht prüfbar“.
 **Einrichtung** zeigt beim bestehenden Verbindungstest denselben Vertrag für
 den Label-Read. Das bestätigt keine Schreibrechte, Webhookeinrichtung oder
 vollständige Betriebsbereitschaft. Die Hinweise speichern keine Rechte und
-starten keine zusätzlichen Proben. Siehe [SCM-Diagnosevertrag](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/README_technical.md#scm-berechtigungsdiagnosen-897).
+starten keine zusätzlichen Proben. Siehe [SCM-Diagnosevertrag](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/README_technical.md#scm-berechtigungsdiagnosen-897).
 Datierte Screenshots weiter unten dokumentieren ihren damaligen Stand;
 die ergänzte Diagnosezeile ist darin noch nicht abgebildet.
 
@@ -1791,7 +1791,7 @@ abgenommene Zustellungen bleiben separat dokumentiert. Beobachtungen können
 verschiedene Requests betreffen; nach einer Stunde sind sie `stale`, nach
 Neustart fehlen sie. Gespeicherte Setupänderungen sind bis zum vorgesehenen
 Neustart nicht die wirksame Prüfkonfiguration. Siehe
-[Diagnosegrenzen und Behebung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/INSTALL.md#webhook-diagnose-ohne-neue-startsperre-905).
+[Diagnosegrenzen und Behebung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/INSTALL.md#webhook-diagnose-ohne-neue-startsperre-905).
 Die vorhandenen datierten Screenshots zeigen diese neue Sektion noch nicht.
 
 ##### Versuch beenden, neu planen oder technisch fortsetzen (#920)
@@ -1842,6 +1842,36 @@ keine neue Arbeit frei.
 Diese Bedienung ist durch lokale HTTP-/SQLite-/Planungs- und Regressionstests
 geprüft. Die gemeinsame Endabnahme in der später installierten Liveumgebung
 bleibt im bestehenden Abnahmeumfang #962/#994; keine Teilinstallation pro Issue.
+
+##### Automatische und manuelle Kriterien im Plan prüfen (#880)
+
+Lies vor einer Planfreigabe die Akzeptanzkriterien im SCM-Plan-Kommentar.
+Deterministisch prüfbare Eigenschaften sollen die vorhandenen automatischen
+Prüftypen verwenden, Verhalten einen passenden `[TEST]`. Fehlende Tests,
+Toolchain oder Zugänge allein sind kein Grund für `[MANUAL]`: Benenne und
+kläre die fehlende Voraussetzung; nötige Tests gehören in den autorisierten
+Änderungsscope.
+
+Ein MANUAL-Kriterium nennt die konkrete menschliche Entscheidung und begründet,
+warum automatische Evidence dafür nicht genügt. Beispiel: fachliche
+Verständlichkeit einer Meldung beurteilen. Ob diese Meldung beim richtigen
+Fehler erscheint, bleibt automatisch prüfbar. Automatische und menschliche
+Anteile gehören in getrennte Kriterien; erfolgreiche Tests brauchen keine
+zusätzliche MANUAL-Bestätigung.
+
+Ist ein Kriterium ungeeignet, kläre es vor der Freigabe. Einen vorhandenen
+aktiven Plan über den [ausdrücklichen Replanpfad](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/DASHBOARD.md#versuch-beenden-neu-planen-oder-technisch-fortsetzen-920)
+ersetzen; freigegebene Verträge werden nicht automatisch umgeschrieben.
+Die Auswahlregel steht im Paketprompt und in den Laufzeitanweisungen für Erstplan
+und bestehenden Retry. Sie ist keine neue semantische Prüfung oder Startsperre
+und garantiert keine fehlerfreie Auswahl durch das Modell. Eigene
+Systemprompt-Overrides bleiben erhalten und sollten auf Widersprüche geprüft werden.
+
+Die Planfreigabe bestätigt weiterhin nur den Plan zur Umsetzung. Eine spätere
+MANUAL-Abnahme erfolgt über den vorhandenen gebundenen SCM-Befehl mit AC-ID,
+Contract und Candidate-Head; das Dashboard erteilt sie nicht. Ältere Kriterien
+ohne ausgeschriebene Begründung bleiben formal gültig. Live-/Modell- und
+Transportabnahme erfolgen gesammelt in #962/#994.
 
 ##### Menschliche Planfreigabe prüfen (#948)
 
@@ -1932,7 +1962,7 @@ Planfreigabe; die Screenshots zeigen weder die menschliche Labelaktion noch
 deren Signaturprüfung. Diese Bezüge sind in den erhaltenen nativen
 Abnahmenachweisen zu #948 dokumentiert.
 
-> ![Echte negative Freigabekarte: sichtbares Approved-Label ohne dauerhafte Planfreigabe](https://raw.githubusercontent.com/Alexander-Benesch/S.A.M.U.E.L./34d9c71e26f39bf682140915cfefaacb13493e57/docs/images/product-captures/approval-negative-2026-10-19.png)
+> ![Echte negative Freigabekarte: sichtbares Approved-Label ohne dauerhafte Planfreigabe](https://raw.githubusercontent.com/Alexander-Benesch/S.A.M.U.E.L./f383bccc84a82c9518d07230b6b8b31f010a179c/docs/images/product-captures/approval-negative-2026-10-19.png)
 >
 > *Negativfall, 19.10.2026: „Nicht übernommen“, Plan-Kommentar #48734 und Contract `sha256:1e0db0079bad4d7f15cc1a3c653bf6089d93b43d7c488bf97507a458725bf632`. Die Karte nennt die letzte ignorierte Zustellung um 15:43:16 MESZ und den Grund `plan_labels_incomplete`. In diesem Subject entstand keine Umsetzung und kein PR.*
 
@@ -1943,7 +1973,7 @@ Entfernen eines gültigen Plans oder zu einer automatischen Neufreigabe.
 Normale Benutzer lesen die Issue-/Workflowrückmeldung und bearbeiten keine
 Webhookeinstellungen.
 
-> ![Echte positive Freigabekarte: dauerhaft gebundene menschliche Planfreigabe angenommen](https://raw.githubusercontent.com/Alexander-Benesch/S.A.M.U.E.L./34d9c71e26f39bf682140915cfefaacb13493e57/docs/images/product-captures/approval-positive-2026-10-19.png)
+> ![Echte positive Freigabekarte: dauerhaft gebundene menschliche Planfreigabe angenommen](https://raw.githubusercontent.com/Alexander-Benesch/S.A.M.U.E.L./f383bccc84a82c9518d07230b6b8b31f010a179c/docs/images/product-captures/approval-positive-2026-10-19.png)
 >
 > *Positivfall, 19.10.2026: „Angenommen“, Plan-Kommentar #48746 und Contract `sha256:f40c53127efe5e0ed28c48cb7ae0dccaeffb48aafaf91ffaa5914baafd9b5990`, Grund `durable_approval_valid`. Die native menschliche Freigabe um 16:04:22 MESZ wurde verarbeitet. Der separate Nachweis enthält anschließend Umsetzung, Candidate `cf3ac004d02d4053342b1b32cbfd1350a2b8ea93`, grüne Required CI/Review und Acceptance 6/6; diese Ergebnisse sind nicht auf der Karte sichtbar.*
 
@@ -1975,19 +2005,19 @@ Der positive #948-Test ist tatsächlich menschlich gemergt: Candidate
 Der native Readback nennt den menschlichen Maintainer; das unveränderte
 Dashboard projiziert `PRMerged` um 16:07:50 MESZ. Für diese Aufnahme wurde kein Merge oder Workflow erneut ausgeführt.
 
-> ![Tatsächlicher positiver Workflowabschluss mit Status merged und nicht bindender Qualitätsbeobachtung](https://raw.githubusercontent.com/Alexander-Benesch/S.A.M.U.E.L./34d9c71e26f39bf682140915cfefaacb13493e57/docs/images/product-captures/workflow-merged-summary-2026-10-19.png)
+> ![Tatsächlicher positiver Workflowabschluss mit Status merged und nicht bindender Qualitätsbeobachtung](https://raw.githubusercontent.com/Alexander-Benesch/S.A.M.U.E.L./f383bccc84a82c9518d07230b6b8b31f010a179c/docs/images/product-captures/workflow-merged-summary-2026-10-19.png)
 >
 > *Statuskarte desselben positiven Issue #1: `merged`, Branch `samuel/issue-1`, drei LLM-Calls und ausdrücklich nicht bindende Qualitätsbeobachtung. Die Karte zeigt das Ergebnis; die menschliche Mergehandlung ist im nativen PR-Nachweis belegt.*
 
-> ![Pipeline des echten gemergten Subjects mit abgeschlossenen Stages und nicht ausgeführter Quality und Healing](https://raw.githubusercontent.com/Alexander-Benesch/S.A.M.U.E.L./34d9c71e26f39bf682140915cfefaacb13493e57/docs/images/product-captures/workflow-merged-stages-2026-10-19.png)
+> ![Pipeline des echten gemergten Subjects mit abgeschlossenen Stages und nicht ausgeführter Quality und Healing](https://raw.githubusercontent.com/Alexander-Benesch/S.A.M.U.E.L./f383bccc84a82c9518d07230b6b8b31f010a179c/docs/images/product-captures/workflow-merged-stages-2026-10-19.png)
 >
 > *Die Stageanzeige trennt `done` von `quality: not_attempted` und `healing: not_attempted`. Letzteres nennt `required_gates_passed`. Klammerzähler sind Ereigniszähler und nicht zusätzliche physische Modellaufrufe. Es wurde kein Quality-/Healing-PASS erfunden.*
 
 | Echte Detailaufnahme desselben positiven Subjects | Sichtbare Aussage und Grenze |
 |---|---|
-| [Gateergebnisse mit Authority, Phase, Status und Grund.](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/images/product-captures/workflow-merged-gates-2026-10-19.png) | 17 Beobachtungen unterscheiden Required/Optional und Preflight/Post-Candidate. Gate 11 nennt sechs Kriterien. `coverage_diff` zeigt den damaligen PASS-Grund „Keine Coverage-Daten“; das beweist keine gemessene Testabdeckung. |
-| [Kandidaten- und frühere Planungskriterien mit Beobachtungszeit.](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/images/product-captures/workflow-merged-acceptance-2026-10-19.png) | Sechs Kandidatenprüfungen um 16:04:46 MESZ und drei frühere Planungsbeobachtungen um 16:03:08 MESZ. Die neun Zeilen sind nicht neun unabhängige Kandidatenkriterien und enthalten kein MANUAL. |
-| [Runs mit Planungsanteil und tatsächlich gemergter Fortsetzung samt PR-Link.](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/images/product-captures/workflow-merged-runs-2026-10-19.png) | Früherer Planungsanteil `incomplete`, anschließend `merged` mit PR #2 und passiver Beobachtung 1.00. Die getrennten Runprojektionen werden nicht zu einem störungsfreien Goldenlauf umetikettiert. |
+| [Gateergebnisse mit Authority, Phase, Status und Grund.](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/images/product-captures/workflow-merged-gates-2026-10-19.png) | 17 Beobachtungen unterscheiden Required/Optional und Preflight/Post-Candidate. Gate 11 nennt sechs Kriterien. `coverage_diff` zeigt den damaligen PASS-Grund „Keine Coverage-Daten“; das beweist keine gemessene Testabdeckung. |
+| [Kandidaten- und frühere Planungskriterien mit Beobachtungszeit.](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/images/product-captures/workflow-merged-acceptance-2026-10-19.png) | Sechs Kandidatenprüfungen um 16:04:46 MESZ und drei frühere Planungsbeobachtungen um 16:03:08 MESZ. Die neun Zeilen sind nicht neun unabhängige Kandidatenkriterien und enthalten kein MANUAL. |
+| [Runs mit Planungsanteil und tatsächlich gemergter Fortsetzung samt PR-Link.](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/images/product-captures/workflow-merged-runs-2026-10-19.png) | Früherer Planungsanteil `incomplete`, anschließend `merged` mit PR #2 und passiver Beobachtung 1.00. Die getrennten Runprojektionen werden nicht zu einem störungsfreien Goldenlauf umetikettiert. |
 
 **Quelle/Aufnahme:** derselbe installierte Product-/Image-Stand wie bei den
 Freigabekarten oben, gelesen am **19.10.2026** nach dem schon erfolgten Merge.
@@ -2024,11 +2054,11 @@ Gateblockade ist 04.10.2026, 21:13:32 MESZ. Dies ist ein anderer Subject und
 Produktstand als der positive Freigabefall; die Bilder erklären einen
 nachgewiesenen Required-Gateblock und werden nicht zu dessen Mergefolge addiert.
 
-> ![Echte historische Workflowblockade nach Required-Secret-Gatefehler, ohne PR](https://raw.githubusercontent.com/Alexander-Benesch/S.A.M.U.E.L./34d9c71e26f39bf682140915cfefaacb13493e57/docs/images/product-captures/gate-block-overview-2026-10-05.png)
+> ![Echte historische Workflowblockade nach Required-Secret-Gatefehler, ohne PR](https://raw.githubusercontent.com/Alexander-Benesch/S.A.M.U.E.L./f383bccc84a82c9518d07230b6b8b31f010a179c/docs/images/product-captures/gate-block-overview-2026-10-05.png)
 >
 > *Negatives Issue #1: Workflow `blocked`, Gates `failed`, PR `blocked`. Healing ist `not_attempted` mit `gate_11_not_failed`. Das damalige `quality: pending` ist eine datierte UI-Projektion, kein neu ausgeführter oder bestandener Qualitycheck.*
 
-> ![Historische Gateergebnisse mit fehlgeschlagenem Required diff_secret_scan und anderen bestandenen Kriterien](https://raw.githubusercontent.com/Alexander-Benesch/S.A.M.U.E.L./34d9c71e26f39bf682140915cfefaacb13493e57/docs/images/product-captures/gate-block-results-2026-10-05.png)
+> ![Historische Gateergebnisse mit fehlgeschlagenem Required diff_secret_scan und anderen bestandenen Kriterien](https://raw.githubusercontent.com/Alexander-Benesch/S.A.M.U.E.L./f383bccc84a82c9518d07230b6b8b31f010a179c/docs/images/product-captures/gate-block-results-2026-10-05.png)
 >
 > *`diff_secret_scan`, Authority `required`, Phase `post_candidate`, tatsächlich FAIL. Der sichtbare Grund `assigned-secret@8` ist Regelname/Dateizeile und enthält keinen Secretwert. Drei bestandene Acceptance-Kriterien und ein passiver Score überstimmen dieses Gate nicht. Es entstand kein PR.*
 
@@ -2051,7 +2081,7 @@ Die tatsächlich erwartete Schranke dieses eigenen Negativfalls ist belegt.
 Das ist kein vollständiger Golden-/D0-PASS und keine heutige Gesamtbewertung
 der Securitykontrollen. Die aktuelle Problemanzeige und der bestehende terminale
 SCM-Kommentar unterscheiden den Secret-Gatebefund von nicht zulässigem Healing
-und nennen passende nächste Schritte (#890; [Problemdiagnosen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/README_technical.md#problemdiagnosen)).
+und nennen passende nächste Schritte (#890; [Problemdiagnosen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/README_technical.md#problemdiagnosen)).
 Die Bilder bleiben historische Evidence; eine native Prüfung der neuen
 Meldungen erfolgt erst in der gemeinsamen Abnahme #962/#994.
 
@@ -2087,7 +2117,7 @@ zusätzlich `RUN_PROVIDER_PROBES`. Sie prüfen den gespeicherten Entwurf und sin
 optional; `provider.validate` ist keine Modellantwort. Fehlgeschlagene Tests
 können nur bewusst bestätigt übergangen werden. Benchmarkhinweise blockieren
 nie. Änderungen von Promptinhalten, Secrets, Flags und anderen Setupbereichen
-bleiben außerhalb dieses LLM-Modus. [Details und Recovery](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/INSTALL.md#43-dashboard-rekonfiguration-und-produktions-freeze).
+bleiben außerhalb dieses LLM-Modus. [Details und Recovery](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/INSTALL.md#43-dashboard-rekonfiguration-und-produktions-freeze).
 
 ##### Einrichtung: Required Check, Projekt und Testpolicy
 
@@ -2103,15 +2133,15 @@ zuerst einen dedizierten sauberen Standalone-Git-Checkout mit passendem
 Repository/Origin, vollständigem initialem SHA und Runtime-Schreibrechten über
 `samuel-container project` registrieren. Ein Pfad auf einem anderen Rechner
 wird dadurch nicht erreichbar. Den Produktcheckout nicht als Agentenbestand
-verwenden. [Projektregistrierung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/INSTALL.md#91-oci-erstinstallation-auf-einem-leeren-docker-host-970).
+verwenden. [Projektregistrierung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/INSTALL.md#91-oci-erstinstallation-auf-einem-leeren-docker-host-970).
 
 Die vorhandene Testpolicy steht in `config/eval.json`: explizites `test_cmd`
 mit `{test}` hat Vorrang, sonst gelten unterstützte Projektmarker. Missing
 oder Invalid blockiert den Doctor-Runnercheck. Der Workflow installiert keine
 Projektabhängigkeiten. Die benötigte Python/Pytest-Toolchain im OCI-Betrieb über
 `samuel-container toolchain` bereitstellen.
-[Setup/Testpolicy](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/INSTALL.md#4-konfiguration-via-wizard--samuel-setup),
-[OCI-Projekt und Toolchain](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/INSTALL.md#91-oci-erstinstallation-auf-einem-leeren-docker-host-970).
+[Setup/Testpolicy](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/INSTALL.md#4-konfiguration-via-wizard--samuel-setup),
+[OCI-Projekt und Toolchain](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/INSTALL.md#91-oci-erstinstallation-auf-einem-leeren-docker-host-970).
 Diese Hinweise verwenden dieselben Resolver und Registrierungsmechanismen.
 Doctor-PASS ist ein Runnercheck, kein bestandener Candidate-Test oder Human-
 Gate-11-PASS. Ein Toolchaineditor wird nicht angeboten.
@@ -2130,14 +2160,14 @@ Gate-11-PASS. Ein Toolchaineditor wird nicht angeboten.
 Die Checkbox führt keinen Consumer aus und baut/publiziert kein Wiki.
 `samuel-documentation` liest diese Dashboardwahl derzeit nicht. Contract,
 Manifest, Request/Result und advisory Grenze:
-[Extensionvertrag](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/EXTENSION_CONTRACT.md#dashboard-documentation-extension-und-wiki).
+[Extensionvertrag](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/EXTENSION_CONTRACT.md#dashboard-documentation-extension-und-wiki).
 
 ##### Feature Flags, Labels und DLQ
 
 Featureflags zeigen Name, Beschreibung und gespeicherten Wert aus
 `config/features.json`. Umschalten sendet `name`/`enabled` an den vorhandenen
 Flagendpoint; bei Fehler setzt die UI zurück, Produktion sperrt die Schalter.
-Der [Runtimekatalog](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/RUNTIME_REFERENCE.md) listet sämtliche ausgelieferten
+Der [Runtimekatalog](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/RUNTIME_REFERENCE.md) listet sämtliche ausgelieferten
 Flags. Ein Flag erzeugt keinen fehlenden Adapter, Qualification oder Authority;
 Wirkung hängt vom Consumer/Start-/Reloadpfad ab.
 
@@ -2208,7 +2238,7 @@ abgelehnt; leere Werte entfernen Overrides und fallen auf Defaults zurück.
 
 Keys gehören in den externen Secretpfad, nicht Task-JSON. Benchmarks, Konto,
 Call und Qualification unterscheiden. Präzedenz und Defaults:
-[LLM-Stack](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/README_technical.md#8-llm-stack).
+[LLM-Stack](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/README_technical.md#8-llm-stack).
 
 ##### Freie Modelleingabe und optionale Vorschläge
 
@@ -2251,14 +2281,14 @@ Schedulefelder: `active`, `from`, `to`, `provider`, `model`. Zeiten sind
 `HH:MM`, auch über Mitternacht. Aktiv benötigt gültigen Provider und nicht
 leeres Modell; `active=false` entfernt den gespeicherten Scheduleoverride.
 Der Editor hat keine separate Schedule-URL; Modellabfrage benutzt die
-Taskeditor-URL. [Runtime-Zeitzone/Präzedenz](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/README_technical.md#12-routing-schedules-und-budgets).
+Taskeditor-URL. [Runtime-Zeitzone/Präzedenz](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/README_technical.md#12-routing-schedules-und-budgets).
 Auch das Schedulemodell ist frei eingebbar; eine neue Liste ersetzt den
 gespeicherten oder gerade eingegebenen Wert nicht.
 Schedule ist kein Cronjob und startet keine Issues.
 
 View liest den aufgelösten Prompt, Edit schreibt einen Markdownoverride unter
 dem Configverzeichnis, Delete gibt die niedrigere Quellstufe frei. Paketprompts
-bleiben erhalten. [Scopes/Auflösung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/agents/AGENT_PROMPTS_AND_INSTRUCTIONS.md).
+bleiben erhalten. [Scopes/Auflösung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/agents/AGENT_PROMPTS_AND_INSTRUCTIONS.md).
 Writes benötigen Setup + `WRITE_CONFIGURATION`; kein laufender Adapterneuaufbau.
 Die integrierte FD-Härtung öffnet Komponenten unterhalb der expliziten
 Configwurzel descriptorrelativ ohne Symlinkfolgen. Nur reguläre UTF-8-Dateien
@@ -2280,7 +2310,7 @@ Passwort-Reauth. Mehrere unabhängige Rollen sind möglich, SCM-Labels ersetzen
 sie nicht. Sessions einzeln oder mit `REVOKE ALL SESSIONS` widerrufen.
 Automation-Tokens: Name, explizite Permissions, begrenzte Lebensdauer; Rohwert
 nur bei Anlage, Listen nur Metadaten. Argon2-/Session-/Tokenhashes, Rollen und
-Widerrufe liegen in den [Identitytabellen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/STATE_STORE.md#tabellen-und-funktion).
+Widerrufe liegen in den [Identitytabellen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/STATE_STORE.md#tabellen-und-funktion).
 Restore kann `recovery_pending` setzen; Recovery verwendet `samuel identity`,
 kein neuer OAuth-/SSO-/IAM-Pfad.
 
@@ -2294,7 +2324,7 @@ Netzkontakt auslösen. `configured` heißt vorhanden, nicht garantiert gültig.
 Transferwarnungen erscheinen bei vorhandenen Privacyhinweisen zu konfigurierten
 Providerstandorten. Sie sind technische Information, keine abgeschlossene
 DPA-/Transferprüfung. Tatsächliche Deployment-/Datenverhältnisse gehören zur
-[Datenschutzvorlage](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/DSGVO_VVT.md).
+[Datenschutzvorlage](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/DSGVO_VVT.md).
 
 #### Compliance und Attribution bedienen
 
@@ -2312,7 +2342,7 @@ eine Auswahl oder ein Badge ist keine Rechtsprüfung oder Zertifizierung.
 
 Die Änderung benötigt `WRITE_CONFIGURATION` und einen expliziten Setup-Prozess.
 Configstatus, gespeicherte Werte und wirksame Consumer nach dem regulären
-Recreate prüfen. Die [API-Referenz](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/README_technical.md#18-api-endpoints)
+Recreate prüfen. Die [API-Referenz](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/README_technical.md#18-api-endpoints)
 benennt Requests, Permission und Antworten.
 
 
@@ -2323,8 +2353,8 @@ Issue-Schließung, Qualification oder Human-Mergeauthority. Probes/SCMoperatione
 haben eigene Permissions. Die begrenzten Fixes #999/#1000 sind in Main
 integriert; reale Host-, Release- und weitergehende Qualificationclaims bleiben
 an ihre eigenen Nachweise gebunden. Maßgeblich bleiben
-[heutige Issuereste](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/status/ISSUE_IMPLEMENTATION_MATRIX.md) und das
-[Qualification-Runbook](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/runbooks/TEST_AND_QUALIFICATION_RUNBOOK.md).
+[heutige Issuereste](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/status/ISSUE_IMPLEMENTATION_MATRIX.md) und das
+[Qualification-Runbook](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/runbooks/TEST_AND_QUALIFICATION_RUNBOOK.md).
 
 #### Technische Quellen
 
@@ -2349,13 +2379,13 @@ Die Bilder zeigen ihren datierten Stand, nicht automatisch den aktuellen Main.
 Der sichtbare Setup gehört zu einem konkreten lokalen Testprojekt; dessen
 private Repositoryzuordnung bleibt im Originalnachweis.
 Die Workflowdetails zeigen dessen historischen Issue-#1-Block vom **09.10.2026**.
-Das separate [Gitea-Beispiel](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/technische%20Beschreibungen/README.md#reale-scm-aufnahmen-des-%C3%A4nderungsablaufs)
+Das separate [Gitea-Beispiel](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/technische%20Beschreibungen/README.md#reale-scm-aufnahmen-des-%C3%A4nderungsablaufs)
 betrifft ein anderes Repository und eine andere Produktrevision. Diese Quellen
 werden nicht zu einem gemeinsamen erfolgreichen Lauf zusammengesetzt.
 
 ##### Status, LLM und Beobachtung in den Aufnahmen
 
-> ![Reale a29-Statusübersicht mit technischen OK-Anzeigen und fehlender Qualitätsbeobachtung](https://raw.githubusercontent.com/Alexander-Benesch/S.A.M.U.E.L./34d9c71e26f39bf682140915cfefaacb13493e57/docs/images/product-captures/dashboard-status-a29.png)
+> ![Reale a29-Statusübersicht mit technischen OK-Anzeigen und fehlender Qualitätsbeobachtung](https://raw.githubusercontent.com/Alexander-Benesch/S.A.M.U.E.L./f383bccc84a82c9518d07230b6b8b31f010a179c/docs/images/product-captures/dashboard-status-a29.png)
 >
 > *Statusübersicht der historischen a29-Installation. Technische Anzeigen und Qualitätsbeobachtung haben unterschiedliche Quellen.*
 
@@ -2368,20 +2398,20 @@ ist keine widersprüchliche Messung derselben Zeit-/Herkunftsgrenze.
 
 | Aufnahme | Sichtbare Aussage / Fachkapitel |
 |---|---|
-| [LLM-Runtime idle, null Calls/Tokens/Kosten; konfigurierte Auswahl ist kein Call.](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/images/product-captures/llm-runtime-idle-a29.png) | [LLM Default und wirksame Route](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/DASHBOARD.md#llm-default--fallback): keine Calls dieser Runtime. |
-| [Konfigurierte Taskrouten und Benchmarkhinweise; kein Schedule konfiguriert.](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/images/product-captures/llm-task-routes-a29.png) | [Taskkonfiguration](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/DASHBOARD.md#llm-task-configuration): Taskoverrides, Tokenlimits, keine konfigurierte Nachtzeit; `evaluation` ohne produktiven LLM-Consumer. |
-| [Modell-/Benchmarkcache; Aktualität ist keine Kontoverfügbarkeit.](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/images/product-captures/llm-model-cache-a29.png) | [Katalog und Benchmark](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/DASHBOARD.md#llm-task-configuration): Cache frisch; keine Liveverfügbarkeit oder Taskqualification. |
-| [Unattribuierter historischer Planningcall ohne gebundenen Score.](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/images/product-captures/llm-quality-unattributed-a29.png) | [LLM Quality](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/DASHBOARD.md#alle-dashboardbereiche): Serien-Calls 0, unattribuiert 1, kein Score. |
-| [Leere Token-/Calltabellen; doppelte Quality-Matrix weggelassen.](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/images/product-captures/llm-empty-metering-a29.png) | [LLM & Kosten](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/DASHBOARD.md#alle-dashboardbereiche): leere Token-/Calltabellen. |
-| [HealthCheck-/ResumePending-Zähler; keine nachgewiesene Resumeausführung.](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/images/product-captures/runtime-event-counts-a29.png) | [Status](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/DASHBOARD.md#alle-dashboardbereiche): Zähler, keine nachgewiesene Wiederaufnahme. |
-| [Leere Score- und Anomalietabellen.](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/images/product-captures/runtime-empty-observations-a29.png) | [Status](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/DASHBOARD.md#alle-dashboardbereiche): leere Score-/Anomalietabellen im Ausschnitt. |
-| [Leere SCM-Activity; keine native Zustellung nachgewiesen.](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/images/product-captures/scm-activity-empty-a29.png) | [Activity](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/DASHBOARD.md#alle-dashboardbereiche): leere Webhookbeobachtung beweist weder fehlende Konfiguration noch funktionierende Zustellung. |
-| [Keine passenden aktiven Probleme; Filter-/Zeitfenstergrenze bleibt sichtbar.](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/images/product-captures/problems-empty-a29.png) | [Probleme](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/DASHBOARD.md#alle-dashboardbereiche): keine passenden aktiven Probleme bei den sichtbaren Filtern. |
-| [HealthCheck-Log mit aufgeklappten korrelierten Metadaten; begrenzter UI-Ausschnitt.](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/images/product-captures/audit-log-details-a29.png) | [Logs](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/DASHBOARD.md#alle-dashboardbereiche): aufgeklappte HealthCheck-Metadaten; begrenzte Auditprojektion. |
-| [Technische Einzelchecks OK; keine Golden-Qualification.](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/images/product-captures/health-checks-a29.png) | [Self-Check](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/DASHBOARD.md#alle-dashboardbereiche): technische Einzelprüfungen, kein Golden-PASS. |
-| [Pixelgleich zusammengesetzte Self-Check-Tabelle mit LLM-Detailfortsetzung.](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/images/product-captures/self-check-details-a29.png) | [Self-Check](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/DASHBOARD.md#alle-dashboardbereiche): zusammengesetzte Tabelle; `configured_unverified`, `reachability: not_checked` und separat `live_probe=performed` bleiben unterscheidbar. |
+| [LLM-Runtime idle, null Calls/Tokens/Kosten; konfigurierte Auswahl ist kein Call.](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/images/product-captures/llm-runtime-idle-a29.png) | [LLM Default und wirksame Route](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/DASHBOARD.md#llm-default--fallback): keine Calls dieser Runtime. |
+| [Konfigurierte Taskrouten und Benchmarkhinweise; kein Schedule konfiguriert.](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/images/product-captures/llm-task-routes-a29.png) | [Taskkonfiguration](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/DASHBOARD.md#llm-task-configuration): Taskoverrides, Tokenlimits, keine konfigurierte Nachtzeit; `evaluation` ohne produktiven LLM-Consumer. |
+| [Modell-/Benchmarkcache; Aktualität ist keine Kontoverfügbarkeit.](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/images/product-captures/llm-model-cache-a29.png) | [Katalog und Benchmark](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/DASHBOARD.md#llm-task-configuration): Cache frisch; keine Liveverfügbarkeit oder Taskqualification. |
+| [Unattribuierter historischer Planningcall ohne gebundenen Score.](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/images/product-captures/llm-quality-unattributed-a29.png) | [LLM Quality](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/DASHBOARD.md#alle-dashboardbereiche): Serien-Calls 0, unattribuiert 1, kein Score. |
+| [Leere Token-/Calltabellen; doppelte Quality-Matrix weggelassen.](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/images/product-captures/llm-empty-metering-a29.png) | [LLM & Kosten](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/DASHBOARD.md#alle-dashboardbereiche): leere Token-/Calltabellen. |
+| [HealthCheck-/ResumePending-Zähler; keine nachgewiesene Resumeausführung.](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/images/product-captures/runtime-event-counts-a29.png) | [Status](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/DASHBOARD.md#alle-dashboardbereiche): Zähler, keine nachgewiesene Wiederaufnahme. |
+| [Leere Score- und Anomalietabellen.](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/images/product-captures/runtime-empty-observations-a29.png) | [Status](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/DASHBOARD.md#alle-dashboardbereiche): leere Score-/Anomalietabellen im Ausschnitt. |
+| [Leere SCM-Activity; keine native Zustellung nachgewiesen.](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/images/product-captures/scm-activity-empty-a29.png) | [Activity](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/DASHBOARD.md#alle-dashboardbereiche): leere Webhookbeobachtung beweist weder fehlende Konfiguration noch funktionierende Zustellung. |
+| [Keine passenden aktiven Probleme; Filter-/Zeitfenstergrenze bleibt sichtbar.](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/images/product-captures/problems-empty-a29.png) | [Probleme](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/DASHBOARD.md#alle-dashboardbereiche): keine passenden aktiven Probleme bei den sichtbaren Filtern. |
+| [HealthCheck-Log mit aufgeklappten korrelierten Metadaten; begrenzter UI-Ausschnitt.](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/images/product-captures/audit-log-details-a29.png) | [Logs](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/DASHBOARD.md#alle-dashboardbereiche): aufgeklappte HealthCheck-Metadaten; begrenzte Auditprojektion. |
+| [Technische Einzelchecks OK; keine Golden-Qualification.](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/images/product-captures/health-checks-a29.png) | [Self-Check](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/DASHBOARD.md#alle-dashboardbereiche): technische Einzelprüfungen, kein Golden-PASS. |
+| [Pixelgleich zusammengesetzte Self-Check-Tabelle mit LLM-Detailfortsetzung.](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/images/product-captures/self-check-details-a29.png) | [Self-Check](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/DASHBOARD.md#alle-dashboardbereiche): zusammengesetzte Tabelle; `configured_unverified`, `reachability: not_checked` und separat `live_probe=performed` bleiben unterscheidbar. |
 
-> ![Realer Self-Check: technische Gesundheit OK, Readiness ready, Qualification not_checked](https://raw.githubusercontent.com/Alexander-Benesch/S.A.M.U.E.L./34d9c71e26f39bf682140915cfefaacb13493e57/docs/images/product-captures/self-check-summary-a29.png)
+> ![Realer Self-Check: technische Gesundheit OK, Readiness ready, Qualification not_checked](https://raw.githubusercontent.com/Alexander-Benesch/S.A.M.U.E.L./f383bccc84a82c9518d07230b6b8b31f010a179c/docs/images/product-captures/self-check-summary-a29.png)
 >
 > *Self-Check derselben a29-Installation: Readiness und Qualification bleiben getrennt.*
 
@@ -2389,7 +2419,7 @@ ist keine widersprüchliche Messung derselben Zeit-/Herkunftsgrenze.
 Qualification. Die detaillierte Probeantwort ist ebenfalls keine erfolgreiche
 Planning-/Implementation-/Reviewausführung oder vollständige Isolation.
 
-> ![Realer Issue-#1-Block: Plan und LLM failed, Gesamtstatus blocked, spätere Stages pending](https://raw.githubusercontent.com/Alexander-Benesch/S.A.M.U.E.L./34d9c71e26f39bf682140915cfefaacb13493e57/docs/images/product-captures/workflow-plan-blocked-a29.png)
+> ![Realer Issue-#1-Block: Plan und LLM failed, Gesamtstatus blocked, spätere Stages pending](https://raw.githubusercontent.com/Alexander-Benesch/S.A.M.U.E.L./f383bccc84a82c9518d07230b6b8b31f010a179c/docs/images/product-captures/workflow-plan-blocked-a29.png)
 >
 > *Historischer Planblock: Stagefehler und Gesamtzustand desselben Issues sind gleichzeitig sichtbar.*
 
@@ -2401,12 +2431,12 @@ Gate-, Test- und Acceptanceergebnisse fehlen.
 
 | Aufnahme | Sichtbare Aussage / Fachkapitel |
 |---|---|
-| [Historischer Planningcall, keine Tests/Acceptance; Run endet blocked am 09.10.2026.](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/images/product-captures/workflow-blocked-evidence-a29.png) | Ein historischer Planningcall, 9.235 Tokens und 0.0034 EUR; keine Tests/Acceptance; Run am 09.10.2026 beendet. |
-| [Auditfortsetzung: DiagnosticRaised, Budgetsettlement, Kontext und IssueReady.](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/images/product-captures/workflow-blocked-audit-a29.png) | Weitere Zeilen desselben Ausschnittbestands: Diagnose, Callabschluss, Budget, Kontext und IssueReady. Nicht nahtlos mit dem vorherigen Bild verbunden. |
+| [Historischer Planningcall, keine Tests/Acceptance; Run endet blocked am 09.10.2026.](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/images/product-captures/workflow-blocked-evidence-a29.png) | Ein historischer Planningcall, 9.235 Tokens und 0.0034 EUR; keine Tests/Acceptance; Run am 09.10.2026 beendet. |
+| [Auditfortsetzung: DiagnosticRaised, Budgetsettlement, Kontext und IssueReady.](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/images/product-captures/workflow-blocked-audit-a29.png) | Weitere Zeilen desselben Ausschnittbestands: Diagnose, Callabschluss, Budget, Kontext und IssueReady. Nicht nahtlos mit dem vorherigen Bild verbunden. |
 
 ##### Einrichtung und Settings in den Aufnahmen
 
-> ![Reale Operator-Konfiguration im eingefrorenen Produktionsmodus](https://raw.githubusercontent.com/Alexander-Benesch/S.A.M.U.E.L./34d9c71e26f39bf682140915cfefaacb13493e57/docs/images/product-captures/settings-production-freeze-a29.png)
+> ![Reale Operator-Konfiguration im eingefrorenen Produktionsmodus](https://raw.githubusercontent.com/Alexander-Benesch/S.A.M.U.E.L./f383bccc84a82c9518d07230b6b8b31f010a179c/docs/images/product-captures/settings-production-freeze-a29.png)
 >
 > *Eingefrorene Operator-Konfiguration. Die Aufnahme zeigt den gespeicherten und wirksamen Stand, keine Schreibaktion.*
 
@@ -2418,23 +2448,23 @@ Setupmodus, erfolgreicher Speicherung und anschließendem Recreate fehlen. Diese
 
 | Aufnahme | Sichtbare Aussage / Fachkapitel |
 |---|---|
-| [Vorhandene Konfiguration, Production-Freeze und passiver Projektzugriff.](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/images/product-captures/setup-readonly-project-summary-a29.png) | [Einrichtung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/DASHBOARD.md#einrichtung-required-check-projekt-und-testpolicy): vorhandene Konfiguration, Required Check und passiver Projektzugriff. |
-| [SCM-/Projektfelder; interne Serveradresse geschwärzt.](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/images/product-captures/setup-project-fields-a29.png) | [Einrichtung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/DASHBOARD.md#einrichtung-required-check-projekt-und-testpolicy): SCM/Zielprojekt/Identitäten; interne Serveradresse und private Repositoryzuordnung geschwärzt. |
-| [Provider-/Modell-/URL-Eingabe; API-Key ist nur Platzhalter.](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/images/product-captures/setup-llm-fields-a29.png) | [LLM Default](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/DASHBOARD.md#llm-default--fallback): DeepSeek, freies Modellfeld und lokale URL; keine Providerprobe belegt. |
-| [Speicherbereich und expliziter unbestätigter Save; keine Speicherung ausgeführt.](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/images/product-captures/setup-save-fields-a29.png) | [Einrichtung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/DASHBOARD.md#einrichtung-required-check-projekt-und-testpolicy): Geheimnisplatzhalter und ausdrücklicher unbestätigter Save; kein Save ausgeführt. |
-| [Documentation Extension disabled; Auswahl publiziert kein Wiki.](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/images/product-captures/settings-documentation-extension-a29.png) | [Documentation Extension](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/DASHBOARD.md#documentation-extension): gespeichert/wirksam disabled; Auswahl ist kein Wiki-Publish. |
-| [Featureflags; Auto-Merge und Expected-Head-Qualification ausgeschaltet.](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/images/product-captures/settings-feature-flags-a29.png) | [Feature Flags](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/DASHBOARD.md#feature-flags-labels-und-dlq): Auto-Merge und Expected-Head-Qualification off; eingeschalteter Flag belegt keinen fehlenden Consumer. |
-| [Labelsynchronisierung als reale SCM-Aktion; nicht ausgeführt.](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/images/product-captures/settings-label-sync-a29.png) | [Labels](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/DASHBOARD.md#feature-flags-labels-und-dlq): native Synchronisierung hat SCM-Wirkung; Button wurde für die Dokumentation nicht betätigt. |
-| [Leere Dead-Letter-Queue; Replay ist kein rein lesender Refresh.](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/images/product-captures/settings-dlq-empty-a29.png) | [DLQ](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/DASHBOARD.md#feature-flags-labels-und-dlq): leer; Replay kann Subscriberwirkungen auslösen. |
-| [Default/Fallback-Editor; sichtbarer Button beweist keine Schreibfreigabe.](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/images/product-captures/settings-default-fallback-a29.png) | [Default/Fallback](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/DASHBOARD.md#llm-default--fallback): Default deepseek; `openrouter, ollama` im Feld ist kein nachgewiesener ausgeführter Fallback. |
-| [Task-/Promptzuordnung mit Paketscope; evaluation ist kein produktiver LLM-Consumer.](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/images/product-captures/settings-task-prompts-a29.png) | [Tasks](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/DASHBOARD.md#llm-task-configuration) und [Prompts](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/DASHBOARD.md#schedule-und-systemprompt): package-Scope; `evaluation` in der Anzeige belegt keinen produktiven LLM-Aufruf. |
-| [Legacy-API-Key-Modus; kein local-identity-Cutover nachgewiesen.](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/images/product-captures/settings-legacy-identity-a29.png) | [Identitäten](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/DASHBOARD.md#identit%C3%A4ten-und-sitzungen): Legacy-API-Key-Modus, keine lokale Benutzer-/Sessionverwaltung im Bild. |
-| [Providercredential-Präsenz und URL-only; keine Schlüsselwerte.](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/images/product-captures/provider-key-presence-a29.png) | [API Keys](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/DASHBOARD.md#api-keys-und-transfer-warnungen): configured, missing und url_only; nur Variablennamen/URLs, keine Secretwerte. |
-| [Transferwarnungen; Kontoguthaben aus dem oberen Bildteil ausgeschlossen.](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/images/product-captures/provider-transfer-warnings-a29.png) | [Transferwarnungen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/DASHBOARD.md#api-keys-und-transfer-warnungen): technische Providerhinweise; Kontoguthaben aus dem Original bewusst nicht übernommen. |
+| [Vorhandene Konfiguration, Production-Freeze und passiver Projektzugriff.](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/images/product-captures/setup-readonly-project-summary-a29.png) | [Einrichtung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/DASHBOARD.md#einrichtung-required-check-projekt-und-testpolicy): vorhandene Konfiguration, Required Check und passiver Projektzugriff. |
+| [SCM-/Projektfelder; interne Serveradresse geschwärzt.](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/images/product-captures/setup-project-fields-a29.png) | [Einrichtung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/DASHBOARD.md#einrichtung-required-check-projekt-und-testpolicy): SCM/Zielprojekt/Identitäten; interne Serveradresse und private Repositoryzuordnung geschwärzt. |
+| [Provider-/Modell-/URL-Eingabe; API-Key ist nur Platzhalter.](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/images/product-captures/setup-llm-fields-a29.png) | [LLM Default](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/DASHBOARD.md#llm-default--fallback): DeepSeek, freies Modellfeld und lokale URL; keine Providerprobe belegt. |
+| [Speicherbereich und expliziter unbestätigter Save; keine Speicherung ausgeführt.](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/images/product-captures/setup-save-fields-a29.png) | [Einrichtung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/DASHBOARD.md#einrichtung-required-check-projekt-und-testpolicy): Geheimnisplatzhalter und ausdrücklicher unbestätigter Save; kein Save ausgeführt. |
+| [Documentation Extension disabled; Auswahl publiziert kein Wiki.](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/images/product-captures/settings-documentation-extension-a29.png) | [Documentation Extension](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/DASHBOARD.md#documentation-extension): gespeichert/wirksam disabled; Auswahl ist kein Wiki-Publish. |
+| [Featureflags; Auto-Merge und Expected-Head-Qualification ausgeschaltet.](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/images/product-captures/settings-feature-flags-a29.png) | [Feature Flags](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/DASHBOARD.md#feature-flags-labels-und-dlq): Auto-Merge und Expected-Head-Qualification off; eingeschalteter Flag belegt keinen fehlenden Consumer. |
+| [Labelsynchronisierung als reale SCM-Aktion; nicht ausgeführt.](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/images/product-captures/settings-label-sync-a29.png) | [Labels](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/DASHBOARD.md#feature-flags-labels-und-dlq): native Synchronisierung hat SCM-Wirkung; Button wurde für die Dokumentation nicht betätigt. |
+| [Leere Dead-Letter-Queue; Replay ist kein rein lesender Refresh.](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/images/product-captures/settings-dlq-empty-a29.png) | [DLQ](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/DASHBOARD.md#feature-flags-labels-und-dlq): leer; Replay kann Subscriberwirkungen auslösen. |
+| [Default/Fallback-Editor; sichtbarer Button beweist keine Schreibfreigabe.](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/images/product-captures/settings-default-fallback-a29.png) | [Default/Fallback](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/DASHBOARD.md#llm-default--fallback): Default deepseek; `openrouter, ollama` im Feld ist kein nachgewiesener ausgeführter Fallback. |
+| [Task-/Promptzuordnung mit Paketscope; evaluation ist kein produktiver LLM-Consumer.](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/images/product-captures/settings-task-prompts-a29.png) | [Tasks](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/DASHBOARD.md#llm-task-configuration) und [Prompts](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/DASHBOARD.md#schedule-und-systemprompt): package-Scope; `evaluation` in der Anzeige belegt keinen produktiven LLM-Aufruf. |
+| [Legacy-API-Key-Modus; kein local-identity-Cutover nachgewiesen.](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/images/product-captures/settings-legacy-identity-a29.png) | [Identitäten](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/DASHBOARD.md#identit%C3%A4ten-und-sitzungen): Legacy-API-Key-Modus, keine lokale Benutzer-/Sessionverwaltung im Bild. |
+| [Providercredential-Präsenz und URL-only; keine Schlüsselwerte.](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/images/product-captures/provider-key-presence-a29.png) | [API Keys](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/DASHBOARD.md#api-keys-und-transfer-warnungen): configured, missing und url_only; nur Variablennamen/URLs, keine Secretwerte. |
+| [Transferwarnungen; Kontoguthaben aus dem oberen Bildteil ausgeschlossen.](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/images/product-captures/provider-transfer-warnings-a29.png) | [Transferwarnungen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/DASHBOARD.md#api-keys-und-transfer-warnungen): technische Providerhinweise; Kontoguthaben aus dem Original bewusst nicht übernommen. |
 
 ##### Security, Compliance und Retention in den Aufnahmen
 
-> ![Reale Securityansicht mit abgewiesenem Branchschutz-Read und OWASP-Kategoriezählern](https://raw.githubusercontent.com/Alexander-Benesch/S.A.M.U.E.L./34d9c71e26f39bf682140915cfefaacb13493e57/docs/images/product-captures/security-branch-read-denied-a29.png)
+> ![Reale Securityansicht mit abgewiesenem Branchschutz-Read und OWASP-Kategoriezählern](https://raw.githubusercontent.com/Alexander-Benesch/S.A.M.U.E.L./f383bccc84a82c9518d07230b6b8b31f010a179c/docs/images/product-captures/security-branch-read-denied-a29.png)
 >
 > *Securityausschnitt mit eingeschränktem Branchschutz-Read und beobachteten Ereigniskategorien.*
 
@@ -2452,12 +2482,12 @@ bleibt als Original erhalten.
 
 | Aufnahme | Sichtbare Aussage / Fachkapitel |
 |---|---|
-| [Leere Schranken-, OTel- und Integritätsereignistabellen.](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/images/product-captures/security-empty-events-a29.png) | [Security](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/DASHBOARD.md#alle-dashboardbereiche): keine Schranken-/OTel-/Tamperereignisse im sichtbaren Fenster. |
-| [OWASP-Kategorienlegende; beschreibende Zuordnung.](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/images/product-captures/compliance-owasp-legend-a29.png) | [Compliance](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/DASHBOARD.md#compliance-und-attribution-bedienen): beschreibende OWASP-Legende; kein Wirksamkeitsbeweis. |
-| [Datierter AI-Act-UI-Text und Risikowahl; keine rechtliche Abnahme.](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/images/product-captures/compliance-ai-act-ui-a29.png) | [Compliance](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/DASHBOARD.md#compliance-und-attribution-bedienen): historische UI-Formulierungen und Limited-Risk-Auswahl; keine Rechts- oder Zertifizierungsaussage dieser Dokumentation. |
-| [Vier advisory Framework-Mappings.](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/images/product-captures/compliance-framework-mappings-a29.png) | [Framework-Mappings](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/COMPLIANCE_FRAMEWORK_MAPPINGS.md): OWASP, AI Act, GDPR und CRA jeweils advisory. |
-| [Externe LLM-Kennzeichnung und Ausführlichkeit; keine Savewirkung belegt.](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/images/product-captures/compliance-attribution-a29.png) | [Attribution](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/DASHBOARD.md#compliance-und-attribution-bedienen): externe Kennzeichnung an/full; separate Auditspur, keine Save-/Vollconsumerabnahme. |
-| [Not-Aus aktiv, Pending Review 29 und report_only_pending_review; keine Löschung.](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/images/product-captures/retention-report-only-a29.png) | [State/Retention](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/STATE_STORE.md): Not-Aus aktiv, Pending Review 29, report_only_pending_review; keine Löschung nachgewiesen. |
+| [Leere Schranken-, OTel- und Integritätsereignistabellen.](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/images/product-captures/security-empty-events-a29.png) | [Security](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/DASHBOARD.md#alle-dashboardbereiche): keine Schranken-/OTel-/Tamperereignisse im sichtbaren Fenster. |
+| [OWASP-Kategorienlegende; beschreibende Zuordnung.](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/images/product-captures/compliance-owasp-legend-a29.png) | [Compliance](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/DASHBOARD.md#compliance-und-attribution-bedienen): beschreibende OWASP-Legende; kein Wirksamkeitsbeweis. |
+| [Datierter AI-Act-UI-Text und Risikowahl; keine rechtliche Abnahme.](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/images/product-captures/compliance-ai-act-ui-a29.png) | [Compliance](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/DASHBOARD.md#compliance-und-attribution-bedienen): historische UI-Formulierungen und Limited-Risk-Auswahl; keine Rechts- oder Zertifizierungsaussage dieser Dokumentation. |
+| [Vier advisory Framework-Mappings.](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/images/product-captures/compliance-framework-mappings-a29.png) | [Framework-Mappings](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/COMPLIANCE_FRAMEWORK_MAPPINGS.md): OWASP, AI Act, GDPR und CRA jeweils advisory. |
+| [Externe LLM-Kennzeichnung und Ausführlichkeit; keine Savewirkung belegt.](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/images/product-captures/compliance-attribution-a29.png) | [Attribution](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/DASHBOARD.md#compliance-und-attribution-bedienen): externe Kennzeichnung an/full; separate Auditspur, keine Save-/Vollconsumerabnahme. |
+| [Not-Aus aktiv, Pending Review 29 und report_only_pending_review; keine Löschung.](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/images/product-captures/retention-report-only-a29.png) | [State/Retention](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/STATE_STORE.md): Not-Aus aktiv, Pending Review 29, report_only_pending_review; keine Löschung nachgewiesen. |
 
 ##### Fehlende Zustände und gezielte Folgeaufnahmen
 
@@ -2498,7 +2528,7 @@ realen Aufnahme- und Qualificationclaims bleiben.
 Alle **37** PNG-Originale aus dem bereitgestellten Ordner `docs/raw_bilder`
 wurden einzeln gelesen und bleiben am Quellort unverändert. Die **29**
 Dashboardoriginale werden hier zugeordnet, die **8** SCM-Originale in der
-[Pipelinebeschreibung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/technische%20Beschreibungen/README.md#reale-scm-aufnahmen-des-%C3%A4nderungsablaufs).
+[Pipelinebeschreibung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/technische%20Beschreibungen/README.md#reale-scm-aufnahmen-des-%C3%A4nderungsablaufs).
 Veröffentlicht werden verlustfreie PNG-Ausschnitte mit ursprünglichen Pixeln,
 ohne Skalierung, Rekonstruktion oder nachgestellte UI. Explizite Ausnahme:
 opaque Maskierung interner Serveradressen, privater Repositoryzuordnung
@@ -2536,7 +2566,7 @@ Pixelvergleiche gehören zum PR-Prüfnachweis. Bilddateien und diese Aussagen
 sind im bestehenden Document Contract an die maßgeblichen UI-/Statusquellen
 gebunden. Pflegezuständigkeit: `repository-maintainers`; Bildfolgen und
 begründete Nichtänderungen folgen weiterhin der bestehenden
-[Documentation acceptance](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/CONTRIBUTING.md#fachliche-bilder-und-diagramme).
+[Documentation acceptance](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/CONTRIBUTING.md#fachliche-bilder-und-diagramme).
 Native Repository-/Wiki-Anzeige und erfolgreiche Bildnavigation müssen nach
 Human Merge am tatsächlich publizierten Main geprüft werden; die bereitgestellten
 Dashboard-/SCM-Aufnahmen belegen diese spätere Wiki-Abnahme nicht.
@@ -2562,13 +2592,13 @@ Pflegezuständigkeit: repository-maintainers.
 
 | Reale Aufnahme | Sichtbare Aussage und Grenze |
 |---|---|
-| [Settings im eingefrorenen Produktionsmodus](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/images/dashboard-settings-2026-10-10.png) | Operatorbanner und deaktivierte Einstellungen zeigen den Freeze. Gespeicherter Default und effektiver Prozessdefault sind hier beide deepseek; Testmodell-/Providernamen beweisen keinen API-Aufruf. „Adapter erzeugt“ ist kein Nutzungsnachweis. |
-| [Status ohne SCM-, Call- oder Score-Nachweis](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/images/dashboard-status-2026-10-10.png) | SCM ist getrennt, Health zeigt Fehler, LLM-/Callbereiche und Score-History sind leer. Leere Tabellen sind kein PASS; passive Qualitätsbeobachtung schafft keine Freigabeauthority. |
+| [Settings im eingefrorenen Produktionsmodus](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/images/dashboard-settings-2026-10-10.png) | Operatorbanner und deaktivierte Einstellungen zeigen den Freeze. Gespeicherter Default und effektiver Prozessdefault sind hier beide deepseek; Testmodell-/Providernamen beweisen keinen API-Aufruf. „Adapter erzeugt“ ist kein Nutzungsnachweis. |
+| [Status ohne SCM-, Call- oder Score-Nachweis](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/images/dashboard-status-2026-10-10.png) | SCM ist getrennt, Health zeigt Fehler, LLM-/Callbereiche und Score-History sind leer. Leere Tabellen sind kein PASS; passive Qualitätsbeobachtung schafft keine Freigabeauthority. |
 
 Die wesentlichen Aussagen stehen in der Tabelle und in
-[Wirkungs- und Nachweisgrenzen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/DASHBOARD.md#wirkungs--und-nachweisgrenzen) auch ohne Bild.
+[Wirkungs- und Nachweisgrenzen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/DASHBOARD.md#wirkungs--und-nachweisgrenzen) auch ohne Bild.
 Für den fachlichen Änderungsablauf zeigt der
-[technische Überblick](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/TECHNICAL_OVERVIEW.md#visueller-pr%C3%BCfzusammenhang)
+[technische Überblick](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/TECHNICAL_OVERVIEW.md#visueller-pr%C3%BCfzusammenhang)
 ein getrennt gekennzeichnetes Erklärdiagramm. Vollständige native SCM-Aufnahmen
 von Issue, PR, Review und tatsächlichem Human Merge bleiben ein anderer
 Nachweis; diese Dashboardbilder ersetzen sie nicht.
@@ -2577,7 +2607,7 @@ Die Bilddateien, diese Erklärung und maßgebliche UI-/Konfigurationsquellen sin
 im vorhandenen Dokumentvertrag gebunden. Bei relevanten Änderungen werden Bild,
 Text, Binding und Prüfungen im selben PR geprüft; eine begründete Nichtänderung
 benennt Aussage und Quelle nach der
-[Documentation acceptance](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/CONTRIBUTING.md#fachliche-bilder-und-diagramme).
+[Documentation acceptance](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/CONTRIBUTING.md#fachliche-bilder-und-diagramme).
 Eine überprüfte anklickbare Bildquelle ist noch kein Nachweis nativer
 Inlineanzeige im privaten Repository oder Wiki.
 
@@ -2590,16 +2620,16 @@ belegen weder die heutige Rollen-/Production-Schreibsperre noch aktuelle
 Routen, Modelle, Workflowzustände oder einen Golden-/D0-PASS. Insbesondere
 zeigen die alten Settingsbilder editierbare Felder ohne heutigen Betriebsmodus.
 
-- [Frühere Dashboardtour](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/demo/dashboard-tour.gif)
-- [Früherer Workflow-Drilldown](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/demo/workflow-drilldown.png)
-- [Früheres LLM-Routing](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/demo/llm-routing-night.png)
-- [Frühere LLM-Konfiguration](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/demo/settings-llm-config.png)
+- [Frühere Dashboardtour](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/demo/dashboard-tour.gif)
+- [Früherer Workflow-Drilldown](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/demo/workflow-drilldown.png)
+- [Früheres LLM-Routing](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/demo/llm-routing-night.png)
+- [Frühere LLM-Konfiguration](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/demo/settings-llm-config.png)
 
 Aktuelle Bedienung und Aussagegrenzen stehen in
-[Dashboard-/Konfigurationsreferenz](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/README_technical.md) und
-[INSTALL](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/INSTALL.md).
+[Dashboard-/Konfigurationsreferenz](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/README_technical.md) und
+[INSTALL](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/INSTALL.md).
 
-> **Quellengebundener Abschnitt:** [`docs/README_technical.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/README_technical.md#expliziter-wiederanlauf-nach-einem-beendeten-versuch-920) · Runtime-Referenz · `wiki.operations.workflow-recovery`
+> **Quellengebundener Abschnitt:** [`docs/README_technical.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/README_technical.md#expliziter-wiederanlauf-nach-einem-beendeten-versuch-920) · Runtime-Referenz · `wiki.operations.workflow-recovery`
 
 ### Expliziter Wiederanlauf nach einem beendeten Versuch (#920)
 
@@ -2646,7 +2676,7 @@ Die vollständige allgemeine Label-/Diagnosematrix von #956/#890 bleibt eigener
 Umfang; der neue terminale Aufnahmeguard hängt nicht vom Erfolg eines
 Labelwrites ab.
 
-> **Quellengebundener Abschnitt:** [`docs/README_technical.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/README_technical.md#scm-labelstatus-bei-evidence-healing) · Runtime-Referenz · `wiki.operations.bound-label-status`
+> **Quellengebundener Abschnitt:** [`docs/README_technical.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/README_technical.md#scm-labelstatus-bei-evidence-healing) · Runtime-Referenz · `wiki.operations.bound-label-status`
 
 ### SCM-Labelstatus bei Evidence-Healing
 
@@ -2836,210 +2866,210 @@ erhalten (#606).
 
 ### CLAUDE.md — S.A.M.U.E.L.
 
-- **Quelle:** [`.claude/CLAUDE.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/.claude/CLAUDE.md)
+- **Quelle:** [`.claude/CLAUDE.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/.claude/CLAUDE.md)
 - **Klasse:** Betrieb
 - **Pflegemodus:** manuell gepflegt
 - **Rolle:** primäre Quelle dieser Wiki-Projektion; die Wiki-Seite ist nicht autoritativ
 
 **Inhaltsweg:**
 
-- [Projektkontext](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/.claude/CLAUDE.md#projektkontext)
-- [Aktive Referenzen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/.claude/CLAUDE.md#aktive-referenzen)
-- [Arbeitsablauf](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/.claude/CLAUDE.md#arbeitsablauf)
-- [Verbindliche Gates](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/.claude/CLAUDE.md#verbindliche-gates)
-- [Architekturregeln](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/.claude/CLAUDE.md#architekturregeln)
-- [Transparenz](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/.claude/CLAUDE.md#transparenz)
+- [Projektkontext](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/.claude/CLAUDE.md#projektkontext)
+- [Aktive Referenzen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/.claude/CLAUDE.md#aktive-referenzen)
+- [Arbeitsablauf](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/.claude/CLAUDE.md#arbeitsablauf)
+- [Verbindliche Gates](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/.claude/CLAUDE.md#verbindliche-gates)
+- [Architekturregeln](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/.claude/CLAUDE.md#architekturregeln)
+- [Transparenz](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/.claude/CLAUDE.md#transparenz)
 
 ### CI-Runner-Betrieb
 
-- **Quelle:** [`docs/CI_RUNNER_OPERATIONS.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/CI_RUNNER_OPERATIONS.md)
+- **Quelle:** [`docs/CI_RUNNER_OPERATIONS.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/CI_RUNNER_OPERATIONS.md)
 - **Klasse:** Betrieb
 - **Pflegemodus:** manuell gepflegt
 - **Rolle:** primäre Quelle dieser Wiki-Projektion; die Wiki-Seite ist nicht autoritativ
 
 **Inhaltsweg:**
 
-- [Neue Produktsupportmatrix ab a30 (#811)](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/CI_RUNNER_OPERATIONS.md#neue-produktsupportmatrix-ab-a30-811)
-- [Freigegebener Vertrag](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/CI_RUNNER_OPERATIONS.md#freigegebener-vertrag)
-- [Account- und Credentialgrenze](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/CI_RUNNER_OPERATIONS.md#account--und-credentialgrenze)
-- [Wirksame Konfiguration](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/CI_RUNNER_OPERATIONS.md#wirksame-konfiguration)
-- [Python-Job-Image bauen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/CI_RUNNER_OPERATIONS.md#python-job-image-bauen)
-- [Admission, Readiness und geordneter Stop](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/CI_RUNNER_OPERATIONS.md#admission-readiness-und-geordneter-stop)
-- [Endlicher Checkout-Pfad](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/CI_RUNNER_OPERATIONS.md#endlicher-checkout-pfad)
-- [Vorprüfung und kontrollierte Umschaltung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/CI_RUNNER_OPERATIONS.md#vorpr%C3%BCfung-und-kontrollierte-umschaltung)
-- [Negativnachweis ohne Registry](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/CI_RUNNER_OPERATIONS.md#negativnachweis-ohne-registry)
-- [Historischer Duplicate-ARP-Befund (#567)](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/CI_RUNNER_OPERATIONS.md#historischer-duplicate-arp-befund-567)
-- [Update und Rollback](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/CI_RUNNER_OPERATIONS.md#update-und-rollback)
+- [Neue Produktsupportmatrix ab a30 (#811)](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/CI_RUNNER_OPERATIONS.md#neue-produktsupportmatrix-ab-a30-811)
+- [Freigegebener Vertrag](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/CI_RUNNER_OPERATIONS.md#freigegebener-vertrag)
+- [Account- und Credentialgrenze](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/CI_RUNNER_OPERATIONS.md#account--und-credentialgrenze)
+- [Wirksame Konfiguration](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/CI_RUNNER_OPERATIONS.md#wirksame-konfiguration)
+- [Python-Job-Image bauen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/CI_RUNNER_OPERATIONS.md#python-job-image-bauen)
+- [Admission, Readiness und geordneter Stop](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/CI_RUNNER_OPERATIONS.md#admission-readiness-und-geordneter-stop)
+- [Endlicher Checkout-Pfad](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/CI_RUNNER_OPERATIONS.md#endlicher-checkout-pfad)
+- [Vorprüfung und kontrollierte Umschaltung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/CI_RUNNER_OPERATIONS.md#vorpr%C3%BCfung-und-kontrollierte-umschaltung)
+- [Negativnachweis ohne Registry](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/CI_RUNNER_OPERATIONS.md#negativnachweis-ohne-registry)
+- [Historischer Duplicate-ARP-Befund (#567)](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/CI_RUNNER_OPERATIONS.md#historischer-duplicate-arp-befund-567)
+- [Update und Rollback](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/CI_RUNNER_OPERATIONS.md#update-und-rollback)
 
 ### Container-Release-Betrieb
 
-- **Quelle:** [`docs/CONTAINER_RELEASE_OPERATIONS.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/CONTAINER_RELEASE_OPERATIONS.md)
+- **Quelle:** [`docs/CONTAINER_RELEASE_OPERATIONS.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/CONTAINER_RELEASE_OPERATIONS.md)
 - **Klasse:** Betrieb
 - **Pflegemodus:** manuell gepflegt
 - **Rolle:** primäre Quelle dieser Wiki-Projektion; die Wiki-Seite ist nicht autoritativ
 
 **Inhaltsweg:**
 
-- [Aktueller Testrelease v2.0.0a29 — 09.10.2026](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/CONTAINER_RELEASE_OPERATIONS.md#aktueller-testrelease-v200a29--09102026)
-- [#988/#989 und #980: in a29 veröffentlichter Umfang](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/CONTAINER_RELEASE_OPERATIONS.md#988989-und-980-in-a29-ver%C3%B6ffentlichter-umfang)
-- [Historischer Installationsstand v2.0.0a28 — 08.10.2026](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/CONTAINER_RELEASE_OPERATIONS.md#historischer-installationsstand-v200a28--08102026)
-- [Optionales Verifier-Artefakt (#978)](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/CONTAINER_RELEASE_OPERATIONS.md#optionales-verifier-artefakt-978)
-- [Historischer Installationsnachweis v2.0.0a27 — 06.10.2026](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/CONTAINER_RELEASE_OPERATIONS.md#historischer-installationsnachweis-v200a27--06102026)
-- [OCI-Erstinstallation durch den Betreiber (#970)](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/CONTAINER_RELEASE_OPERATIONS.md#oci-erstinstallation-durch-den-betreiber-970)
-- [Revisionsfester Veröffentlichungsnachweis v2.0.0a3](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/CONTAINER_RELEASE_OPERATIONS.md#revisionsfester-ver%C3%B6ffentlichungsnachweis-v200a3)
-- [Nicht freigegebener Publishversuch v2.0.0a5](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/CONTAINER_RELEASE_OPERATIONS.md#nicht-freigegebener-publishversuch-v200a5)
-- [Früherer unterstützter Veröffentlichungsnachweis v2.0.0a7](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/CONTAINER_RELEASE_OPERATIONS.md#fr%C3%BCherer-unterst%C3%BCtzter-ver%C3%B6ffentlichungsnachweis-v200a7)
-- [Veröffentlichter, nicht D0-qualifizierter Stand v2.0.0a8](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/CONTAINER_RELEASE_OPERATIONS.md#ver%C3%B6ffentlichter-nicht-d0-qualifizierter-stand-v200a8)
-- [Durch D0-Findings abgelöster Qualification-Kandidat v2.0.0a9](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/CONTAINER_RELEASE_OPERATIONS.md#durch-d0-findings-abgel%C3%B6ster-qualification-kandidat-v200a9)
-- [Durch den Runner-Prompt abgelöster Qualification-Kandidat v2.0.0a10](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/CONTAINER_RELEASE_OPERATIONS.md#durch-den-runner-prompt-abgel%C3%B6ster-qualification-kandidat-v200a10)
-- [Veröffentlichter, im D0-Golden-Pfad gescheiterter Stand v2.0.0a11](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/CONTAINER_RELEASE_OPERATIONS.md#ver%C3%B6ffentlichter-im-d0-golden-pfad-gescheiterter-stand-v200a11)
-- [Abgelöster, nicht D0-qualifizierter Stand v2.0.0a19](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/CONTAINER_RELEASE_OPERATIONS.md#abgel%C3%B6ster-nicht-d0-qualifizierter-stand-v200a19)
-- [Release-Lineage v2.0.0a20 bis v2.0.0a25](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/CONTAINER_RELEASE_OPERATIONS.md#release-lineage-v200a20-bis-v200a25)
-- [Veröffentlichter Release v2.0.0a26 — 05.10.2026](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/CONTAINER_RELEASE_OPERATIONS.md#ver%C3%B6ffentlichter-release-v200a26--05102026)
-- [Historischer a15-Release- und D0-Teilnachweis (keine Installationsreferenz)](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/CONTAINER_RELEASE_OPERATIONS.md#historischer-a15-release--und-d0-teilnachweis-keine-installationsreferenz)
-- [Produktimage wechseln: heutige Betriebsgrenze](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/CONTAINER_RELEASE_OPERATIONS.md#produktimage-wechseln-heutige-betriebsgrenze)
-- [Gebundener Buildvertrag](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/CONTAINER_RELEASE_OPERATIONS.md#gebundener-buildvertrag)
-- [Abhängigkeiten aktualisieren](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/CONTAINER_RELEASE_OPERATIONS.md#abh%C3%A4ngigkeiten-aktualisieren)
-- [Basisimage aktualisieren](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/CONTAINER_RELEASE_OPERATIONS.md#basisimage-aktualisieren)
-- [Git-Systempaket aktualisieren](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/CONTAINER_RELEASE_OPERATIONS.md#git-systempaket-aktualisieren)
-- [Kandidat bauen und veröffentlichen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/CONTAINER_RELEASE_OPERATIONS.md#kandidat-bauen-und-ver%C3%B6ffentlichen)
-- [Abbruch und Wiederaufnahme](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/CONTAINER_RELEASE_OPERATIONS.md#abbruch-und-wiederaufnahme)
-- [Offizielles OCI-Installationspaket (#970/#971)](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/CONTAINER_RELEASE_OPERATIONS.md#offizielles-oci-installationspaket-970971)
+- [Aktueller Testrelease v2.0.0a29 — 09.10.2026](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/CONTAINER_RELEASE_OPERATIONS.md#aktueller-testrelease-v200a29--09102026)
+- [#988/#989 und #980: in a29 veröffentlichter Umfang](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/CONTAINER_RELEASE_OPERATIONS.md#988989-und-980-in-a29-ver%C3%B6ffentlichter-umfang)
+- [Historischer Installationsstand v2.0.0a28 — 08.10.2026](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/CONTAINER_RELEASE_OPERATIONS.md#historischer-installationsstand-v200a28--08102026)
+- [Optionales Verifier-Artefakt (#978)](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/CONTAINER_RELEASE_OPERATIONS.md#optionales-verifier-artefakt-978)
+- [Historischer Installationsnachweis v2.0.0a27 — 06.10.2026](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/CONTAINER_RELEASE_OPERATIONS.md#historischer-installationsnachweis-v200a27--06102026)
+- [OCI-Erstinstallation durch den Betreiber (#970)](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/CONTAINER_RELEASE_OPERATIONS.md#oci-erstinstallation-durch-den-betreiber-970)
+- [Revisionsfester Veröffentlichungsnachweis v2.0.0a3](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/CONTAINER_RELEASE_OPERATIONS.md#revisionsfester-ver%C3%B6ffentlichungsnachweis-v200a3)
+- [Nicht freigegebener Publishversuch v2.0.0a5](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/CONTAINER_RELEASE_OPERATIONS.md#nicht-freigegebener-publishversuch-v200a5)
+- [Früherer unterstützter Veröffentlichungsnachweis v2.0.0a7](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/CONTAINER_RELEASE_OPERATIONS.md#fr%C3%BCherer-unterst%C3%BCtzter-ver%C3%B6ffentlichungsnachweis-v200a7)
+- [Veröffentlichter, nicht D0-qualifizierter Stand v2.0.0a8](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/CONTAINER_RELEASE_OPERATIONS.md#ver%C3%B6ffentlichter-nicht-d0-qualifizierter-stand-v200a8)
+- [Durch D0-Findings abgelöster Qualification-Kandidat v2.0.0a9](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/CONTAINER_RELEASE_OPERATIONS.md#durch-d0-findings-abgel%C3%B6ster-qualification-kandidat-v200a9)
+- [Durch den Runner-Prompt abgelöster Qualification-Kandidat v2.0.0a10](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/CONTAINER_RELEASE_OPERATIONS.md#durch-den-runner-prompt-abgel%C3%B6ster-qualification-kandidat-v200a10)
+- [Veröffentlichter, im D0-Golden-Pfad gescheiterter Stand v2.0.0a11](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/CONTAINER_RELEASE_OPERATIONS.md#ver%C3%B6ffentlichter-im-d0-golden-pfad-gescheiterter-stand-v200a11)
+- [Abgelöster, nicht D0-qualifizierter Stand v2.0.0a19](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/CONTAINER_RELEASE_OPERATIONS.md#abgel%C3%B6ster-nicht-d0-qualifizierter-stand-v200a19)
+- [Release-Lineage v2.0.0a20 bis v2.0.0a25](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/CONTAINER_RELEASE_OPERATIONS.md#release-lineage-v200a20-bis-v200a25)
+- [Veröffentlichter Release v2.0.0a26 — 05.10.2026](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/CONTAINER_RELEASE_OPERATIONS.md#ver%C3%B6ffentlichter-release-v200a26--05102026)
+- [Historischer a15-Release- und D0-Teilnachweis (keine Installationsreferenz)](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/CONTAINER_RELEASE_OPERATIONS.md#historischer-a15-release--und-d0-teilnachweis-keine-installationsreferenz)
+- [Produktimage wechseln: heutige Betriebsgrenze](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/CONTAINER_RELEASE_OPERATIONS.md#produktimage-wechseln-heutige-betriebsgrenze)
+- [Gebundener Buildvertrag](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/CONTAINER_RELEASE_OPERATIONS.md#gebundener-buildvertrag)
+- [Abhängigkeiten aktualisieren](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/CONTAINER_RELEASE_OPERATIONS.md#abh%C3%A4ngigkeiten-aktualisieren)
+- [Basisimage aktualisieren](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/CONTAINER_RELEASE_OPERATIONS.md#basisimage-aktualisieren)
+- [Git-Systempaket aktualisieren](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/CONTAINER_RELEASE_OPERATIONS.md#git-systempaket-aktualisieren)
+- [Kandidat bauen und veröffentlichen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/CONTAINER_RELEASE_OPERATIONS.md#kandidat-bauen-und-ver%C3%B6ffentlichen)
+- [Abbruch und Wiederaufnahme](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/CONTAINER_RELEASE_OPERATIONS.md#abbruch-und-wiederaufnahme)
+- [Offizielles OCI-Installationspaket (#970/#971)](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/CONTAINER_RELEASE_OPERATIONS.md#offizielles-oci-installationspaket-970971)
 
 ### S.A.M.U.E.L. — Installation & Inbetriebnahme
 
-- **Quelle:** [`docs/INSTALL.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/INSTALL.md)
+- **Quelle:** [`docs/INSTALL.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/INSTALL.md)
 - **Klasse:** Betrieb
 - **Pflegemodus:** manuell gepflegt
 - **Rolle:** primäre Quelle dieser Wiki-Projektion; die Wiki-Seite ist nicht autoritativ
 
 **Inhaltsweg:**
 
-- [Aktueller Testrelease v2.0.0a29 — 09.10.2026](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/INSTALL.md#aktueller-testrelease-v200a29--09102026)
-- [Historischer Installationsstand v2.0.0a28 — 08.10.2026](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/INSTALL.md#historischer-installationsstand-v200a28--08102026)
-- [Historischer Veröffentlichungsnachweis v2.0.0a26 — 05.10.2026](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/INSTALL.md#historischer-ver%C3%B6ffentlichungsnachweis-v200a26--05102026)
-- [0. Überblick](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/INSTALL.md#0-%C3%BCberblick)
-- [1. Voraussetzungen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/INSTALL.md#1-voraussetzungen)
-- [2. Herunterladen & Installieren](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/INSTALL.md#2-herunterladen--installieren)
-- [3. Schnellweg (empfohlen)](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/INSTALL.md#3-schnellweg-empfohlen)
-- [4. Konfiguration via Wizard — samuel setup](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/INSTALL.md#4-konfiguration-via-wizard--samuel-setup)
-- [5. LLM-Provider einrichten](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/INSTALL.md#5-llm-provider-einrichten)
-- [6. Verifikation](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/INSTALL.md#6-verifikation)
-- [7. Gitea-/GitHub-Webhook (empfohlen)](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/INSTALL.md#7-gitea-github-webhook-empfohlen)
-- [8. Verbindlich: nativer Schutz des Release-Branches](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/INSTALL.md#8-verbindlich-nativer-schutz-des-release-branches)
-- [9. Starten](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/INSTALL.md#9-starten)
-- [10. Sicherheit](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/INSTALL.md#10-sicherheit)
-- [11. Den Agenten nutzen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/INSTALL.md#11-den-agenten-nutzen)
-- [12. Update / Troubleshooting / Deinstallation](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/INSTALL.md#12-update--troubleshooting--deinstallation)
-- [13. Referenz: wichtige Umgebungsvariablen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/INSTALL.md#13-referenz-wichtige-umgebungsvariablen)
+- [Aktueller Testrelease v2.0.0a29 — 09.10.2026](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/INSTALL.md#aktueller-testrelease-v200a29--09102026)
+- [Historischer Installationsstand v2.0.0a28 — 08.10.2026](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/INSTALL.md#historischer-installationsstand-v200a28--08102026)
+- [Historischer Veröffentlichungsnachweis v2.0.0a26 — 05.10.2026](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/INSTALL.md#historischer-ver%C3%B6ffentlichungsnachweis-v200a26--05102026)
+- [0. Überblick](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/INSTALL.md#0-%C3%BCberblick)
+- [1. Voraussetzungen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/INSTALL.md#1-voraussetzungen)
+- [2. Herunterladen & Installieren](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/INSTALL.md#2-herunterladen--installieren)
+- [3. Schnellweg (empfohlen)](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/INSTALL.md#3-schnellweg-empfohlen)
+- [4. Konfiguration via Wizard — samuel setup](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/INSTALL.md#4-konfiguration-via-wizard--samuel-setup)
+- [5. LLM-Provider einrichten](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/INSTALL.md#5-llm-provider-einrichten)
+- [6. Verifikation](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/INSTALL.md#6-verifikation)
+- [7. Gitea-/GitHub-Webhook (empfohlen)](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/INSTALL.md#7-gitea-github-webhook-empfohlen)
+- [8. Verbindlich: nativer Schutz des Release-Branches](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/INSTALL.md#8-verbindlich-nativer-schutz-des-release-branches)
+- [9. Starten](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/INSTALL.md#9-starten)
+- [10. Sicherheit](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/INSTALL.md#10-sicherheit)
+- [11. Den Agenten nutzen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/INSTALL.md#11-den-agenten-nutzen)
+- [12. Update / Troubleshooting / Deinstallation](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/INSTALL.md#12-update--troubleshooting--deinstallation)
+- [13. Referenz: wichtige Umgebungsvariablen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/INSTALL.md#13-referenz-wichtige-umgebungsvariablen)
 
 ### Operating Rules
 
-- **Quelle:** [`docs/OPERATING_RULES.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/OPERATING_RULES.md)
+- **Quelle:** [`docs/OPERATING_RULES.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/OPERATING_RULES.md)
 - **Klasse:** Betrieb
 - **Pflegemodus:** manuell gepflegt
 - **Rolle:** primäre Quelle dieser Wiki-Projektion; die Wiki-Seite ist nicht autoritativ
 
 **Inhaltsweg:**
 
-- [1. Ausführungsdisziplin](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/OPERATING_RULES.md#1-ausf%C3%BChrungsdisziplin)
-- [2. Patch-Qualität](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/OPERATING_RULES.md#2-patch-qualit%C3%A4t)
-- [3. Compliance-Mappings](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/OPERATING_RULES.md#3-compliance-mappings)
-- [4. Plan-Pre-Check (Schicht A — #238)](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/OPERATING_RULES.md#4-plan-pre-check-schicht-a--238)
-- [5. Dashboard-Verifikation](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/OPERATING_RULES.md#5-dashboard-verifikation)
-- [6. Manuelle Eingriffe](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/OPERATING_RULES.md#6-manuelle-eingriffe)
-- [7. Finding-Hygiene](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/OPERATING_RULES.md#7-finding-hygiene)
-- [8. Produktgrenze und Integrationsdisziplin](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/OPERATING_RULES.md#8-produktgrenze-und-integrationsdisziplin)
-- [9. Verbindlicher Gitea-Mergepfad](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/OPERATING_RULES.md#9-verbindlicher-gitea-mergepfad)
-- [Querverweise](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/OPERATING_RULES.md#querverweise)
-- [Was diese Rules NICHT regeln](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/OPERATING_RULES.md#was-diese-rules-nicht-regeln)
+- [1. Ausführungsdisziplin](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/OPERATING_RULES.md#1-ausf%C3%BChrungsdisziplin)
+- [2. Patch-Qualität](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/OPERATING_RULES.md#2-patch-qualit%C3%A4t)
+- [3. Compliance-Mappings](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/OPERATING_RULES.md#3-compliance-mappings)
+- [4. Plan-Pre-Check (Schicht A — #238)](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/OPERATING_RULES.md#4-plan-pre-check-schicht-a--238)
+- [5. Dashboard-Verifikation](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/OPERATING_RULES.md#5-dashboard-verifikation)
+- [6. Manuelle Eingriffe](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/OPERATING_RULES.md#6-manuelle-eingriffe)
+- [7. Finding-Hygiene](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/OPERATING_RULES.md#7-finding-hygiene)
+- [8. Produktgrenze und Integrationsdisziplin](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/OPERATING_RULES.md#8-produktgrenze-und-integrationsdisziplin)
+- [9. Verbindlicher Gitea-Mergepfad](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/OPERATING_RULES.md#9-verbindlicher-gitea-mergepfad)
+- [Querverweise](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/OPERATING_RULES.md#querverweise)
+- [Was diese Rules NICHT regeln](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/OPERATING_RULES.md#was-diese-rules-nicht-regeln)
 
 ### Übergabeprompt: S.A.M.U.E.L. stabilisieren, integrierbar halten und real betreiben
 
-- **Quelle:** [`docs/PRODUCT_BOUNDARY_HANDOVER_PROMPT.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/PRODUCT_BOUNDARY_HANDOVER_PROMPT.md)
+- **Quelle:** [`docs/PRODUCT_BOUNDARY_HANDOVER_PROMPT.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/PRODUCT_BOUNDARY_HANDOVER_PROMPT.md)
 - **Klasse:** Betrieb
 - **Pflegemodus:** manuell gepflegt
 - **Rolle:** primäre Quelle dieser Wiki-Projektion; die Wiki-Seite ist nicht autoritativ
 
 **Inhaltsweg:**
 
-- [Pflegehinweis](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/PRODUCT_BOUNDARY_HANDOVER_PROMPT.md#pflegehinweis)
+- [Pflegehinweis](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/PRODUCT_BOUNDARY_HANDOVER_PROMPT.md#pflegehinweis)
 
 ### Versionsrichtlinie
 
-- **Quelle:** [`docs/VERSIONING.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/VERSIONING.md)
+- **Quelle:** [`docs/VERSIONING.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/VERSIONING.md)
 - **Klasse:** Betrieb
 - **Pflegemodus:** manuell gepflegt
 - **Rolle:** primäre Quelle dieser Wiki-Projektion; die Wiki-Seite ist nicht autoritativ
 
 **Inhaltsweg:**
 
-- [Aktueller Testrelease v2.0.0a29 — 09.10.2026](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/VERSIONING.md#aktueller-testrelease-v200a29--09102026)
-- [Historischer Installationsstand v2.0.0a28 — 08.10.2026](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/VERSIONING.md#historischer-installationsstand-v200a28--08102026)
-- [Historischer Installationsnachweis v2.0.0a27 — 06.10.2026](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/VERSIONING.md#historischer-installationsnachweis-v200a27--06102026)
-- [Historischer Veröffentlichungsnachweis v2.0.0a26 — 05.10.2026](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/VERSIONING.md#historischer-ver%C3%B6ffentlichungsnachweis-v200a26--05102026)
-- [Produktversion](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/VERSIONING.md#produktversion)
-- [Heutiger Stand und Produkt-Tags](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/VERSIONING.md#heutiger-stand-und-produkt-tags)
-- [Release ist kein einzelner Boolean](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/VERSIONING.md#release-ist-kein-einzelner-boolean)
-- [Autoritative Versionsableitung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/VERSIONING.md#autoritative-versionsableitung)
-- [Ausführbarer Release-Prozess](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/VERSIONING.md#ausf%C3%BChrbarer-release-prozess)
-- [Unabhängige Versionsdomänen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/VERSIONING.md#unabh%C3%A4ngige-versionsdom%C3%A4nen)
-- [Sichtbarkeit und Build-Identität](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/VERSIONING.md#sichtbarkeit-und-build-identit%C3%A4t)
-- [Support und Python-Kompatibilität](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/VERSIONING.md#support-und-python-kompatibilit%C3%A4t)
-- [Quellen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/VERSIONING.md#quellen)
+- [Aktueller Testrelease v2.0.0a29 — 09.10.2026](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/VERSIONING.md#aktueller-testrelease-v200a29--09102026)
+- [Historischer Installationsstand v2.0.0a28 — 08.10.2026](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/VERSIONING.md#historischer-installationsstand-v200a28--08102026)
+- [Historischer Installationsnachweis v2.0.0a27 — 06.10.2026](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/VERSIONING.md#historischer-installationsnachweis-v200a27--06102026)
+- [Historischer Veröffentlichungsnachweis v2.0.0a26 — 05.10.2026](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/VERSIONING.md#historischer-ver%C3%B6ffentlichungsnachweis-v200a26--05102026)
+- [Produktversion](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/VERSIONING.md#produktversion)
+- [Heutiger Stand und Produkt-Tags](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/VERSIONING.md#heutiger-stand-und-produkt-tags)
+- [Release ist kein einzelner Boolean](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/VERSIONING.md#release-ist-kein-einzelner-boolean)
+- [Autoritative Versionsableitung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/VERSIONING.md#autoritative-versionsableitung)
+- [Ausführbarer Release-Prozess](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/VERSIONING.md#ausf%C3%BChrbarer-release-prozess)
+- [Unabhängige Versionsdomänen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/VERSIONING.md#unabh%C3%A4ngige-versionsdom%C3%A4nen)
+- [Sichtbarkeit und Build-Identität](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/VERSIONING.md#sichtbarkeit-und-build-identit%C3%A4t)
+- [Support und Python-Kompatibilität](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/VERSIONING.md#support-und-python-kompatibilit%C3%A4t)
+- [Quellen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/VERSIONING.md#quellen)
 
 ### Agent Configuration Reference
 
-- **Quelle:** [`docs/agents/AGENT_CONFIGURATION_REFERENCE.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/agents/AGENT_CONFIGURATION_REFERENCE.md)
+- **Quelle:** [`docs/agents/AGENT_CONFIGURATION_REFERENCE.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/agents/AGENT_CONFIGURATION_REFERENCE.md)
 - **Klasse:** Runtime-Referenz
 - **Pflegemodus:** manuell gepflegt
 - **Rolle:** primäre Quelle dieser Wiki-Projektion; die Wiki-Seite ist nicht autoritativ
 
 **Inhaltsweg:**
 
-- [Heutige weitere Defaults und wirksame Grenze](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/agents/AGENT_CONFIGURATION_REFERENCE.md#heutige-weitere-defaults-und-wirksame-grenze)
-- [Provider einrichten und gezielt wechseln](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/agents/AGENT_CONFIGURATION_REFERENCE.md#provider-einrichten-und-gezielt-wechseln)
-- [Configquelle und tatsächlich gewählte Route](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/agents/AGENT_CONFIGURATION_REFERENCE.md#configquelle-und-tats%C3%A4chlich-gew%C3%A4hlte-route)
-- [Timeout, Output und Reasoning](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/agents/AGENT_CONFIGURATION_REFERENCE.md#timeout-output-und-reasoning)
-- [Benchmark, Katalog und Anzeige verstehen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/agents/AGENT_CONFIGURATION_REFERENCE.md#benchmark-katalog-und-anzeige-verstehen)
-- [Passive Diagnose, aktive Probe und Workflowevidence](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/agents/AGENT_CONFIGURATION_REFERENCE.md#passive-diagnose-aktive-probe-und-workflowevidence)
+- [Heutige weitere Defaults und wirksame Grenze](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/agents/AGENT_CONFIGURATION_REFERENCE.md#heutige-weitere-defaults-und-wirksame-grenze)
+- [Provider einrichten und gezielt wechseln](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/agents/AGENT_CONFIGURATION_REFERENCE.md#provider-einrichten-und-gezielt-wechseln)
+- [Configquelle und tatsächlich gewählte Route](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/agents/AGENT_CONFIGURATION_REFERENCE.md#configquelle-und-tats%C3%A4chlich-gew%C3%A4hlte-route)
+- [Timeout, Output und Reasoning](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/agents/AGENT_CONFIGURATION_REFERENCE.md#timeout-output-und-reasoning)
+- [Benchmark, Katalog und Anzeige verstehen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/agents/AGENT_CONFIGURATION_REFERENCE.md#benchmark-katalog-und-anzeige-verstehen)
+- [Passive Diagnose, aktive Probe und Workflowevidence](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/agents/AGENT_CONFIGURATION_REFERENCE.md#passive-diagnose-aktive-probe-und-workflowevidence)
 
 ### Agent Prompts and Instructions
 
-- **Quelle:** [`docs/agents/AGENT_PROMPTS_AND_INSTRUCTIONS.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/agents/AGENT_PROMPTS_AND_INSTRUCTIONS.md)
+- **Quelle:** [`docs/agents/AGENT_PROMPTS_AND_INSTRUCTIONS.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/agents/AGENT_PROMPTS_AND_INSTRUCTIONS.md)
 - **Klasse:** Runtime-Referenz
 - **Pflegemodus:** manuell gepflegt
 - **Rolle:** primäre Quelle dieser Wiki-Projektion; die Wiki-Seite ist nicht autoritativ
 
 **Inhaltsweg:**
 
-- [Promptinventar](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/agents/AGENT_PROMPTS_AND_INSTRUCTIONS.md#promptinventar)
-- [Aufloesung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/agents/AGENT_PROMPTS_AND_INSTRUCTIONS.md#aufloesung)
-- [Dateinamen und sichere Operatoroverrides](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/agents/AGENT_PROMPTS_AND_INSTRUCTIONS.md#dateinamen-und-sichere-operatoroverrides)
-- [Dynamische Runtimeanteile](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/agents/AGENT_PROMPTS_AND_INSTRUCTIONS.md#dynamische-runtimeanteile)
-- [Arbeitsanweisungen im Checkout](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/agents/AGENT_PROMPTS_AND_INSTRUCTIONS.md#arbeitsanweisungen-im-checkout)
-- [Verifizierte Autoritaets- und Retrygrenzen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/agents/AGENT_PROMPTS_AND_INSTRUCTIONS.md#verifizierte-autoritaets--und-retrygrenzen)
-- [Vorhandene Operatorprofile nutzen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/agents/AGENT_PROMPTS_AND_INSTRUCTIONS.md#vorhandene-operatorprofile-nutzen)
+- [Promptinventar](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/agents/AGENT_PROMPTS_AND_INSTRUCTIONS.md#promptinventar)
+- [Aufloesung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/agents/AGENT_PROMPTS_AND_INSTRUCTIONS.md#aufloesung)
+- [Dateinamen und sichere Operatoroverrides](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/agents/AGENT_PROMPTS_AND_INSTRUCTIONS.md#dateinamen-und-sichere-operatoroverrides)
+- [Dynamische Runtimeanteile](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/agents/AGENT_PROMPTS_AND_INSTRUCTIONS.md#dynamische-runtimeanteile)
+- [Arbeitsanweisungen im Checkout](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/agents/AGENT_PROMPTS_AND_INSTRUCTIONS.md#arbeitsanweisungen-im-checkout)
+- [Verifizierte Autoritaets- und Retrygrenzen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/agents/AGENT_PROMPTS_AND_INSTRUCTIONS.md#verifizierte-autoritaets--und-retrygrenzen)
+- [Vorhandene Operatorprofile nutzen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/agents/AGENT_PROMPTS_AND_INSTRUCTIONS.md#vorhandene-operatorprofile-nutzen)
 
 ### Public-Projektion — aktueller Abgleich vom 06.11.2026
 
-- **Quelle:** [`docs/github/GITHUB_SYNC_READINESS.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/github/GITHUB_SYNC_READINESS.md)
+- **Quelle:** [`docs/github/GITHUB_SYNC_READINESS.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/github/GITHUB_SYNC_READINESS.md)
 - **Klasse:** Betrieb
 - **Pflegemodus:** manuell gepflegt
 - **Rolle:** primäre Quelle dieser Wiki-Projektion; die Wiki-Seite ist nicht autoritativ
 
 **Inhaltsweg:**
 
-- [Public-Projektion — aktueller Abgleich vom 06.11.2026](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/github/GITHUB_SYNC_READINESS.md#public-projektion--aktueller-abgleich-vom-06112026)
-- [Aktueller Publikationsstand und Vertrag — 10.10.2026](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/github/GITHUB_SYNC_READINESS.md#aktueller-publikationsstand-und-vertrag--10102026)
-- [HISTORICAL — früherer Readback vom 09.10.2026](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/github/GITHUB_SYNC_READINESS.md#historical--fr%C3%BCherer-readback-vom-09102026)
-- [Historischer Readback — 29.09.2026](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/github/GITHUB_SYNC_READINESS.md#historischer-readback--29092026)
-- [Public-Safety-Gate](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/github/GITHUB_SYNC_READINESS.md#public-safety-gate)
-- [Publikationsablauf — historische Vorbereitung, Authority heute eingerichtet](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/github/GITHUB_SYNC_READINESS.md#publikationsablauf--historische-vorbereitung-authority-heute-eingerichtet)
+- [Public-Projektion — aktueller Abgleich vom 06.11.2026](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/github/GITHUB_SYNC_READINESS.md#public-projektion--aktueller-abgleich-vom-06112026)
+- [Aktueller Publikationsstand und Vertrag — 10.10.2026](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/github/GITHUB_SYNC_READINESS.md#aktueller-publikationsstand-und-vertrag--10102026)
+- [HISTORICAL — früherer Readback vom 09.10.2026](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/github/GITHUB_SYNC_READINESS.md#historical--fr%C3%BCherer-readback-vom-09102026)
+- [Historischer Readback — 29.09.2026](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/github/GITHUB_SYNC_READINESS.md#historischer-readback--29092026)
+- [Public-Safety-Gate](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/github/GITHUB_SYNC_READINESS.md#public-safety-gate)
+- [Publikationsablauf — historische Vorbereitung, Authority heute eingerichtet](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/github/GITHUB_SYNC_READINESS.md#publikationsablauf--historische-vorbereitung-authority-heute-eingerichtet)
 
 ### Current Engineering Workflow
 
-- **Quelle:** [`docs/governance/CURRENT_ENGINEERING_WORKFLOW.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/governance/CURRENT_ENGINEERING_WORKFLOW.md)
+- **Quelle:** [`docs/governance/CURRENT_ENGINEERING_WORKFLOW.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/governance/CURRENT_ENGINEERING_WORKFLOW.md)
 - **Klasse:** Betrieb
 - **Pflegemodus:** manuell gepflegt
 - **Rolle:** primäre Quelle dieser Wiki-Projektion; die Wiki-Seite ist nicht autoritativ
@@ -3050,103 +3080,103 @@ erhalten (#606).
 
 ### Test and Qualification Runbook
 
-- **Quelle:** [`docs/runbooks/TEST_AND_QUALIFICATION_RUNBOOK.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/runbooks/TEST_AND_QUALIFICATION_RUNBOOK.md)
+- **Quelle:** [`docs/runbooks/TEST_AND_QUALIFICATION_RUNBOOK.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/runbooks/TEST_AND_QUALIFICATION_RUNBOOK.md)
 - **Klasse:** Betrieb
 - **Pflegemodus:** manuell gepflegt
 - **Rolle:** primäre Quelle dieser Wiki-Projektion; die Wiki-Seite ist nicht autoritativ
 
 **Inhaltsweg:**
 
-- [Aktueller Testrelease v2.0.0a29 — 09.10.2026](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/runbooks/TEST_AND_QUALIFICATION_RUNBOOK.md#aktueller-testrelease-v200a29--09102026)
-- [#989: Nacharbeit und Alpha-Nachweisgrenze — 09.10.2026](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/runbooks/TEST_AND_QUALIFICATION_RUNBOOK.md#989-nacharbeit-und-alpha-nachweisgrenze--09102026)
-- [#988: freigegebener Implementierungsumfang — 08.10.2026](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/runbooks/TEST_AND_QUALIFICATION_RUNBOOK.md#988-freigegebener-implementierungsumfang--08102026)
-- [Q08-Approvalfall für die vollständige Golden-Testliste (#948 / #994)](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/runbooks/TEST_AND_QUALIFICATION_RUNBOOK.md#q08-approvalfall-f%C3%BCr-die-vollst%C3%A4ndige-golden-testliste-948--994)
-- [Historischer Installationsstand v2.0.0a28 — 08.10.2026](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/runbooks/TEST_AND_QUALIFICATION_RUNBOOK.md#historischer-installationsstand-v200a28--08102026)
-- [Productdelta nach #965 — 06.10.2026](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/runbooks/TEST_AND_QUALIFICATION_RUNBOOK.md#productdelta-nach-965--06102026)
-- [Veröffentlichter Release v2.0.0a26 — 05.10.2026](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/runbooks/TEST_AND_QUALIFICATION_RUNBOOK.md#ver%C3%B6ffentlichter-release-v200a26--05102026)
-- [Administrativer Altlastenabschluss und Releasezweck — 05.10.2026](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/runbooks/TEST_AND_QUALIFICATION_RUNBOOK.md#administrativer-altlastenabschluss-und-releasezweck--05102026)
-- [Eigene releasegebundene Consumerabnahme — 05.10.2026](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/runbooks/TEST_AND_QUALIFICATION_RUNBOOK.md#eigene-releasegebundene-consumerabnahme--05102026)
-- [Gemeinsamer Abnahmeplan der verbliebenen Altlasten — #859](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/runbooks/TEST_AND_QUALIFICATION_RUNBOOK.md#gemeinsamer-abnahmeplan-der-verbliebenen-altlasten--859)
-- [Gemeinsame Regeln](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/runbooks/TEST_AND_QUALIFICATION_RUNBOOK.md#gemeinsame-regeln)
-- [Teststufen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/runbooks/TEST_AND_QUALIFICATION_RUNBOOK.md#teststufen)
-- [Impact-Retest, kompletter Lauf und neuer Subject](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/runbooks/TEST_AND_QUALIFICATION_RUNBOOK.md#impact-retest-kompletter-lauf-und-neuer-subject)
-- [Failure-Klassifikation](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/runbooks/TEST_AND_QUALIFICATION_RUNBOOK.md#failure-klassifikation)
-- [Historische Development-E2E-Fehlversuche](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/runbooks/TEST_AND_QUALIFICATION_RUNBOOK.md#historische-development-e2e-fehlversuche)
-- [Ausfuehrungs- und Ergebnisvertrag je Ebene](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/runbooks/TEST_AND_QUALIFICATION_RUNBOOK.md#ausfuehrungs--und-ergebnisvertrag-je-ebene)
-- [Bestätigte Development-Regressionsbaseline — 02.10.2026](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/runbooks/TEST_AND_QUALIFICATION_RUNBOOK.md#best%C3%A4tigte-development-regressionsbaseline--02102026)
-- [Eigenständige Development-Regressionsbaseline — 03.10.2026](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/runbooks/TEST_AND_QUALIFICATION_RUNBOOK.md#eigenst%C3%A4ndige-development-regressionsbaseline--03102026)
-- [Eigenständige Development-Regressionsbaseline auf Main 41d39b0e — 03.10.2026](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/runbooks/TEST_AND_QUALIFICATION_RUNBOOK.md#eigenst%C3%A4ndige-development-regressionsbaseline-auf-main-41d39b0e--03102026)
-- [Eigenständige Development-Regressionsbaseline auf Main 7843d4fd — 04.10.2026](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/runbooks/TEST_AND_QUALIFICATION_RUNBOOK.md#eigenst%C3%A4ndige-development-regressionsbaseline-auf-main-7843d4fd--04102026)
-- [Eigener Development-Abschluss — 04.10.2026, a0f16c02](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/runbooks/TEST_AND_QUALIFICATION_RUNBOOK.md#eigener-development-abschluss--04102026-a0f16c02)
+- [Aktueller Testrelease v2.0.0a29 — 09.10.2026](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/runbooks/TEST_AND_QUALIFICATION_RUNBOOK.md#aktueller-testrelease-v200a29--09102026)
+- [#989: Nacharbeit und Alpha-Nachweisgrenze — 09.10.2026](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/runbooks/TEST_AND_QUALIFICATION_RUNBOOK.md#989-nacharbeit-und-alpha-nachweisgrenze--09102026)
+- [#988: freigegebener Implementierungsumfang — 08.10.2026](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/runbooks/TEST_AND_QUALIFICATION_RUNBOOK.md#988-freigegebener-implementierungsumfang--08102026)
+- [Q08-Approvalfall für die vollständige Golden-Testliste (#948 / #994)](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/runbooks/TEST_AND_QUALIFICATION_RUNBOOK.md#q08-approvalfall-f%C3%BCr-die-vollst%C3%A4ndige-golden-testliste-948--994)
+- [Historischer Installationsstand v2.0.0a28 — 08.10.2026](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/runbooks/TEST_AND_QUALIFICATION_RUNBOOK.md#historischer-installationsstand-v200a28--08102026)
+- [Productdelta nach #965 — 06.10.2026](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/runbooks/TEST_AND_QUALIFICATION_RUNBOOK.md#productdelta-nach-965--06102026)
+- [Veröffentlichter Release v2.0.0a26 — 05.10.2026](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/runbooks/TEST_AND_QUALIFICATION_RUNBOOK.md#ver%C3%B6ffentlichter-release-v200a26--05102026)
+- [Administrativer Altlastenabschluss und Releasezweck — 05.10.2026](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/runbooks/TEST_AND_QUALIFICATION_RUNBOOK.md#administrativer-altlastenabschluss-und-releasezweck--05102026)
+- [Eigene releasegebundene Consumerabnahme — 05.10.2026](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/runbooks/TEST_AND_QUALIFICATION_RUNBOOK.md#eigene-releasegebundene-consumerabnahme--05102026)
+- [Gemeinsamer Abnahmeplan der verbliebenen Altlasten — #859](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/runbooks/TEST_AND_QUALIFICATION_RUNBOOK.md#gemeinsamer-abnahmeplan-der-verbliebenen-altlasten--859)
+- [Gemeinsame Regeln](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/runbooks/TEST_AND_QUALIFICATION_RUNBOOK.md#gemeinsame-regeln)
+- [Teststufen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/runbooks/TEST_AND_QUALIFICATION_RUNBOOK.md#teststufen)
+- [Impact-Retest, kompletter Lauf und neuer Subject](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/runbooks/TEST_AND_QUALIFICATION_RUNBOOK.md#impact-retest-kompletter-lauf-und-neuer-subject)
+- [Failure-Klassifikation](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/runbooks/TEST_AND_QUALIFICATION_RUNBOOK.md#failure-klassifikation)
+- [Historische Development-E2E-Fehlversuche](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/runbooks/TEST_AND_QUALIFICATION_RUNBOOK.md#historische-development-e2e-fehlversuche)
+- [Ausfuehrungs- und Ergebnisvertrag je Ebene](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/runbooks/TEST_AND_QUALIFICATION_RUNBOOK.md#ausfuehrungs--und-ergebnisvertrag-je-ebene)
+- [Bestätigte Development-Regressionsbaseline — 02.10.2026](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/runbooks/TEST_AND_QUALIFICATION_RUNBOOK.md#best%C3%A4tigte-development-regressionsbaseline--02102026)
+- [Eigenständige Development-Regressionsbaseline — 03.10.2026](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/runbooks/TEST_AND_QUALIFICATION_RUNBOOK.md#eigenst%C3%A4ndige-development-regressionsbaseline--03102026)
+- [Eigenständige Development-Regressionsbaseline auf Main 41d39b0e — 03.10.2026](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/runbooks/TEST_AND_QUALIFICATION_RUNBOOK.md#eigenst%C3%A4ndige-development-regressionsbaseline-auf-main-41d39b0e--03102026)
+- [Eigenständige Development-Regressionsbaseline auf Main 7843d4fd — 04.10.2026](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/runbooks/TEST_AND_QUALIFICATION_RUNBOOK.md#eigenst%C3%A4ndige-development-regressionsbaseline-auf-main-7843d4fd--04102026)
+- [Eigener Development-Abschluss — 04.10.2026, a0f16c02](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/runbooks/TEST_AND_QUALIFICATION_RUNBOOK.md#eigener-development-abschluss--04102026-a0f16c02)
 
 ### Current Product Status
 
-- **Quelle:** [`docs/status/CURRENT_PRODUCT_STATUS.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/status/CURRENT_PRODUCT_STATUS.md)
+- **Quelle:** [`docs/status/CURRENT_PRODUCT_STATUS.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/status/CURRENT_PRODUCT_STATUS.md)
 - **Klasse:** Runtime-Referenz
 - **Pflegemodus:** manuell gepflegt
 - **Rolle:** primäre Quelle dieser Wiki-Projektion; die Wiki-Seite ist nicht autoritativ
 
 **Inhaltsweg:**
 
-- [Gegenwärtige Einordnung — 11.10.2026](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/status/CURRENT_PRODUCT_STATUS.md#gegenw%C3%A4rtige-einordnung--11102026)
-- [Historie lesen, ohne sie als aktuellen Arbeitsauftrag zu verwenden](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/status/CURRENT_PRODUCT_STATUS.md#historie-lesen-ohne-sie-als-aktuellen-arbeitsauftrag-zu-verwenden)
-- [Veröffentlichter Installationsstand v2.0.0a29 — 09.10.2026](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/status/CURRENT_PRODUCT_STATUS.md#ver%C3%B6ffentlichter-installationsstand-v200a29--09102026)
-- [Untersuchung #951 abgeschlossen — freie Modelleingabe nach #975](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/status/CURRENT_PRODUCT_STATUS.md#untersuchung-951-abgeschlossen--freie-modelleingabe-nach-975)
-- [Frühere Anker und Nachweise](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/status/CURRENT_PRODUCT_STATUS.md#fr%C3%BChere-anker-und-nachweise)
-- [Dokumentationsarchitektur: integrierte Grundlagen D1–D6 — 10.10.2026](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/status/CURRENT_PRODUCT_STATUS.md#dokumentationsarchitektur-integrierte-grundlagen-d1d6--10102026)
-- [HISTORICAL / AUDIT_EVIDENCE — Dokumentabgleich nach #1002](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/status/CURRENT_PRODUCT_STATUS.md#historical--audit_evidence--dokumentabgleich-nach-1002)
-- [Dokumentation integriert — Abgleich nach #1002, 10.10.2026](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/status/CURRENT_PRODUCT_STATUS.md#dokumentation-integriert--abgleich-nach-1002-10102026)
-- [HISTORICAL / AUDIT_EVIDENCE — Vorbereitung vor dem Dokumentmerge](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/status/CURRENT_PRODUCT_STATUS.md#historical--audit_evidence--vorbereitung-vor-dem-dokumentmerge)
-- [Integrierter Entwicklungsstand und Dokumentnachlauf — 10.10.2026](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/status/CURRENT_PRODUCT_STATUS.md#integrierter-entwicklungsstand-und-dokumentnachlauf--10102026)
-- [HISTORICAL / AUDIT_EVIDENCE — Dokumentvorbereitung vor Productmerges](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/status/CURRENT_PRODUCT_STATUS.md#historical--audit_evidence--dokumentvorbereitung-vor-productmerges)
-- [Erneuter Current-State-Abgleich — Candidateprüfung, 09.10.2026](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/status/CURRENT_PRODUCT_STATUS.md#erneuter-current-state-abgleich--candidatepr%C3%BCfung-09102026)
-- [Autonomer Arbeitsstand auf Main 4bd335c — 09.10.2026](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/status/CURRENT_PRODUCT_STATUS.md#autonomer-arbeitsstand-auf-main-4bd335c--09102026)
-- [#989 und #980 integriert und in a29 veröffentlicht — 09.10.2026](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/status/CURRENT_PRODUCT_STATUS.md#989-und-980-integriert-und-in-a29-ver%C3%B6ffentlicht--09102026)
-- [#988 — freigegebener lokaler Implementierungsumfang, 08.10.2026](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/status/CURRENT_PRODUCT_STATUS.md#988--freigegebener-lokaler-implementierungsumfang-08102026)
-- [Historischer Installationsstand v2.0.0a28 — 08.10.2026](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/status/CURRENT_PRODUCT_STATUS.md#historischer-installationsstand-v200a28--08102026)
-- [Entwicklungsdelta nach a27: Framework-Mappings — 06.10.2026](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/status/CURRENT_PRODUCT_STATUS.md#entwicklungsdelta-nach-a27-framework-mappings--06102026)
-- [Historischer Installationsnachweis v2.0.0a27 — 06.10.2026](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/status/CURRENT_PRODUCT_STATUS.md#historischer-installationsnachweis-v200a27--06102026)
-- [Productdelta nach #965 — 06.10.2026](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/status/CURRENT_PRODUCT_STATUS.md#productdelta-nach-965--06102026)
-- [Veröffentlichter Release v2.0.0a26 — 05.10.2026](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/status/CURRENT_PRODUCT_STATUS.md#ver%C3%B6ffentlichter-release-v200a26--05102026)
-- [Administrativer Altlastenabschluss und Releasezweck — 05.10.2026](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/status/CURRENT_PRODUCT_STATUS.md#administrativer-altlastenabschluss-und-releasezweck--05102026)
-- [Eigene releasegebundene Consumerabnahme — 05.10.2026](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/status/CURRENT_PRODUCT_STATUS.md#eigene-releasegebundene-consumerabnahme--05102026)
-- [Eigener Taskeditor-Abnahmedelta — 05.10.2026](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/status/CURRENT_PRODUCT_STATUS.md#eigener-taskeditor-abnahmedelta--05102026)
-- [Abnahmen und nächste gebündelte Kampagne — 04.10.2026](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/status/CURRENT_PRODUCT_STATUS.md#abnahmen-und-n%C3%A4chste-geb%C3%BCndelte-kampagne--04102026)
-- [Eigene Operator-Abnahmen und verbleibende Grenzen — 04.10.2026, f514ddee](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/status/CURRENT_PRODUCT_STATUS.md#eigene-operator-abnahmen-und-verbleibende-grenzen--04102026-f514ddee)
-- [Aktueller eigener Abschluss nach #949 — 04.10.2026](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/status/CURRENT_PRODUCT_STATUS.md#aktueller-eigener-abschluss-nach-949--04102026)
-- [Identitaet und Baseline](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/status/CURRENT_PRODUCT_STATUS.md#identitaet-und-baseline)
-- [Eigener aktueller Abschlussabgleich — 04.10.2026, a0f16c02](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/status/CURRENT_PRODUCT_STATUS.md#eigener-aktueller-abschlussabgleich--04102026-a0f16c02)
-- [Nachgewiesen funktionierend](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/status/CURRENT_PRODUCT_STATUS.md#nachgewiesen-funktionierend)
-- [Enger EOF-Fix und aktueller E2E-Impact](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/status/CURRENT_PRODUCT_STATUS.md#enger-eof-fix-und-aktueller-e2e-impact)
-- [Eigene Operator-Teilabnahmen — 04.10.2026](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/status/CURRENT_PRODUCT_STATUS.md#eigene-operator-teilabnahmen--04102026)
-- [Teilweise oder noch nicht end-to-end belegt](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/status/CURRENT_PRODUCT_STATUS.md#teilweise-oder-noch-nicht-end-to-end-belegt)
-- [Aktuelle Blocker](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/status/CURRENT_PRODUCT_STATUS.md#aktuelle-blocker)
-- [Eigenständiger Development-E2E auf integriertem Main — 04.10.2026](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/status/CURRENT_PRODUCT_STATUS.md#eigenst%C3%A4ndiger-development-e2e-auf-integriertem-main--04102026)
-- [Eigenständiger Development-E2E auf integriertem Main — 03.10.2026](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/status/CURRENT_PRODUCT_STATUS.md#eigenst%C3%A4ndiger-development-e2e-auf-integriertem-main--03102026)
-- [Frühere eigene Development-E2E-Baseline auf eb6cce18 — 03.10.2026](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/status/CURRENT_PRODUCT_STATUS.md#fr%C3%BChere-eigene-development-e2e-baseline-auf-eb6cce18--03102026)
-- [Historische positive Development-E2E-Baseline — 02.10.2026](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/status/CURRENT_PRODUCT_STATUS.md#historische-positive-development-e2e-baseline--02102026)
-- [Historischer fehlgeschlagener MANUAL-Lauf](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/status/CURRENT_PRODUCT_STATUS.md#historischer-fehlgeschlagener-manual-lauf)
-- [Qualification, Wiki und Public Sync](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/status/CURRENT_PRODUCT_STATUS.md#qualification-wiki-und-public-sync)
+- [Gegenwärtige Einordnung — 11.10.2026](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/status/CURRENT_PRODUCT_STATUS.md#gegenw%C3%A4rtige-einordnung--11102026)
+- [Historie lesen, ohne sie als aktuellen Arbeitsauftrag zu verwenden](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/status/CURRENT_PRODUCT_STATUS.md#historie-lesen-ohne-sie-als-aktuellen-arbeitsauftrag-zu-verwenden)
+- [Veröffentlichter Installationsstand v2.0.0a29 — 09.10.2026](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/status/CURRENT_PRODUCT_STATUS.md#ver%C3%B6ffentlichter-installationsstand-v200a29--09102026)
+- [Untersuchung #951 abgeschlossen — freie Modelleingabe nach #975](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/status/CURRENT_PRODUCT_STATUS.md#untersuchung-951-abgeschlossen--freie-modelleingabe-nach-975)
+- [Frühere Anker und Nachweise](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/status/CURRENT_PRODUCT_STATUS.md#fr%C3%BChere-anker-und-nachweise)
+- [Dokumentationsarchitektur: integrierte Grundlagen D1–D6 — 10.10.2026](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/status/CURRENT_PRODUCT_STATUS.md#dokumentationsarchitektur-integrierte-grundlagen-d1d6--10102026)
+- [HISTORICAL / AUDIT_EVIDENCE — Dokumentabgleich nach #1002](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/status/CURRENT_PRODUCT_STATUS.md#historical--audit_evidence--dokumentabgleich-nach-1002)
+- [Dokumentation integriert — Abgleich nach #1002, 10.10.2026](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/status/CURRENT_PRODUCT_STATUS.md#dokumentation-integriert--abgleich-nach-1002-10102026)
+- [HISTORICAL / AUDIT_EVIDENCE — Vorbereitung vor dem Dokumentmerge](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/status/CURRENT_PRODUCT_STATUS.md#historical--audit_evidence--vorbereitung-vor-dem-dokumentmerge)
+- [Integrierter Entwicklungsstand und Dokumentnachlauf — 10.10.2026](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/status/CURRENT_PRODUCT_STATUS.md#integrierter-entwicklungsstand-und-dokumentnachlauf--10102026)
+- [HISTORICAL / AUDIT_EVIDENCE — Dokumentvorbereitung vor Productmerges](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/status/CURRENT_PRODUCT_STATUS.md#historical--audit_evidence--dokumentvorbereitung-vor-productmerges)
+- [Erneuter Current-State-Abgleich — Candidateprüfung, 09.10.2026](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/status/CURRENT_PRODUCT_STATUS.md#erneuter-current-state-abgleich--candidatepr%C3%BCfung-09102026)
+- [Autonomer Arbeitsstand auf Main 4bd335c — 09.10.2026](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/status/CURRENT_PRODUCT_STATUS.md#autonomer-arbeitsstand-auf-main-4bd335c--09102026)
+- [#989 und #980 integriert und in a29 veröffentlicht — 09.10.2026](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/status/CURRENT_PRODUCT_STATUS.md#989-und-980-integriert-und-in-a29-ver%C3%B6ffentlicht--09102026)
+- [#988 — freigegebener lokaler Implementierungsumfang, 08.10.2026](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/status/CURRENT_PRODUCT_STATUS.md#988--freigegebener-lokaler-implementierungsumfang-08102026)
+- [Historischer Installationsstand v2.0.0a28 — 08.10.2026](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/status/CURRENT_PRODUCT_STATUS.md#historischer-installationsstand-v200a28--08102026)
+- [Entwicklungsdelta nach a27: Framework-Mappings — 06.10.2026](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/status/CURRENT_PRODUCT_STATUS.md#entwicklungsdelta-nach-a27-framework-mappings--06102026)
+- [Historischer Installationsnachweis v2.0.0a27 — 06.10.2026](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/status/CURRENT_PRODUCT_STATUS.md#historischer-installationsnachweis-v200a27--06102026)
+- [Productdelta nach #965 — 06.10.2026](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/status/CURRENT_PRODUCT_STATUS.md#productdelta-nach-965--06102026)
+- [Veröffentlichter Release v2.0.0a26 — 05.10.2026](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/status/CURRENT_PRODUCT_STATUS.md#ver%C3%B6ffentlichter-release-v200a26--05102026)
+- [Administrativer Altlastenabschluss und Releasezweck — 05.10.2026](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/status/CURRENT_PRODUCT_STATUS.md#administrativer-altlastenabschluss-und-releasezweck--05102026)
+- [Eigene releasegebundene Consumerabnahme — 05.10.2026](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/status/CURRENT_PRODUCT_STATUS.md#eigene-releasegebundene-consumerabnahme--05102026)
+- [Eigener Taskeditor-Abnahmedelta — 05.10.2026](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/status/CURRENT_PRODUCT_STATUS.md#eigener-taskeditor-abnahmedelta--05102026)
+- [Abnahmen und nächste gebündelte Kampagne — 04.10.2026](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/status/CURRENT_PRODUCT_STATUS.md#abnahmen-und-n%C3%A4chste-geb%C3%BCndelte-kampagne--04102026)
+- [Eigene Operator-Abnahmen und verbleibende Grenzen — 04.10.2026, f514ddee](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/status/CURRENT_PRODUCT_STATUS.md#eigene-operator-abnahmen-und-verbleibende-grenzen--04102026-f514ddee)
+- [Aktueller eigener Abschluss nach #949 — 04.10.2026](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/status/CURRENT_PRODUCT_STATUS.md#aktueller-eigener-abschluss-nach-949--04102026)
+- [Identitaet und Baseline](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/status/CURRENT_PRODUCT_STATUS.md#identitaet-und-baseline)
+- [Eigener aktueller Abschlussabgleich — 04.10.2026, a0f16c02](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/status/CURRENT_PRODUCT_STATUS.md#eigener-aktueller-abschlussabgleich--04102026-a0f16c02)
+- [Nachgewiesen funktionierend](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/status/CURRENT_PRODUCT_STATUS.md#nachgewiesen-funktionierend)
+- [Enger EOF-Fix und aktueller E2E-Impact](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/status/CURRENT_PRODUCT_STATUS.md#enger-eof-fix-und-aktueller-e2e-impact)
+- [Eigene Operator-Teilabnahmen — 04.10.2026](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/status/CURRENT_PRODUCT_STATUS.md#eigene-operator-teilabnahmen--04102026)
+- [Teilweise oder noch nicht end-to-end belegt](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/status/CURRENT_PRODUCT_STATUS.md#teilweise-oder-noch-nicht-end-to-end-belegt)
+- [Aktuelle Blocker](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/status/CURRENT_PRODUCT_STATUS.md#aktuelle-blocker)
+- [Eigenständiger Development-E2E auf integriertem Main — 04.10.2026](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/status/CURRENT_PRODUCT_STATUS.md#eigenst%C3%A4ndiger-development-e2e-auf-integriertem-main--04102026)
+- [Eigenständiger Development-E2E auf integriertem Main — 03.10.2026](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/status/CURRENT_PRODUCT_STATUS.md#eigenst%C3%A4ndiger-development-e2e-auf-integriertem-main--03102026)
+- [Frühere eigene Development-E2E-Baseline auf eb6cce18 — 03.10.2026](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/status/CURRENT_PRODUCT_STATUS.md#fr%C3%BChere-eigene-development-e2e-baseline-auf-eb6cce18--03102026)
+- [Historische positive Development-E2E-Baseline — 02.10.2026](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/status/CURRENT_PRODUCT_STATUS.md#historische-positive-development-e2e-baseline--02102026)
+- [Historischer fehlgeschlagener MANUAL-Lauf](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/status/CURRENT_PRODUCT_STATUS.md#historischer-fehlgeschlagener-manual-lauf)
+- [Qualification, Wiki und Public Sync](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/status/CURRENT_PRODUCT_STATUS.md#qualification-wiki-und-public-sync)
 
 ### Dashboard: Funktionen, Einstellungen und Datenquellen
 
-- **Quelle:** [`docs/DASHBOARD.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/DASHBOARD.md)
+- **Quelle:** [`docs/DASHBOARD.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/DASHBOARD.md)
 - **Klasse:** Runtime-Referenz
 - **Pflegemodus:** manuell gepflegt
 - **Rolle:** primäre Quelle dieser Wiki-Projektion; die Wiki-Seite ist nicht autoritativ
 
 **Inhaltsweg:**
 
-- [Aufgabenweg und wirksame Konfiguration](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/DASHBOARD.md#aufgabenweg-und-wirksame-konfiguration)
-- [Einstieg und Zugriffsrechte](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/DASHBOARD.md#einstieg-und-zugriffsrechte)
-- [Alle Dashboardbereiche](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/DASHBOARD.md#alle-dashboardbereiche)
-- [Settings vollständig erklärt](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/DASHBOARD.md#settings-vollst%C3%A4ndig-erkl%C3%A4rt)
-- [Compliance und Attribution bedienen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/DASHBOARD.md#compliance-und-attribution-bedienen)
-- [Wirkungs- und Nachweisgrenzen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/DASHBOARD.md#wirkungs--und-nachweisgrenzen)
-- [Technische Quellen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/DASHBOARD.md#technische-quellen)
-- [Reale Aufnahmen aus dem bereitgestellten Bildbestand](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/DASHBOARD.md#reale-aufnahmen-aus-dem-bereitgestellten-bildbestand)
-- [Datierte reale Dashboardaufnahmen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/DASHBOARD.md#datierte-reale-dashboardaufnahmen)
-- [Historische Dashboardbilder](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/34d9c71e26f39bf682140915cfefaacb13493e57/docs/DASHBOARD.md#historische-dashboardbilder)
+- [Aufgabenweg und wirksame Konfiguration](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/DASHBOARD.md#aufgabenweg-und-wirksame-konfiguration)
+- [Einstieg und Zugriffsrechte](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/DASHBOARD.md#einstieg-und-zugriffsrechte)
+- [Alle Dashboardbereiche](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/DASHBOARD.md#alle-dashboardbereiche)
+- [Settings vollständig erklärt](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/DASHBOARD.md#settings-vollst%C3%A4ndig-erkl%C3%A4rt)
+- [Compliance und Attribution bedienen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/DASHBOARD.md#compliance-und-attribution-bedienen)
+- [Wirkungs- und Nachweisgrenzen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/DASHBOARD.md#wirkungs--und-nachweisgrenzen)
+- [Technische Quellen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/DASHBOARD.md#technische-quellen)
+- [Reale Aufnahmen aus dem bereitgestellten Bildbestand](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/DASHBOARD.md#reale-aufnahmen-aus-dem-bereitgestellten-bildbestand)
+- [Datierte reale Dashboardaufnahmen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/DASHBOARD.md#datierte-reale-dashboardaufnahmen)
+- [Historische Dashboardbilder](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/DASHBOARD.md#historische-dashboardbilder)
 
 ## Aussagegrenze
 
