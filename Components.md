@@ -3,10 +3,10 @@
 
 > **Nicht autoritative Wiki-Projektion.** Code, ausgelieferte Konfiguration,
 > gebundene Resolver und aktive Quelldokumente bleiben maßgeblich.
-> Subject: `example-owner/S.A.M.U.E.L@f383bccc84a82c9518d07230b6b8b31f010a179c` · Buildstand: `2026-11-06T20:27:10Z`
-> Dokumentvertrag: `sha256:0425bd5d89adabef919fc82fa0f9a77bfc2850c3fba966cc27cfc77cc318fadb` · Quelldigest: `sha256:3f9c5753048f1ae02c5d5633c7bde2646d47a5129d7f82b3d9fe8375e327f2e5`
+> Subject: `example-owner/S.A.M.U.E.L@8498b40fda3cd3b003cad19c29ff801abfcd4ecf` · Buildstand: `2026-11-19T12:25:35Z`
+> Dokumentvertrag: `sha256:4ea887e1393f28dd685ecf85ba1c6fac13ac6daba2ac90ffc5f86dfaaff8aa48` · Quelldigest: `sha256:1b82ab1452c694f527ebb9682abb8a845eadf2d05a8dd454eff18e7e3c99c353`
 
-[Startseite](Home) · [Dokumentstatus](Document-Status) · [Quellenvertrag](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/capabilities/document-contract.json)
+[Startseite](Home) · [Dokumentstatus](Document-Status) · [Quellenvertrag](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/capabilities/document-contract.json)
 
 ## Aufgabe dieser Seite
 
@@ -16,7 +16,7 @@ Commands, Events, Slices, Ports, Adapter, CLI und APIs an einer technischen Eins
 
 ## Kerninhalt
 
-> **Quellengebundener Abschnitt:** [`docs/README_technical.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/README_technical.md#4-events-104-und-commands-20) · Runtime-Referenz · `wiki.components.command-event-reference`
+> **Quellengebundener Abschnitt:** [`docs/README_technical.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/README_technical.md#4-events-104-und-commands-20) · Runtime-Referenz · `wiki.components.command-event-reference`
 
 ### 4. Events (104) und Commands (20)
 
@@ -76,7 +76,7 @@ Definitionen in `samuel/core/events.py`.
 
 ---
 
-> **Quellengebundener Abschnitt:** [`docs/README_technical.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/README_technical.md#6-slice-katalog-31-slices) · Runtime-Referenz · `wiki.components.slice-catalog`
+> **Quellengebundener Abschnitt:** [`docs/README_technical.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/README_technical.md#6-slice-katalog-31-slices) · Runtime-Referenz · `wiki.components.slice-catalog`
 
 ### 6. Slice-Katalog (31 Slices)
 
@@ -114,15 +114,15 @@ allein ist kein aktiver Command-Handler. Slices sind isoliert — kein Cross-Sli
 | `health` | Aktiver technischer Check für Python, Git-Runtime, Config, versionierten State, Authority/Reconcile/Retention-Notabschaltung, SCM und effektive LLM-Taskrouten. Er projiziert getrennt technische Gesundheit und zweckgebundene Workflow-Readiness; ohne LLM-Liveprobe bleibt Readiness `unknown`. Instanzgebundene Doctor-/Audit-Qualification wird separat aus ihren Fachprüfungen projiziert. Passive Dashboard-/Viewerpfade führen keine Providerprobe aus. |
 | `session` | Prozesslokale Session-Token-/Zeitzähler und diagnostische Checkpoints (`resume_eligible=false`); nicht die persistente Workflow-Tokenauthority aus #549. |
 | `sequence` | Event-Sequenz-Tracking + Muster-Analyse (warn/block/off) |
-| `setup` | Verzeichnisse anlegen, Env-Var-Validierung, Label-Sync |
+| `setup` | Gemeinsame Verzeichnis-, Env-/Konfigurations- und Label-Funktionen für Dashboard und Installer; keine getrennte interaktive CLI-Konfigurationswelt. |
 | `labels` | Workflow-Label-Transitionen; erfolgreicher Healing-PR räumt `status:failed` nur mit exakt passender Issue-/Korrelations-/Origin-Evidence auf |
 | `watch` | Sequenzielles Issue-Polling mit einem prozesslokalen, per `try/finally` freigegebenen Slot |
 
-Der historische [`Prompt-Contract-Audit`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/PROMPT_CONTRACT_AUDIT.md) hält den
+Der historische [`Prompt-Contract-Audit`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/PROMPT_CONTRACT_AUDIT.md) hält den
 datierten Consumerabgleich vom 24.09.2026 fest. Aktuelle Promptauflösung,
 Operator-Overrides und die Grenze der drei Library-Einträge ohne
 Runtime-Consumer beschreibt die
-[Prompt-/Operatoranleitung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/agents/AGENT_PROMPTS_AND_INSTRUCTIONS.md).
+[Prompt-/Operatoranleitung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/agents/AGENT_PROMPTS_AND_INSTRUCTIONS.md).
 
 ---
 
@@ -157,6 +157,12 @@ Wiederanlaufauthority.
 | MANUAL Acceptance wartet | `status:wip` und `in-progress`; vorhandene Freigabe bleibt erhalten. MANUAL-Receipts und die bisherigen Fortsetzungsprüfungen bleiben erforderlich. |
 | PR wartet auf Review / Review abgeschlossen / Merge bestätigt | `needs-review` plus `status:wip` / nur `status:wip` / `status:done`, jeweils mit aktueller PR-/Candidatebindung. |
 | Impliziter Replan abgelehnt | Gültiger Plan, Approval und Labels bleiben unverändert. |
+
+Ein durch `GateEvaluationCompleted` belegter MANUAL-Haltepunkt zählt im
+Watch-Dispatch als `waiting`, nicht als fehlgeschlagener Dispatch und nicht
+als abgeschlossene Umsetzung. Ohne weiteren Fehler beendet `watch --once`
+den Scan erfolgreich. Echte Workflowblockaden behalten Vorrang; passende
+MANUAL-Receipts bleiben für die Fortsetzung erforderlich.
 
 Watch prüft vor dem Dispatch zusätzlich Journal, aktuellen Plan und aktuelle
 Labels. Ein verbliebenes `ready-for-agent` nach einem Schreibfehler startet
@@ -223,7 +229,13 @@ vorhandener Korrelation nur innerhalb des jeweiligen Workflow-Laufs
 ausgewertet.
 
 Auch der zusammenfassende Issue-Status in Listen- und Detailansicht wird aus
-dem neuesten korrelierten Lauf gemeinsam abgeleitet. Maßgeblich sind die
+dem neuesten korrelierten Lauf gemeinsam abgeleitet.
+Reine `AuditEvent`-/`DiagnosticRaised`-Gruppen erzeugen dabei keinen Workflowlauf
+und erhöhen dessen Zähler nicht. Solche Meldungen bleiben im Auditverlauf
+sichtbar; auch ein später Diagnoseeintrag einer älteren Korrelation verschiebt
+nicht die Auswahl des neuesten Workflows. Ohne Workflowfakten bleibt der
+Status `unknown`; ein echter neuer `PlanIssue` übernimmt keinen alten Erfolg
+(#1072/F11). Maßgeblich sind die
 fachlichen Ereignisse und ihre Eventzeit, nicht die physische JSONL-
 Schreibreihenfolge: Bei synchron verschachteltem Dispatch darf ein außen erst
 nach `PlanPosted`/`PlanValidated` persistiertes `IssueReady` den erreichten
@@ -231,6 +243,30 @@ Planstatus nicht auf `ready` zurückstufen. `last_event` und sein Zeitstempel
 benennen deshalb die Evidence, die den sichtbaren Status begründet. Ein neuer,
 noch unvollständiger Lauf bleibt `unknown` und erbt weder PR-Erfolg noch einen
 anderen optimistischen Zustand aus einem älteren Lauf (#738).
+
+Für die Implementierungsstufe ist `Implement` nur ein Dispatch und bleibt
+`pending`, solange kein Ergebnis vorliegt. Ein später protokollierter Command
+überschreibt weder `CodeGenerated` noch einen gebundenen Implementierungsfehler
+und dessen Diagnose. Stufe und Runübersicht verwenden dieselbe Auswertung in
+der aktuellen Korrelation; eine neue Planung oder Implementation übernimmt
+keinen früheren Stufenerfolg oder -fehler. Die historische Ableitung aus
+`PRCreated` bleibt erhalten (#1072/F12).
+
+Auch die Planungsstufe benötigt ein Ergebnis: Erst `PlanPosted` oder
+`PlanValidated` zählt als `done`. `PlanCreated` belegt nur einen Entwurf;
+Vorprüfung und Klärungsereignisse bleiben `pending`. Eine offene Frage setzt
+den Gesamtstatus auf `waiting` und nennt die Antwort im Issue als nächsten
+Schritt; angenommene Klärung und Entwurfsprüfung sind `running`, noch kein
+fertiger Plan. `PlanRevoked` oder `ClarificationSuperseded` entwertet den
+vorherigen Stufenerfolg. Eine neue Planung erbt weder alte Erfolge noch Fehler;
+späte Dispatch-/Fortschrittsmeldungen verdrängen kein gebundenes Ergebnis.
+
+`WorkflowBudgetAdmitted` und `LLMBudgetAttemptSettled` sind keine LLM-Ergebnisse.
+Ein neuer `LLMBudgetAttemptReserved` hält die LLM-Stufe offen, auch nach früheren
+Antworten derselben Korrelation. Erst `LLMCallCompleted` oder ein tatsächlicher
+LLM-/Budget-/Truncationfehler entscheidet die Stufe; spätere Buchführung ändert
+diesen Befund nicht. Detail und Runübersicht benutzen dieselbe Auswertung
+(#1072/F14). Das ändert keine Approval-, Budget-, Retry- oder Resumeauthority.
 
 `attempts_used` folgt derselben fachlichen Grenze: Vor
 `HealingAttemptStarted` sind null Versuche verbraucht, danach genau einer,
@@ -246,7 +282,14 @@ parsbaren Patch publiziert `WorkflowBlocked` mit
 maschinenlesbaren Fehlerkennung und ausschließlich inhaltsfreier Diagnose
 (`round`, `patch_count`, `applied_patch_count`). Das Dashboard ordnet diesen
 Block der Implementierungsstufe zu; der LLM-Antworttext ist kein Bestandteil
-dieser Terminaldiagnose (#588).
+dieser Terminaldiagnose (#588). Der terminale SCM-Kommentar nennt bei einem
+gebundenen `WorkflowBlocked` mit `task=implementation` ebenfalls
+`Implementierung`. Maßgeblich ist nur der letzte zugehörige Block; fehlende
+oder unbekannte Taskmarker bleiben `UNKNOWN`. Für `no_parseable_patches`
+nennt die gemeinsame Diagnose das fehlende Patchformat und verweist auf die
+Prüfung der gebundenen Implementierungsanweisung, des Dateikontexts und des
+Plans. Fortsetzung erfolgt ausschließlich über die angebotene Recoveryaktion;
+die Diagnose erteilt weder Gatefreigabe noch Wiederanlaufauthority (#1072/F10).
 
 Lehnt der Applier einen gültig geparsten und sicher aufgelösten Patch ab,
 führt der Loop die konkrete Ursache bis zum terminalen Ergebnis. Bei
@@ -408,7 +451,7 @@ samuel workspace prune --json
 
 Fact-Digest: `sha256:03070f3b9ec8643224df93e789ece8fccb7c1069f4b0dcaa8ae798cdac8ff526`
 
-> **Quellengebundener Abschnitt:** [`docs/README_technical.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/README_technical.md#7-adapter-katalog) · Runtime-Referenz · `wiki.components.adapters-and-ports`
+> **Quellengebundener Abschnitt:** [`docs/README_technical.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/README_technical.md#7-adapter-katalog) · Runtime-Referenz · `wiki.components.adapters-and-ports`
 
 ### 7. Adapter-Katalog
 
@@ -461,17 +504,17 @@ Die 31 Ports gesamt: `IVersionControl`, `ISCMCheckEvidenceReader`,
 
 ---
 
-> **Quellengebundener Abschnitt:** [`docs/STATE_STORE.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/STATE_STORE.md#sqlite-state-zweck-datenmodell-und-betrieb) · Runtime-Referenz · `wiki.components.sqlite-data-and-schema`
+> **Quellengebundener Abschnitt:** [`docs/STATE_STORE.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/STATE_STORE.md#sqlite-state-zweck-datenmodell-und-betrieb) · Runtime-Referenz · `wiki.components.sqlite-data-and-schema`
 
 ### SQLite-State: Zweck, Datenmodell und Betrieb
 
-[Produkt](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/README.md) · [Technischer Überblick](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/TECHNICAL_OVERVIEW.md) · [Dokumentwege](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/README.md)
+[Produkt](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/README.md) · [Technischer Überblick](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/TECHNICAL_OVERVIEW.md) · [Dokumentwege](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/README.md)
 
 Diese Advanced-Referenz richtet sich an Entwickler und Operatoren, die
 nachvollziehen müssen, welche Daten einen Lauf überleben und welche
 Wiederherstellungsmaßnahmen zulässig sind. Der Referenz-Worker verwendet den
 lokalen Adapter `samuel/adapters/state/sqlite.py` mit Schema **v10** und eine
-separate Workspace-Registry. Die [Quellenbindung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/capabilities/document-contract.json)
+separate Workspace-Registry. Die [Quellenbindung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/capabilities/document-contract.json)
 verknüpft diese Erklärung mit den tatsächlichen Consumern und Prüfungen.
 Das SQL-Fragment wird aus der vorhandenen Schemaanlage erzeugt und gegen
 einen tatsächlich angelegten Wegwerfstore geprüft. Produktive Datensätze und
@@ -493,9 +536,9 @@ SCM, Git, Konfiguration und Audit behalten ihre eigenen Zuständigkeiten.
 | Nach Unterbrechung prüfen | Gebundene Finalisierungs-Checkpoints, aktuelle Quellen und Workspacezustand werden zusammen bewertet. | Fortgesetzt werden nur die unterstützten technischen Grenzen; dies ist kein allgemeines Resume einzelner LLM-Runden, Prompts oder Tokens. |
 
 Die vollständigen fachlichen Records und Tabellen folgen unter
-[Tabellen und Funktion](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/STATE_STORE.md#tabellen-und-funktion), die getrennten Gitdaten unter
-[Workspace-Registry](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/STATE_STORE.md#zweite-datenbank-workspace-registry). Auditdarstellung und
-Durabilitygrenzen stehen in der [Auditreferenz](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/README_technical.md#14-audit-trail).
+[Tabellen und Funktion](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/STATE_STORE.md#tabellen-und-funktion), die getrennten Gitdaten unter
+[Workspace-Registry](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/STATE_STORE.md#zweite-datenbank-workspace-registry). Auditdarstellung und
+Durabilitygrenzen stehen in der [Auditreferenz](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/README_technical.md#14-audit-trail).
 
 #### Neustart, Fehler und Recovery zuerst einordnen
 
@@ -508,16 +551,32 @@ anderen Übernahmegrenzen. Diese drei Vorgänge sind nicht austauschbar.
 |---|---|---|
 | Nach einem Prozessabbruch bekannte Checkpoints ansehen | `samuel --config <config-dir> resume list --json`, danach `resume inspect <key> --json` | Passiver Diagnosepfad ohne Workflow-/Providerbootstrap; fehlende oder inkompatible State-/Lockdateien bleiben Fehler. |
 | Statepfad, Schema und Zähler diagnostizieren | `samuel --config <config-dir> state status --json` beziehungsweise `state dump --json` | Kein Rohpayloadexport. Dieser normale Storezugang kann initialisieren/migrieren und besitzt nicht den Read-only-Vertrag von `resume list/inspect`. |
+| Bestehenden State vor einer Updatefreigabe lesen | `state status --read-only --json` beziehungsweise `state dump --read-only --json` | Derselbe vorhandene Read-only-Adapter wie bei Resume-Diagnosen: keine Initialisierung, Migration oder Witnessreparatur. Fehlender State/Lock und inkompatibles Schema bleiben Fehler. Ein erfolgreicher Diagnoseaufruf erteilt keine Wartungsfreigabe; Reconcile- und sonstige Blocker gesondert prüfen. |
+| Wartungsentscheidung nach Unterbrechung zuordnen | Im Read-only-Bericht unter `configuration.maintenance` den offenen Vorgang anhand von `operation_id`, Installationsbindung, Ziel und gegebenenfalls `commit_version` prüfen. | `last_host_transition` hält die Quittung des zuletzt freigegebenen Modus. Sie gehört nur zum passenden Vorgang. [Wiederaufnahme und Audit](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/CONTAINER_RELEASE_OPERATIONS.md#1090-beta-lifecycle-auftrag) |
 | Anzeige rekonstruieren | `state reproject-runs` schreibt vorhandene Runprojektionen neu; Audit-`replay --issue <n>` rekonstruiert eine ausgegebene Timeline. | Beide erteilen keine neue Freigabe. `replay --publish` verwendet einen frischen No-op-Bus; das davon getrennte `dlq replay` publiziert dagegen auf den aktiven Bus und kann Subscriberwirkungen auslösen. |
-| Checkpoint fortsetzen, aufgeben oder bereinigen | `resume attempt`, `resume abandon`, `resume cleanup` gemäß [CLI-Vertrag](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/README_technical.md#16-cli-reference) | Mutierende Aktionen mit Bootstrap und bestehenden Guards; Diagnoseerfolg ist keine Dispatchfreigabe. |
+| Checkpoint fortsetzen, aufgeben oder bereinigen | `resume attempt`, `resume abandon`, `resume cleanup` gemäß [CLI-Vertrag](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/README_technical.md#16-cli-reference) | Mutierende Aktionen mit Bootstrap und bestehenden Guards; Diagnoseerfolg ist keine Dispatchfreigabe. |
 | Konsistentes SQLite-Backup erstellen | `samuel --config <config-dir> retention backup --json` | Managed Backup des Runtime-State; Workspace-Registry, Git-Artefakte und Audit-Key/Kette separat berücksichtigen. |
 | Datenstand zurückspielen | `state restore`, anschließend die gebundene `reconcile-*`-Folge | Restore-Sentinel und Reconcile-STOP verhindern eine stille Wiederverwendung alter Authority. Unresolved bleibt offen; Identity-Recovery kann gesondert erforderlich sein. |
 | Epoch-/Witnessabweichung oder falscher Auditkey | Betroffene Quellen und ursprüngliche Bindung sichern und prüfen | Keine manuelle Epochsenkung, isolierte Witnessreparatur oder Neusignierung alter Auditbytes, um einen PASS herzustellen. |
-| Release wechseln oder bewusst frisch installieren | [Kanonischer INSTALL-Vertrag](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/INSTALL.md#121-ehrliche-updategrenze-der-alpha-serie) | Selektive Konfigurationsübernahme ist kein vollständiger Alt-State-Restore oder qualifizierter Cross-Release-Upgrade. |
+| Release wechseln oder bewusst frisch installieren | [Kanonischer INSTALL-Vertrag](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/INSTALL.md#121-ehrliche-updategrenze-der-alpha-serie) | Selektive Konfigurationsübernahme ist kein vollständiger Alt-State-Restore oder qualifizierter Cross-Release-Upgrade. |
+
+`--read-only` ist nur für `status` und `dump` zulässig. Es bezeichnet den
+lesenden Datenbankvertrag, keinen unveränderlichen Dateisystem-Snapshot:
+SQLite muss aktuelle WAL-Daten berücksichtigen und darf dafür seine vorhandene
+WAL-/Shared-Memory-Koordination nutzen. `immutable=1` oder eine isolierte Kopie der
+Hauptdatei wären hierfür ungeeignet. DB-Inhalte, Authority und Witness werden
+nicht geschrieben. Der Operator muss die vorhandenen Rechte für die
+SQLite-Koordination bereitstellen; ein vollständig schreibgeschützter Bind-Mount
+ist nicht pauschal zugesichert. Unveränderte Quellen und gehaltene
+Wartungssperren bleiben vor dem tatsächlichen Update separat zu prüfen.
+Die lesende Ausgabe ergänzt ausschließlich Phase und die festen Wartungsfelder
+`operation_id`, `binding`, `target`, `step`. Sie gibt weder Actor/Begründung noch
+Entwürfe, Backupreferenzen oder Freigabepayloads aus; die Projektion dient der
+Auswahl des ausdrücklich offenen Operatorvorgangs, nicht seiner Autorisierung.
 
 Details zu Fehlergrenzen und Aufbewahrung stehen unter
-[Konsistenz und Diagnose](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/STATE_STORE.md#konsistenz-diagnose-und-%C3%B6ffentliche-ausgabe) und
-[Migration, Backup und Restore](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/STATE_STORE.md#migration-backup-restore-und-aufbewahrung).
+[Konsistenz und Diagnose](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/STATE_STORE.md#konsistenz-diagnose-und-%C3%B6ffentliche-ausgabe) und
+[Migration, Backup und Restore](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/STATE_STORE.md#migration-backup-restore-und-aufbewahrung).
 Retention unterscheidet Inventur, gebundene Freigabe und tatsächliche Löschung;
 der ausgelieferte globale STOP und `report_only` bleiben maßgeblich.
 
@@ -547,11 +606,18 @@ keinen universellen SQLite-Cache für rohe LLM-Prompts/-Antworten.
 Der Datensatz `configuration:admission:v1` in `authority_records` trägt den
 versionierten Typ `configuration_admission.v1`: Konfigurationsphase, Owner,
 Revision, laufende Ausführungen, fachlich wartende Issues, Entwurf und
-Wiederherstellungsstand der zwei nicht geheimen LLM-Dokumente. Nur der eigene
+Wiederherstellungsstand der zwei LLM-JSON-Dokumente und der Operator-Promptdateien. Nur der eigene
 CAS-Port ersetzt diesen Datensatz; die vorhandene Insert-only-Semantik von
 `put_authority_record` bleibt für andere Recordarten unverändert. Es gibt keine
 neue Datenbank und keine separate dauerhafte Konfigurationsquelle. Die
-kanonischen Einstellungen bleiben `llm.json` und `llm/defaults.json`.
+kanonischen Einstellungen bleiben `llm.json`, `llm/defaults.json` und die
+Dateien unter `llm/prompts/`.
+
+Die lokale Benutzer-/Tokenanlage übersetzt Namens- und Tokenkonflikte innerhalb
+der bestehenden SQLite-Transaktion in den vorhandenen Identityfehler. Der
+fehlgeschlagene Schreibauftrag wird vollständig zurückgerollt; eine teilweise
+angelegte Automation-Identität, neue Authority-Epoch oder Witnessfortschreibung
+bleibt nicht zurück. Sonstige Datenbankfehler behalten den State-Fehlervertrag.
 
 #### Standort und Dateien
 
@@ -1206,7 +1272,7 @@ Tabelle allein ersetzt keinen lebenden Lock oder eine fachliche Lease.
 `trees/` enthält Git-Worktrees. Read-only-Registrydiagnose legt keinen Store
 an. Workspacequarantäne und Cleanup gehören dem Manager, nicht der
 State-Retention. Konfiguration, Grenzen und Diagnose:
-[Workspacebetrieb](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/README_technical.md#gemeinsamer-worktree-manager-618).
+[Workspacebetrieb](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/README_technical.md#gemeinsamer-worktree-manager-618).
 
 **Backupgrenze:** `samuel retention backup` sichert diese separate Registry und
 die Worktrees nicht mit. Ein State-Restore muss bekannte Workspacewirkungen
@@ -1280,8 +1346,51 @@ Reconcile-STOP. Erst Quellenprüfung erlaubt Wirkung; Identity kann
 `recovery_pending` bleiben. Witness/DB nicht einzeln reparieren oder Epoch senken.
 Die Auditkette benötigt separat ihren ursprünglichen HMAC-Key; korrekte DB
 ersetzt keine falsche Audit-Keybindung. Details:
-[INSTALL](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/INSTALL.md), [ADR-0482](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/adr/0482-runtime-state-store.md) und
-[Persistenzreferenz](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/README_technical.md#15-persistenz).
+[INSTALL](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/INSTALL.md), [ADR-0482](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/adr/0482-runtime-state-store.md) und
+[Persistenzreferenz](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/README_technical.md#15-persistenz).
+
+Die interne #1090-Wartungsintegration verwendet dieselbe Backupfunktion mit
+`maintenance --target production --backup-before-transition`: Beide bestehenden
+Konfigurations-/Arbeitssperren bleiben während der Sicherung gehalten, und der
+neue Wartungszustand wird erst danach persistiert. Die Sicherung enthält den
+vorherigen Ruhezustand, keine neue Restore- oder Freigabeauthority. Ein bereits
+offener Wartungsvorgang darf diesen Sicherungsschritt nicht erneut ausführen.
+Seine Backupreferenz liegt im vorhandenen `maintenance`-Datensatz derselben
+Konfigurationsauthority, gemeinsam mit dem Pending-Zustand persistiert. Sie
+bleibt bei passender Wiederaufnahme erhalten, auch nach Ausgabeverlust vor
+Bereitschaft. Das ist weder ein neuer Backupkatalog noch eine neue Authority;
+die bestehende Managed-Backupregistrierung und unabhängige Artefaktprüfung gelten
+weiter. Erst ein erfolgreicher ausdrücklicher Production-Abschluss entfernt den
+offenen Wartungsdatensatz; das Backup selbst wird dadurch nicht gelöscht.
+Die Updatekopplung verwendet diese Zuordnung für die Dateisicherung. Ihre
+Fortsetzung verlangt mit `--resume-pending` unter denselben Sperren die passende
+weiterhin offene Wartung; ein abgeschlossener Vorgang wird nicht neu eröffnet.
+Die gesondert bestätigte Quellrücksicherung `update --restore-update` verwendet
+nach der geprüften Metadatenrücksicherung denselben `state restore`-Befehl im
+Quellimage. Sie ersetzt keine Authority-/Reconcileprüfung, gibt Retention nicht
+wieder frei und startet Production nicht automatisch. Alte lokale Sitzungen und
+Tokens werden nach dem bestehenden Restorevertrag widerrufen; lokale Identitäten
+können Recovery verlangen. Der aktuelle Witness und Auditbestand werden nicht
+aus der Dateisicherung überschrieben. Begonnene State-Restores werden über die
+vorhandenen Reconcile-/Supersessionbefehle behandelt, nicht als Fortsetzung der
+alten Updateauthority. Der [Operatorweg](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/INSTALL.md#kontrolliertes-oci-update-und-gebundene-fortsetzung-1090)
+weist die nötigen Fehlerfallschritte ausdrücklich aus.
+Für die Abnahme gelten die Wiederherstellung der frisch installierten Version
+und der [Lifecycle-Vertrag](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/CONTAINER_RELEASE_OPERATIONS.md#1090-beta-lifecycle-auftrag).
+Die folgende a34-Beobachtung dokumentiert den historischen Operatorpfad.
+
+Für den bestehenden a34-Operator-Restore benötigt eine SQLite-Backupdatei im
+WAL-Format ein privates beschreibbares Quellverzeichnis für SQLite-Hilfsdateien.
+Ein einzelnes read-only eingebundenes Backup unter einer ebenfalls schreibgeschützten
+Containerwurzel kann deshalb schon beim Öffnen scheitern. Das Original erhalten;
+bei Bedarf eine bytegleich geprüfte Arbeitskopie in einem privaten Operatorverzeichnis
+verwenden und ihren Digest vor und nach dem Restore prüfen. Die Backupbytes dürfen
+dabei unverändert und nur lesbar bleiben. Keine Journalmodusänderung am Original
+und kein Kopieren einer laufenden Runtime-DB als Ersatz für das SQLite-Backup.
+Ein isolierter a34-Komponententest mit einem vor Wartungsbeginn erstellten
+Schema-10-Backup bestätigt nur Annahme, erhaltenen Konfigurations-/Identitybestand
+und weiterhin erforderliche Reconciliation/Identity-Recovery; keinen vollständigen
+Release-Rückwechsel oder abgeschlossenen Recoveryweg.
 
 Retention besitzt Report, Grant/Activate, Suspend, globalen STOP, Plan und
 ausdrücklich beauftragtes Execute. Defaults: report_only und STOP, kein
@@ -1316,7 +1425,19 @@ unvollständigen dauerhaften Vorgang. Read-/Writefehler bleiben sperrend.
 Checkpoints, Operation-Intents, Approval-Authority und Workspaceverwaltung
 behalten ihre eigenen Prüfungen. Die Workflowprojektion zeigt History und
 bekannte PRs, erteilt jedoch keine Neustartfreigabe. Bedienung und Grenzen:
-[Expliziter Wiederanlauf](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/README_technical.md#expliziter-wiederanlauf-nach-einem-beendeten-versuch-920).
+[Expliziter Wiederanlauf](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/README_technical.md#expliziter-wiederanlauf-nach-einem-beendeten-versuch-920).
+
+#### Promptprofilbindung im bestehenden Konfigurationszustand (#878)
+
+`configuration_state.prompt_bindings` enthält je Issue das vorbereitete
+Prompt-/Routenmanifest, Bindungszeit und Planungskorrelation. Die bestehende
+Wiederanlaufauthority entscheidet, ob ein neuer Versuch eine Bindung erhalten
+darf. Alte Läufe ohne Bindung werden nicht still nachgebunden. Vor jedem
+LLM-Aufruf vergleicht die Runtime das geladene Manifest; ein Neustart mit
+abweichenden Prompts sperrt den Aufruf. Es entsteht keine neue SQLite-Tabelle
+und keine Kopie von Prompttexten in Lauf- oder Auditnachweisen. Der laufende
+Konfigurationsentwurf besitzt dagegen sein notwendiges geschütztes Vorherbild;
+es wird nach Abschluss entfernt. [Betrieb und Wiederherstellung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/agents/AGENT_PROMPTS_AND_INSTRUCTIONS.md#referenz-custom-und-laufbindung).
 
 ## Verwandte Wiki-Seiten
 
@@ -1329,77 +1450,78 @@ bekannte PRs, erteilt jedoch keine Neustartfreigabe. Bedienung und Grenzen:
 
 ### S.A.M.U.E.L. v2 — Technische Dokumentation
 
-- **Quelle:** [`docs/README_technical.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/README_technical.md)
+- **Quelle:** [`docs/README_technical.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/README_technical.md)
 - **Klasse:** Runtime-Referenz
 - **Pflegemodus:** manuell gepflegt
 - **Rolle:** primäre Quelle dieser Wiki-Projektion; die Wiki-Seite ist nicht autoritativ
 
 **Inhaltsweg:**
 
-- [1. Architektur-Prinzipien](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/README_technical.md#1-architektur-prinzipien)
-- [2. Bus + Middleware-Pipeline](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/README_technical.md#2-bus--middleware-pipeline)
-- [3. Bootstrap (12-Step Startup-Sequenz)](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/README_technical.md#3-bootstrap-12-step-startup-sequenz)
-- [4. Events (104) und Commands (20)](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/README_technical.md#4-events-104-und-commands-20)
-- [5. Workflow-Engine](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/README_technical.md#5-workflow-engine)
-- [6. Slice-Katalog (31 Slices)](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/README_technical.md#6-slice-katalog-31-slices)
-- [7. Adapter-Katalog](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/README_technical.md#7-adapter-katalog)
-- [8. LLM-Stack](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/README_technical.md#8-llm-stack)
-- [9. PR-Gates (13)](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/README_technical.md#9-pr-gates-13)
-- [10. Akzeptanzkriterien-Verifier](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/README_technical.md#10-akzeptanzkriterien-verifier)
-- [11. Self-Mode](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/README_technical.md#11-self-mode)
-- [12. Routing, Schedules und Budgets](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/README_technical.md#12-routing-schedules-und-budgets)
-- [13. Security-Model](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/README_technical.md#13-security-model)
-- [14. Audit-Trail](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/README_technical.md#14-audit-trail)
-- [15. Persistenz](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/README_technical.md#15-persistenz)
-- [16. CLI-Reference](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/README_technical.md#16-cli-reference)
-- [17. Dashboard-Reference](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/README_technical.md#17-dashboard-reference)
-- [18. API-Endpoints](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/README_technical.md#18-api-endpoints)
-- [19. Konfigurations-Dateien](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/README_technical.md#19-konfigurations-dateien)
-- [20. Deployment](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/README_technical.md#20-deployment)
-- [21. Entwicklung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/README_technical.md#21-entwicklung)
-- [22. Erweiterung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/README_technical.md#22-erweiterung)
-- [23. Deterministischer Wiki-Build](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/README_technical.md#23-deterministischer-wiki-build)
-- [24. Providerneutraler Git-Wiki-Publisher](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/README_technical.md#24-providerneutraler-git-wiki-publisher)
-- [25. Repositorywerkzeuge und zusätzliche Projektdateien](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/README_technical.md#25-repositorywerkzeuge-und-zus%C3%A4tzliche-projektdateien)
-- [Lizenz](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/README_technical.md#lizenz)
+- [1. Architektur-Prinzipien](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/README_technical.md#1-architektur-prinzipien)
+- [2. Bus + Middleware-Pipeline](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/README_technical.md#2-bus--middleware-pipeline)
+- [3. Bootstrap (12-Step Startup-Sequenz)](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/README_technical.md#3-bootstrap-12-step-startup-sequenz)
+- [4. Events (104) und Commands (20)](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/README_technical.md#4-events-104-und-commands-20)
+- [5. Workflow-Engine](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/README_technical.md#5-workflow-engine)
+- [6. Slice-Katalog (31 Slices)](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/README_technical.md#6-slice-katalog-31-slices)
+- [7. Adapter-Katalog](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/README_technical.md#7-adapter-katalog)
+- [8. LLM-Stack](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/README_technical.md#8-llm-stack)
+- [9. PR-Gates (13)](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/README_technical.md#9-pr-gates-13)
+- [10. Akzeptanzkriterien-Verifier](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/README_technical.md#10-akzeptanzkriterien-verifier)
+- [11. Self-Mode](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/README_technical.md#11-self-mode)
+- [12. Routing, Schedules und Budgets](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/README_technical.md#12-routing-schedules-und-budgets)
+- [13. Security-Model](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/README_technical.md#13-security-model)
+- [14. Audit-Trail](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/README_technical.md#14-audit-trail)
+- [15. Persistenz](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/README_technical.md#15-persistenz)
+- [16. CLI-Reference](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/README_technical.md#16-cli-reference)
+- [17. Dashboard-Reference](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/README_technical.md#17-dashboard-reference)
+- [18. API-Endpoints](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/README_technical.md#18-api-endpoints)
+- [19. Konfigurations-Dateien](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/README_technical.md#19-konfigurations-dateien)
+- [20. Deployment](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/README_technical.md#20-deployment)
+- [21. Entwicklung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/README_technical.md#21-entwicklung)
+- [22. Erweiterung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/README_technical.md#22-erweiterung)
+- [23. Deterministischer Wiki-Build](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/README_technical.md#23-deterministischer-wiki-build)
+- [24. Providerneutraler Git-Wiki-Publisher](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/README_technical.md#24-providerneutraler-git-wiki-publisher)
+- [25. Repositorywerkzeuge und zusätzliche Projektdateien](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/README_technical.md#25-repositorywerkzeuge-und-zus%C3%A4tzliche-projektdateien)
+- [Lizenz](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/README_technical.md#lizenz)
 
 ### Öffentlicher Extension-Datenvertrag
 
-- **Quelle:** [`docs/EXTENSION_CONTRACT.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/EXTENSION_CONTRACT.md)
+- **Quelle:** [`docs/EXTENSION_CONTRACT.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/EXTENSION_CONTRACT.md)
 - **Klasse:** Runtime-Referenz
 - **Pflegemodus:** manuell gepflegt
 - **Rolle:** primäre Quelle dieser Wiki-Projektion; die Wiki-Seite ist nicht autoritativ
 
 **Inhaltsweg:**
 
-- [Zweck und Produktgrenze](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/EXTENSION_CONTRACT.md#zweck-und-produktgrenze)
-- [Öffentliche Artefakte](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/EXTENSION_CONTRACT.md#%C3%B6ffentliche-artefakte)
-- [Konkrete Claimfamilie documentation.inventory.v1](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/EXTENSION_CONTRACT.md#konkrete-claimfamilie-documentationinventoryv1)
-- [Dashboard: Documentation Extension und Wiki](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/EXTENSION_CONTRACT.md#dashboard-documentation-extension-und-wiki)
-- [Operatorwahl und D08](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/EXTENSION_CONTRACT.md#operatorwahl-und-d08)
-- [Eingangs- und Datengrenzen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/EXTENSION_CONTRACT.md#eingangs--und-datengrenzen)
-- [Kompatibilität, Veröffentlichung und Lizenz](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/EXTENSION_CONTRACT.md#kompatibilit%C3%A4t-ver%C3%B6ffentlichung-und-lizenz)
-- [Qualificationgrenze](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/EXTENSION_CONTRACT.md#qualificationgrenze)
+- [Zweck und Produktgrenze](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/EXTENSION_CONTRACT.md#zweck-und-produktgrenze)
+- [Öffentliche Artefakte](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/EXTENSION_CONTRACT.md#%C3%B6ffentliche-artefakte)
+- [Konkrete Claimfamilie documentation.inventory.v1](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/EXTENSION_CONTRACT.md#konkrete-claimfamilie-documentationinventoryv1)
+- [Dashboard: Documentation Extension und Wiki](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/EXTENSION_CONTRACT.md#dashboard-documentation-extension-und-wiki)
+- [Operatorwahl und D08](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/EXTENSION_CONTRACT.md#operatorwahl-und-d08)
+- [Eingangs- und Datengrenzen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/EXTENSION_CONTRACT.md#eingangs--und-datengrenzen)
+- [Kompatibilität, Veröffentlichung und Lizenz](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/EXTENSION_CONTRACT.md#kompatibilit%C3%A4t-ver%C3%B6ffentlichung-und-lizenz)
+- [Qualificationgrenze](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/EXTENSION_CONTRACT.md#qualificationgrenze)
 
 ### SQLite-State: Zweck, Datenmodell und Betrieb
 
-- **Quelle:** [`docs/STATE_STORE.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/STATE_STORE.md)
+- **Quelle:** [`docs/STATE_STORE.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/STATE_STORE.md)
 - **Klasse:** Runtime-Referenz
 - **Pflegemodus:** manuell gepflegt
 - **Rolle:** primäre Quelle dieser Wiki-Projektion; die Wiki-Seite ist nicht autoritativ
 
 **Inhaltsweg:**
 
-- [Vom Auftrag zum wiederauffindbaren Ergebnis](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/STATE_STORE.md#vom-auftrag-zum-wiederauffindbaren-ergebnis)
-- [Neustart, Fehler und Recovery zuerst einordnen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/STATE_STORE.md#neustart-fehler-und-recovery-zuerst-einordnen)
-- [Zweck und Speichergrenzen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/STATE_STORE.md#zweck-und-speichergrenzen)
-- [Standort und Dateien](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/STATE_STORE.md#standort-und-dateien)
-- [Tabellen und Funktion](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/STATE_STORE.md#tabellen-und-funktion)
-- [Exakte SQL-Struktur](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/STATE_STORE.md#exakte-sql-struktur)
-- [Zweite Datenbank: Workspace-Registry](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/STATE_STORE.md#zweite-datenbank-workspace-registry)
-- [Konsistenz, Diagnose und öffentliche Ausgabe](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/STATE_STORE.md#konsistenz-diagnose-und-%C3%B6ffentliche-ausgabe)
-- [Migration, Backup, Restore und Aufbewahrung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/STATE_STORE.md#migration-backup-restore-und-aufbewahrung)
-- [Fachquellen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/STATE_STORE.md#fachquellen)
+- [Vom Auftrag zum wiederauffindbaren Ergebnis](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/STATE_STORE.md#vom-auftrag-zum-wiederauffindbaren-ergebnis)
+- [Neustart, Fehler und Recovery zuerst einordnen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/STATE_STORE.md#neustart-fehler-und-recovery-zuerst-einordnen)
+- [Zweck und Speichergrenzen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/STATE_STORE.md#zweck-und-speichergrenzen)
+- [Standort und Dateien](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/STATE_STORE.md#standort-und-dateien)
+- [Tabellen und Funktion](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/STATE_STORE.md#tabellen-und-funktion)
+- [Exakte SQL-Struktur](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/STATE_STORE.md#exakte-sql-struktur)
+- [Zweite Datenbank: Workspace-Registry](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/STATE_STORE.md#zweite-datenbank-workspace-registry)
+- [Konsistenz, Diagnose und öffentliche Ausgabe](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/STATE_STORE.md#konsistenz-diagnose-und-%C3%B6ffentliche-ausgabe)
+- [Migration, Backup, Restore und Aufbewahrung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/STATE_STORE.md#migration-backup-restore-und-aufbewahrung)
+- [Fachquellen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/STATE_STORE.md#fachquellen)
+- [Promptprofilbindung im bestehenden Konfigurationszustand (#878)](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/STATE_STORE.md#promptprofilbindung-im-bestehenden-konfigurationszustand-878)
 
 ## Aussagegrenze
 

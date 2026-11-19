@@ -3,10 +3,10 @@
 
 > **Nicht autoritative Wiki-Projektion.** Code, ausgelieferte Konfiguration,
 > gebundene Resolver und aktive Quelldokumente bleiben maßgeblich.
-> Subject: `example-owner/S.A.M.U.E.L@f383bccc84a82c9518d07230b6b8b31f010a179c` · Buildstand: `2026-11-06T20:27:10Z`
-> Dokumentvertrag: `sha256:0425bd5d89adabef919fc82fa0f9a77bfc2850c3fba966cc27cfc77cc318fadb` · Quelldigest: `sha256:3f9c5753048f1ae02c5d5633c7bde2646d47a5129d7f82b3d9fe8375e327f2e5`
+> Subject: `example-owner/S.A.M.U.E.L@8498b40fda3cd3b003cad19c29ff801abfcd4ecf` · Buildstand: `2026-11-19T12:25:35Z`
+> Dokumentvertrag: `sha256:4ea887e1393f28dd685ecf85ba1c6fac13ac6daba2ac90ffc5f86dfaaff8aa48` · Quelldigest: `sha256:1b82ab1452c694f527ebb9682abb8a845eadf2d05a8dd454eff18e7e3c99c353`
 
-[Startseite](Home) · [Dokumentstatus](Document-Status) · [Quellenvertrag](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/capabilities/document-contract.json)
+[Startseite](Home) · [Dokumentstatus](Document-Status) · [Quellenvertrag](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/capabilities/document-contract.json)
 
 ## Aufgabe dieser Seite
 
@@ -16,7 +16,7 @@ Verfügbare, ausgelieferte und effektiv aktive Werte samt ihrer Code- und Config
 
 ## Kerninhalt
 
-> **Quellengebundener Abschnitt:** [`docs/RUNTIME_REFERENCE.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/RUNTIME_REFERENCE.md#quellen--und-statusmodell) · Runtime-Referenz · `wiki.configuration.status-model`
+> **Quellengebundener Abschnitt:** [`docs/RUNTIME_REFERENCE.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/RUNTIME_REFERENCE.md#quellen--und-statusmodell) · Runtime-Referenz · `wiki.configuration.status-model`
 
 ### Quellen- und Statusmodell
 
@@ -47,7 +47,7 @@ effektiv aktiver Wert ausgegeben.
 
 Fact-Digest: `sha256:7a3c5fe224cb75893dd0bf810e366b7db4e62090d125422772e54bcaba1e8e1d`
 
-> **Quellengebundener Abschnitt:** [`docs/README_technical.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/README_technical.md#llm-konfiguration-zustaendigkeit-und-prioritaet) · Runtime-Referenz · `wiki.configuration.llm-priority`
+> **Quellengebundener Abschnitt:** [`docs/README_technical.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/README_technical.md#llm-konfiguration-zustaendigkeit-und-prioritaet) · Runtime-Referenz · `wiki.configuration.llm-priority`
 
 ### LLM-Konfiguration: Zustaendigkeit und Prioritaet
 
@@ -96,8 +96,13 @@ Exceptiontext; fehlende Benchmarks bleiben ausdrücklich advisory.
 
 Vor einem Operator-Freeze werden die fünf effektiven Routen samt Provider,
 Modell, Fallback, Timeout, Outputlimit, Workflowbudget und Promptdatei
-secretfrei ausgelesen und an den Config-Digest gebunden. Änderungen erfordern
-einen Neustart und einen neuen Subject; Catalog-, Benchmark- oder
+secretfrei ausgelesen und an den Config-Digest gebunden. Für normale spätere
+LLM-Änderungen verwendet der Operator die exklusive Konfigurationssitzung:
+Erst bei abgeschlossenen Vorgängen kann ein Entwurf geprüft und der vollständig
+vorbereitete Adaptergraph ohne Dienstneustart aktiviert werden. Die neue
+Konfiguration gilt für neue Subjects; offene oder wartende Subjects werden
+nicht umgebunden. Direkte Datei-/Umgebungsänderungen außerhalb dieses Pfads
+aktivieren keinen solchen Graphwechsel. Catalog-, Benchmark- oder
 Connection-Test-Ergebnisse überschreiben keine Route und autorisieren keinen
 stillen Laufzeitfallback.
 
@@ -107,7 +112,7 @@ und Ollama-Adapter. Ohne Override verwenden beide weiterhin 120 Sekunden.
 
 ---
 
-> **Quellengebundener Abschnitt:** [`docs/EXTENSION_CONTRACT.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/EXTENSION_CONTRACT.md#dashboard-documentation-extension-und-wiki) · Runtime-Referenz · `wiki.configuration.documentation-extension`
+> **Quellengebundener Abschnitt:** [`docs/EXTENSION_CONTRACT.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/EXTENSION_CONTRACT.md#dashboard-documentation-extension-und-wiki) · Runtime-Referenz · `wiki.configuration.documentation-extension`
 
 ### Dashboard: Documentation Extension und Wiki
 
@@ -130,7 +135,7 @@ Für den normalen Installationstest kann die Extension im ausgelieferten
 Zustand bleiben: **Aktiviert aus**, **Erforderlich aus**, Manifestpfad leer.
 Die Einstellung ist nur im expliziten Setup-/Rekonfigurationsmodus editierbar.
 Das Vorgehen für Stop, Setup, Speichern und Produktionsneustart steht in der
-[Installationsanleitung, Abschnitt 4.3](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/INSTALL.md#43-dashboard-rekonfiguration-und-produktions-freeze).
+[Installationsanleitung, Abschnitt 4.3](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/INSTALL.md#43-dashboard-rekonfiguration-und-produktions-freeze).
 Die Inventarisierung erfordert zusätzlich einen separat bereitgestellten
 Consumer, eine commitgebundene Dokument-Policy und die ausdrücklichen
 Prepare-/Consumer-/Validate-/Publish-Schritte aus demselben Abschnitt.
@@ -143,14 +148,14 @@ Das **Repository-Wiki** hat einen eigenen Build- und Publikationsweg. Es wird
 aus der gepflegten Repository-Dokumentation erzeugt und benötigt diese
 Extension nicht. Die lokale Ausgabe entsteht mit `python tools/wiki.py build`;
 Gitea-/GitHub-Wiki werden anschließend separat mit `tools/wiki_publish.py`
-veröffentlicht. Anleitung: [Installation, Abschnitt 12.2](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/INSTALL.md#122-lokales-wiki-und-externer-publisher)
-und [technische Referenz, Abschnitt 23](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/README_technical.md#23-deterministischer-wiki-build).
+veröffentlicht. Anleitung: [Installation, Abschnitt 12.2](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/INSTALL.md#122-lokales-wiki-und-externer-publisher)
+und [technische Referenz, Abschnitt 23](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/README_technical.md#23-deterministischer-wiki-build).
 
-> **Quellengebundener Abschnitt:** [`docs/DASHBOARD.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/DASHBOARD.md#einrichtung-und-settings-in-den-aufnahmen) · Runtime-Referenz · `wiki.configuration.real-settings-captures`
+> **Quellengebundener Abschnitt:** [`docs/DASHBOARD.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/DASHBOARD.md#einrichtung-und-settings-in-den-aufnahmen) · Runtime-Referenz · `wiki.configuration.real-settings-captures`
 
 ### Einrichtung und Settings in den Aufnahmen
 
-> ![Reale Operator-Konfiguration im eingefrorenen Produktionsmodus](https://raw.githubusercontent.com/Alexander-Benesch/S.A.M.U.E.L./f383bccc84a82c9518d07230b6b8b31f010a179c/docs/images/product-captures/settings-production-freeze-a29.png)
+> ![Reale Operator-Konfiguration im eingefrorenen Produktionsmodus](https://raw.githubusercontent.com/Alexander-Benesch/S.A.M.U.E.L./8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/images/product-captures/settings-production-freeze-a29.png)
 >
 > *Eingefrorene Operator-Konfiguration. Die Aufnahme zeigt den gespeicherten und wirksamen Stand, keine Schreibaktion.*
 
@@ -162,28 +167,61 @@ Setupmodus, erfolgreicher Speicherung und anschließendem Recreate fehlen. Diese
 
 | Aufnahme | Sichtbare Aussage / Fachkapitel |
 |---|---|
-| [Vorhandene Konfiguration, Production-Freeze und passiver Projektzugriff.](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/images/product-captures/setup-readonly-project-summary-a29.png) | [Einrichtung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/DASHBOARD.md#einrichtung-required-check-projekt-und-testpolicy): vorhandene Konfiguration, Required Check und passiver Projektzugriff. |
-| [SCM-/Projektfelder; interne Serveradresse geschwärzt.](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/images/product-captures/setup-project-fields-a29.png) | [Einrichtung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/DASHBOARD.md#einrichtung-required-check-projekt-und-testpolicy): SCM/Zielprojekt/Identitäten; interne Serveradresse und private Repositoryzuordnung geschwärzt. |
-| [Provider-/Modell-/URL-Eingabe; API-Key ist nur Platzhalter.](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/images/product-captures/setup-llm-fields-a29.png) | [LLM Default](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/DASHBOARD.md#llm-default--fallback): DeepSeek, freies Modellfeld und lokale URL; keine Providerprobe belegt. |
-| [Speicherbereich und expliziter unbestätigter Save; keine Speicherung ausgeführt.](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/images/product-captures/setup-save-fields-a29.png) | [Einrichtung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/DASHBOARD.md#einrichtung-required-check-projekt-und-testpolicy): Geheimnisplatzhalter und ausdrücklicher unbestätigter Save; kein Save ausgeführt. |
-| [Documentation Extension disabled; Auswahl publiziert kein Wiki.](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/images/product-captures/settings-documentation-extension-a29.png) | [Documentation Extension](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/DASHBOARD.md#documentation-extension): gespeichert/wirksam disabled; Auswahl ist kein Wiki-Publish. |
-| [Featureflags; Auto-Merge und Expected-Head-Qualification ausgeschaltet.](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/images/product-captures/settings-feature-flags-a29.png) | [Feature Flags](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/DASHBOARD.md#feature-flags-labels-und-dlq): Auto-Merge und Expected-Head-Qualification off; eingeschalteter Flag belegt keinen fehlenden Consumer. |
-| [Labelsynchronisierung als reale SCM-Aktion; nicht ausgeführt.](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/images/product-captures/settings-label-sync-a29.png) | [Labels](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/DASHBOARD.md#feature-flags-labels-und-dlq): native Synchronisierung hat SCM-Wirkung; Button wurde für die Dokumentation nicht betätigt. |
-| [Leere Dead-Letter-Queue; Replay ist kein rein lesender Refresh.](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/images/product-captures/settings-dlq-empty-a29.png) | [DLQ](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/DASHBOARD.md#feature-flags-labels-und-dlq): leer; Replay kann Subscriberwirkungen auslösen. |
-| [Default/Fallback-Editor; sichtbarer Button beweist keine Schreibfreigabe.](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/images/product-captures/settings-default-fallback-a29.png) | [Default/Fallback](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/DASHBOARD.md#llm-default--fallback): Default deepseek; `openrouter, ollama` im Feld ist kein nachgewiesener ausgeführter Fallback. |
-| [Task-/Promptzuordnung mit Paketscope; evaluation ist kein produktiver LLM-Consumer.](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/images/product-captures/settings-task-prompts-a29.png) | [Tasks](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/DASHBOARD.md#llm-task-configuration) und [Prompts](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/DASHBOARD.md#schedule-und-systemprompt): package-Scope; `evaluation` in der Anzeige belegt keinen produktiven LLM-Aufruf. |
-| [Legacy-API-Key-Modus; kein local-identity-Cutover nachgewiesen.](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/images/product-captures/settings-legacy-identity-a29.png) | [Identitäten](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/DASHBOARD.md#identit%C3%A4ten-und-sitzungen): Legacy-API-Key-Modus, keine lokale Benutzer-/Sessionverwaltung im Bild. |
-| [Providercredential-Präsenz und URL-only; keine Schlüsselwerte.](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/images/product-captures/provider-key-presence-a29.png) | [API Keys](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/DASHBOARD.md#api-keys-und-transfer-warnungen): configured, missing und url_only; nur Variablennamen/URLs, keine Secretwerte. |
-| [Transferwarnungen; Kontoguthaben aus dem oberen Bildteil ausgeschlossen.](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/images/product-captures/provider-transfer-warnings-a29.png) | [Transferwarnungen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/DASHBOARD.md#api-keys-und-transfer-warnungen): technische Providerhinweise; Kontoguthaben aus dem Original bewusst nicht übernommen. |
+| [Vorhandene Konfiguration, Production-Freeze und passiver Projektzugriff.](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/images/product-captures/setup-readonly-project-summary-a29.png) | [Einrichtung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/DASHBOARD.md#einrichtung-required-check-projekt-und-testpolicy): vorhandene Konfiguration, Required Check und passiver Projektzugriff. |
+| [SCM-/Projektfelder; interne Serveradresse geschwärzt.](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/images/product-captures/setup-project-fields-a29.png) | [Einrichtung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/DASHBOARD.md#einrichtung-required-check-projekt-und-testpolicy): SCM/Zielprojekt/Identitäten; interne Serveradresse und private Repositoryzuordnung geschwärzt. |
+| [Provider-/Modell-/URL-Eingabe; API-Key ist nur Platzhalter.](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/images/product-captures/setup-llm-fields-a29.png) | [LLM Default](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/DASHBOARD.md#llm-default--fallback): DeepSeek, freies Modellfeld und lokale URL; keine Providerprobe belegt. |
+| [Speicherbereich und expliziter unbestätigter Save; keine Speicherung ausgeführt.](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/images/product-captures/setup-save-fields-a29.png) | [Einrichtung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/DASHBOARD.md#einrichtung-required-check-projekt-und-testpolicy): Geheimnisplatzhalter und ausdrücklicher unbestätigter Save; kein Save ausgeführt. |
+| [Documentation Extension disabled; Auswahl publiziert kein Wiki.](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/images/product-captures/settings-documentation-extension-a29.png) | [Documentation Extension](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/DASHBOARD.md#documentation-extension): gespeichert/wirksam disabled; Auswahl ist kein Wiki-Publish. |
+| [Featureflags; Auto-Merge und Expected-Head-Qualification ausgeschaltet.](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/images/product-captures/settings-feature-flags-a29.png) | [Feature Flags](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/DASHBOARD.md#feature-flags-labels-und-dlq): Auto-Merge und Expected-Head-Qualification off; eingeschalteter Flag belegt keinen fehlenden Consumer. |
+| [Labelsynchronisierung als reale SCM-Aktion; nicht ausgeführt.](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/images/product-captures/settings-label-sync-a29.png) | [Labels](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/DASHBOARD.md#feature-flags-labels-und-dlq): native Synchronisierung hat SCM-Wirkung; Button wurde für die Dokumentation nicht betätigt. |
+| [Leere Dead-Letter-Queue; Replay ist kein rein lesender Refresh.](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/images/product-captures/settings-dlq-empty-a29.png) | [DLQ](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/DASHBOARD.md#feature-flags-labels-und-dlq): leer; Replay kann Subscriberwirkungen auslösen. |
+| [Default/Fallback-Editor; sichtbarer Button beweist keine Schreibfreigabe.](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/images/product-captures/settings-default-fallback-a29.png) | [Default/Fallback](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/DASHBOARD.md#llm-default--fallback): Default deepseek; `openrouter, ollama` im Feld ist kein nachgewiesener ausgeführter Fallback. |
+| [Task-/Promptzuordnung mit Paketscope; evaluation ist kein produktiver LLM-Consumer.](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/images/product-captures/settings-task-prompts-a29.png) | [Tasks](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/DASHBOARD.md#llm-task-configuration) und [Prompts](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/DASHBOARD.md#schedule-und-systemprompt): package-Scope; `evaluation` in der Anzeige belegt keinen produktiven LLM-Aufruf. |
+| [Legacy-API-Key-Modus; kein local-identity-Cutover nachgewiesen.](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/images/product-captures/settings-legacy-identity-a29.png) | [Identitäten](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/DASHBOARD.md#identit%C3%A4ten-und-sitzungen): Legacy-API-Key-Modus, keine lokale Benutzer-/Sessionverwaltung im Bild. |
+| [Providercredential-Präsenz und URL-only; keine Schlüsselwerte.](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/images/product-captures/provider-key-presence-a29.png) | [API Keys](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/DASHBOARD.md#api-keys-und-transfer-warnungen): configured, missing und url_only; nur Variablennamen/URLs, keine Secretwerte. |
+| [Transferwarnungen; Kontoguthaben aus dem oberen Bildteil ausgeschlossen.](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/images/product-captures/provider-transfer-warnings-a29.png) | [Transferwarnungen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/DASHBOARD.md#api-keys-und-transfer-warnungen): technische Providerhinweise; Kontoguthaben aus dem Original bewusst nicht übernommen. |
 
-> **Quellengebundener Abschnitt:** [`docs/INSTALL.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/INSTALL.md#43-dashboard-rekonfiguration-und-produktions-freeze) · Betrieb · `wiki.configuration.exclusive-llm-mode`
+> **Quellengebundener Abschnitt:** [`docs/INSTALL.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/INSTALL.md#43-dashboard-rekonfiguration-und-produktions-freeze) · Betrieb · `wiki.configuration.exclusive-llm-mode`
 
 ### 4.3 Dashboard-Rekonfiguration und Produktions-Freeze
+
+Kann der State für die Identitätsprüfung nicht gelesen oder aktualisiert
+werden, weist das Dashboard geschützte Anfragen mit HTTP 503 und dem
+State-Fehlercode ab. Die angeforderte Aktion wird nicht ausgeführt; es gibt
+keinen Wechsel auf einen anderen Authentisierungsweg und keine automatische
+Wiederholung einer Änderung. Nach Behebung des Fehlers die Ansicht neu laden
+und den vorhandenen Konfigurationszustand prüfen, bevor eine Aktion erneut
+ausgelöst wird.
+
+Die Zeitzone kann im vorhandenen Einrichtungstab als IANA-Name gespeichert
+werden. Der Setupweg erhält die übrigen Werte in `config/agent.json` und
+verweigert ungültige Zonen ohne Teilspeicherung. Dafür gelten die allgemeinen
+Setup-/Production-Grenzen; eine normale LLM-Konfigurationssitzung öffnet diesen
+Schreibweg nicht. Der abschließende Operator-Start lädt die gespeicherte Zone.
+Ein wiederholtes `setup --non-interactive` erhält diese Zone. Ein ausdrücklich
+gesetztes `TZ` in `.env` beziehungsweise der Operatorumgebung hat weiterhin
+Vorrang; nur ohne gespeicherte oder explizite Zone wird die Hostzone verwendet.
+Eine unlesbare oder strukturell ungültige vorhandene `agent.json` stoppt Setup
+vor der Speicherung.
+
+Nach dem Speichern der SCM-Verbindung können die Workflowlabels über
+**Settings → Labels auf SCM synchronisieren** ausdrücklich angelegt werden.
+Die Aktion nutzt die gespeicherte Verbindung im selben Setup-Prozess; dafür
+ist kein zusätzlicher CLI-Aufruf oder Setup-Neustart erforderlich. Sie benötigt
+die bestehende Operatorberechtigung und ist im Production-Modus gesperrt.
+
+Ein im Dashboard angezeigter offener Host-Moduswechsel wird ausschließlich
+über den gebundenen lokalen Operatorweg abgeschlossen. Das Übernehmen oder
+Verwerfen eines LLM-/Promptentwurfs beendet diese Wartung nicht. Die technische
+Wartungssperre aus #1090 ist im erweiterten manifestgebundenen OCI-Installer
+mit Stopp, Start und Readiness verbunden. Dafür den `setup`-/`start`-Weg aus
+Abschnitt 9.1 verwenden; ältere veröffentlichte Kits behalten ihren bisherigen
+Bedienweg. Dies ist keine rückwirkende a34- oder Releasequalifikation.
 
 Nach einem gescheiterten Versuch kann der Operator diesen im Workflowdetail
 mit Begründung sicher beenden. Erst dann und ohne sonstige offene Arbeit sind
 LLM-Änderungen möglich; anschließend beginnt **Neu planen** einen eigenen
-Versuch mit neuer Freigabe. [Wiederanlaufbedienung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/DASHBOARD.md#versuch-beenden-neu-planen-oder-technisch-fortsetzen-920).
+Versuch mit neuer Freigabe. [Wiederanlaufbedienung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/DASHBOARD.md#versuch-beenden-neu-planen-oder-technisch-fortsetzen-920).
 
 
 Der normale Dashboardprozess bleibt im Modus `production`. Für die laufende
@@ -220,15 +258,31 @@ Die erste Auslieferung dieses Mechanismus benötigt einen regulären Neustart al
 Prozesse auf demselben neuen Code. Ein gemischter Betrieb mit alten Binärständen
 ist nicht unterstützt. Alle Prozesse einer Installation müssen dieselben
 Konfigurationsdateien und denselben Authority-State verwenden. Der Compose-
-Produktionscontainer bindet nur `llm.json` und `llm/defaults.json` zusätzlich
-schreibbar ein; die übrige Konfiguration bleibt read-only. Lokal benötigt der
-Dienst Schreibrechte auf genau diese beiden vorhandenen Dateien. `.env`,
-Promptinhalte, Security-/Feature-Einstellungen und Workflowbudgets sind kein
+Produktionscontainer bindet `llm.json`, `llm/defaults.json` und `llm/prompts/`
+für diese Bearbeitung schreibbar ein; die übrige Konfiguration bleibt read-only.
+Lokal benötigt der Dienst Schreibrechte auf diese vorhandenen Konfigurationsdateien
+und den Promptordner. `.env` bleibt außerhalb der ConfigurationSession.
+Promptinhalte können innerhalb derselben Konfigurationssitzung bearbeitet,
+geprüft und aktiviert werden. Benutzerdefinierte Prompts sind sichtbar
+gekennzeichnet, ohne verpflichtenden LLM-Probelauf. Beim Öffnen oder Wechseln
+der Promptebene bleiben Textfeld und Schreibaktionen bis zum erfolgreichen Laden
+gesperrt. Verspätete Antworten einer vorherigen Ansicht oder Ebene werden verworfen.
+Auch während Save, Reset oder Referenzwiederherstellung bleiben Text, Name, Ebene
+und Schreibaktionen gesperrt. Ein abgewiesener Auftrag erhält die Eingabe für
+eine bewusste Wiederholung; seine Antwort verändert keinen neu geöffneten Dialog.
+Bei einem Ladefehler bleibt die Bearbeitung gesperrt; Ansicht oder Ebene erneut
+öffnen und den geladenen Inhalt prüfen. [Laufbindung und Rückkehr zur Referenz](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/agents/AGENT_PROMPTS_AND_INSTRUCTIONS.md#referenz-custom-und-laufbindung).
+Security-/Feature-Einstellungen und Workflowbudgets sind kein
 Bestandteil dieser Bearbeitung. Das Setup bleibt der Erstinstallationsweg;
 die bestehenden Setupfunktionen für andere Bereiche werden hier nicht erweitert.
 
 Das Setupformular sperrt seine Eingaben, bis der Status Schreibberechtigung
 bestätigt; in Production und bei fehlender Berechtigung bleiben sie gesperrt.
+Der Server schützt den gesamten Setup-Schreibvorgang zusätzlich mit der
+gemeinsamen Konfigurationssperre. Bei aktiver Arbeit, einem parallelen
+Schreibvorgang oder einer nicht abgeschlossenen Konfigurationssitzung wird
+Speichern mit HTTP 409 abgewiesen. Nach dem ausdrücklichen Abschluss des
+blockierenden Vorgangs den Status neu laden und die Änderung erneut prüfen.
 Bei einem abgewiesenen Save erhält die bestehende Fehleranzeige den Fokus und
 wird in den sichtbaren Bereich gescrollt. Backenddetails wie ein leerer
 `SCM_REQUIRED_STATUS_CONTEXT` bleiben sichtbar; Fehler erlauben keine
@@ -248,6 +302,21 @@ lokalen Setup-Prozess starten. Bei einer lokalen Installation genügt:
 samuel dashboard --host 127.0.0.1 --configuration-mode setup
 ```
 
+Für die #1090-OCI-Installation den aufbewahrten Bootstrap verwenden:
+
+```bash
+sudo bash /pfad/zum/geprüften-bootstrap/tools/samuel-container setup
+# Allgemeine Einstellungen im Dashboard prüfen und ausdrücklich speichern.
+sudo bash /pfad/zum/geprüften-bootstrap/tools/samuel-container start
+```
+
+Bei abweichendem Installationspräfix beide Male denselben `--root` ergänzen.
+Der Installer führt die Moduswechsel erst nach Zulassungsprüfung durch.
+LLM-/Promptänderungen innerhalb der ConfigurationSession benötigen diese
+Hostaufrufe nicht. Die folgende direkte Composeform ist ausschließlich ein
+technischer Bestandsweg für Quellcheckouts und ältere Kits; sie ersetzt weder
+die Wartungszulassung noch den normalen Operatorweg der #1090-Installation.
+
 Für Compose ist `SAMUEL_ENV_FILE` die dauerhafte Quelle der Umgebungswerte.
 Der Produktionscontainer importiert sie beim Start über `env_file`, ohne die
 Datei im Container einzubinden. Nur der getrennte Setup-Lauf bindet dieselbe
@@ -262,10 +331,17 @@ SAMUEL_DASHBOARD_BIND=127.0.0.1 \
 docker compose up -d --force-recreate samuel
 ```
 
-Die Setup-Override-Datei bindet die beiden Operator-Konfigurationsquellen
-gezielt mit `rw` ein; Daten und Workspaces bleiben dieselben. Der anschließende
-Produktionscontainer importiert die gespeicherte `SAMUEL_ENV_FILE` erneut und
-bindet `config` bis auf die beiden genannten LLM-Dateien read-only ein. Setupänderungen werden nicht
+Die Setup-Override-Datei ersetzt die Produktionsmounts vollständig: `.env` und
+`config` sind schreibbar, ohne einzelne JSON-Dateimounts, die atomare
+Dateiersetzung verhindern. Daten, Logs, Backups und Workspaces bleiben an
+dieselben Hostpfade gebunden. Registrierte Projekt-/Toolchain-Overlays werden
+vom Installer anschließend ergänzt und bleiben auch im Setup erhalten.
+Der anschließende Produktionscontainer importiert die gespeicherte
+`SAMUEL_ENV_FILE` erneut und bindet `config` read-only ein. Schreibbar bleiben
+nur `llm.json`, `llm/defaults.json` und `llm/prompts/` für den exklusiven
+Dashboard-Konfigurationsmodus. Der Installer legt den Promptordner vor dem
+Containerstart mit Eigentümer und privaten Rechten der Runtime an.
+Setupänderungen werden nicht
 in den laufenden Dashboardprozess übernommen; es gibt keinen zweiten
 Settingsstore. Ein read-only Bind-Mount verhindert Containerwrites, aber keine
 Änderungen durch den Host. Der Watch-Pfad lädt generische JSON-Werte pro Scan
@@ -368,8 +444,68 @@ und keinen Wiki-Build. Für den normalen Installationstest bleiben **Aktiviert**
 und **Erforderlich** ausgeschaltet. Contractdateien und Credentials werden
 getrennt provisioniert; der erste Contract benötigt selbst keine Credentials.
 Die Felder unter **Settings → Documentation Extension** erklärt die
-[Dashboard-Anleitung im Extension-Datenvertrag](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/EXTENSION_CONTRACT.md#dashboard-documentation-extension-und-wiki).
-Der unabhängige Repository-Wiki-Weg steht in [Abschnitt 12.2](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/INSTALL.md#122-lokales-wiki-und-externer-publisher).
+[Dashboard-Anleitung im Extension-Datenvertrag](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/EXTENSION_CONTRACT.md#dashboard-documentation-extension-und-wiki).
+Der unabhängige Repository-Wiki-Weg steht in [Abschnitt 12.2](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/INSTALL.md#122-lokales-wiki-und-externer-publisher).
+
+> **Quellengebundener Abschnitt:** [`docs/agents/AGENT_PROMPTS_AND_INSTRUCTIONS.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/agents/AGENT_PROMPTS_AND_INSTRUCTIONS.md#vorhandene-operatorprofile-nutzen) · Runtime-Referenz · `wiki.configuration.bound-prompt-profiles`
+
+### Vorhandene Operatorprofile nutzen
+
+Im Konfigurationstab **Konfiguration bearbeiten** wählen. Der bestehende
+Leerlaufguard verlangt abgeschlossene Vorgänge, auch wenn ein LLM gerade auf
+eine Freigabe wartet. Im Taskeditor öffnet **Edit** den Promptentwurf; `generic`,
+`provider:<name>` und `model:<id>` wählen die vorhandene Ebene. Eigene Dateinamen
+bleiben über `system_prompt` und `system_prompt_by_provider` zuweisbar.
+Speichern im Editor verändert zunächst nur den Entwurf. Die Vorschau zeigt alle
+Task-/Zeitfenster-/Fallbackrouten mit Quelle, Prüfsumme und Klassifikation;
+**Übernehmen und Betrieb fortsetzen** aktiviert den vorbereiteten Adaptergraphen.
+**Verwerfen** beziehungsweise **Vorherigen Stand wiederherstellen** verwenden
+die bestehende dauerhafte Konfigurationssitzung. Es entsteht kein Profildienst.
+
+Anpassbar sind Erklärungssprache, Arbeitsstil, Qualitätshinweise und Hinweise
+für Modelle oder Worker. Technische Feldnamen, Acceptance-Typen, Patch-/Review-
+schema, Scope-/Pfadregeln, Gates und Freigabeauthority bleiben durch die
+Consumer im Code geschützt. Die Prosa kann widersprechen; ihre Antworten
+müssen trotzdem die vorhandenen Validatoren passieren. Es gibt keinen
+semantischen Nachweis, dass frei formulierte Guidance geeignet ist.
+Workerhinweise erzeugen keinen Execution-Adapter und qualifizieren keine
+Isolationsgrenze. Sprache/Worker erhalten keine zusätzliche Resolverebene.
+
+#### Referenz, Custom und Laufbindung
+
+`reference` bezeichnet die unveränderte ausgelieferte Task-/Promptzuordnung
+mit Packagequelle. Andere Quellen, Dateizuordnungen oder Providerzuordnungen
+sind `custom`. Beides ist **kein automatischer Qualitätsnachweis**;
+`qualification: not_established` übernimmt keinen Goldenclaim. Technische
+Validierung erlaubt die Aktivierung eigener Prompts ohne verpflichtenden
+LLM-Probelauf. Verbindungstest und Modell-/Profilqualität sind verschiedene
+Nachweise. Reale Rollenproben bleiben Teil der gebündelten Live-Abnahme.
+
+Bei neuer Planung speichert der vorhandene Autoritätszustand ein Manifest der
+vorbereiteten Task-, Provider-, Modell-, Zeitfenster- und Fallbackkombinationen,
+Quellen, Inhaltsprüfsummen, Vertragsidentität und Bindungszeit. Bestehende
+Schedules/Fallbacks dürfen innerhalb dieses Manifests wechseln. Nach Neustart
+muss der geladene Graph zur gespeicherten Laufbindung passen. Abweichung oder
+fehlende historische Bindung sperrt den nächsten LLM-Aufruf mit
+`prompt_binding_mismatch`: bisherigen Stand wiederherstellen oder Versuch
+beenden und neu planen. Ein alter Fehlversuch wird dadurch nicht repariert.
+
+Pro physischem Aufruf erfasst der vorhandene Meteringpfad die tatsächliche
+Quelle und `effective_messages_sha256` nach Promptzusammensetzung; dynamische
+Handleranweisungen sind eingeschlossen. Eine bereits vom Aufrufer gelieferte
+Systemnachricht behält Vorrang und wird als `caller/custom` ausgewiesen.
+Erfolgreiche Antworten tragen diese Metadaten in `LLMCallCompleted`, Fehler im
+bestehenden AuditEvent mit `action: llm_call_failed`. Prompttexte werden nicht
+zusätzlich ins Audit kopiert. Die Review-eigene Promptprüfsumme behält ihre
+bisherige Bedeutung. `samuel-prompt-contract/1` identifiziert diesen Vertrag;
+Änderungen seiner Semantik benötigen eine neue Vertragsversion.
+
+**Override entfernen** gibt die nächstniedrigere Quelle frei; das muss noch
+nicht das Package sein. **Referenz für Aufgabe wiederherstellen** setzt die
+Task-/Schedule-Promptzuordnung zurück und entfernt Overrides für deren
+Referenzdatei. Das kann andere Tasks mit derselben Datei betreffen; die
+Vorschau zeigt die Routen vor Übernahme. Laufende Vorgänge erhalten keine neue
+Bindung. Frühere Nachweise bleiben ihrem ursprünglichen Stand zugeordnet.
 
 ## Verwandte Wiki-Seiten
 
@@ -383,24 +519,24 @@ Der unabhängige Repository-Wiki-Weg steht in [Abschnitt 12.2](https://github.co
 
 ### S.A.M.U.E.L. — Generierte Runtime-Referenz
 
-- **Quelle:** [`docs/RUNTIME_REFERENCE.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/RUNTIME_REFERENCE.md)
+- **Quelle:** [`docs/RUNTIME_REFERENCE.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/RUNTIME_REFERENCE.md)
 - **Klasse:** Runtime-Referenz
 - **Pflegemodus:** deterministisch generiert
 - **Rolle:** primäre Quelle dieser Wiki-Projektion; die Wiki-Seite ist nicht autoritativ
 
 **Inhaltsweg:**
 
-- [Quellen- und Statusmodell](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/RUNTIME_REFERENCE.md#quellen--und-statusmodell)
-- [Runtime-Inventar](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/RUNTIME_REFERENCE.md#runtime-inventar)
-- [AC-Tags](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/RUNTIME_REFERENCE.md#ac-tags)
-- [Gates und ausgelieferte Profile](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/RUNTIME_REFERENCE.md#gates-und-ausgelieferte-profile)
-- [Schwellen und Gewichtungen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/RUNTIME_REFERENCE.md#schwellen-und-gewichtungen)
-- [Worktree-Lifecycle](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/RUNTIME_REFERENCE.md#worktree-lifecycle)
-- [Persistente Laufzeitartefakte](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/RUNTIME_REFERENCE.md#persistente-laufzeitartefakte)
-- [Retention Stufe 5b und deaktiviertes 5c-Fundament](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/RUNTIME_REFERENCE.md#retention-stufe-5b-und-deaktiviertes-5c-fundament)
-- [Workflowübergänge](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/RUNTIME_REFERENCE.md#workflow%C3%BCberg%C3%A4nge)
-- [Watch-Concurrency](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/RUNTIME_REFERENCE.md#watch-concurrency)
-- [Quellenbindung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/f383bccc84a82c9518d07230b6b8b31f010a179c/docs/RUNTIME_REFERENCE.md#quellenbindung)
+- [Quellen- und Statusmodell](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/RUNTIME_REFERENCE.md#quellen--und-statusmodell)
+- [Runtime-Inventar](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/RUNTIME_REFERENCE.md#runtime-inventar)
+- [AC-Tags](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/RUNTIME_REFERENCE.md#ac-tags)
+- [Gates und ausgelieferte Profile](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/RUNTIME_REFERENCE.md#gates-und-ausgelieferte-profile)
+- [Schwellen und Gewichtungen](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/RUNTIME_REFERENCE.md#schwellen-und-gewichtungen)
+- [Worktree-Lifecycle](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/RUNTIME_REFERENCE.md#worktree-lifecycle)
+- [Persistente Laufzeitartefakte](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/RUNTIME_REFERENCE.md#persistente-laufzeitartefakte)
+- [Retention Stufe 5b und deaktiviertes 5c-Fundament](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/RUNTIME_REFERENCE.md#retention-stufe-5b-und-deaktiviertes-5c-fundament)
+- [Workflowübergänge](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/RUNTIME_REFERENCE.md#workflow%C3%BCberg%C3%A4nge)
+- [Watch-Concurrency](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/RUNTIME_REFERENCE.md#watch-concurrency)
+- [Quellenbindung](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/8498b40fda3cd3b003cad19c29ff801abfcd4ecf/docs/RUNTIME_REFERENCE.md#quellenbindung)
 
 ## Aussagegrenze
 
