@@ -3,10 +3,10 @@
 
 > **Nicht autoritative Wiki-Projektion.** Code, ausgelieferte Konfiguration,
 > gebundene Resolver und aktive Quelldokumente bleiben maßgeblich.
-> Subject: `example-owner/S.A.M.U.E.L@51a92c498f358c6f3d3935bc470d3adbbcd93743` · Buildstand: `2026-12-02T01:20:18Z`
-> Dokumentvertrag: `sha256:9cb4aa2d82b1861710d890d68b590fdb9b560d88ef3a5359194a66fefca3c11e` · Quelldigest: `sha256:f6b5e9c5000941b3790fc1a3d44644a43d452a7c13d21b42a98a7e735de0a6c0`
+> Subject: `example-owner/S.A.M.U.E.L@926f80172e1bc06dc565d666621d14caf2e2269a` · Buildstand: `2026-12-03T18:24:53Z`
+> Dokumentvertrag: `sha256:b3993d1c0ae1766146f946f8989cf1e465b087bd1f66d28c96c95812d5af2871` · Quelldigest: `sha256:2c38177df04ee8946e966449c17f0dc909171fea493dc21dc9bd70f14e6397b7`
 
-[Startseite](Home) · [Dokumentstatus](Document-Status) · [Quellenvertrag](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/capabilities/document-contract.json)
+[Startseite](Home) · [Dokumentstatus](Document-Status) · [Quellenvertrag](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/capabilities/document-contract.json)
 
 ## Aufgabe dieser Seite
 
@@ -16,7 +16,7 @@ Aktive Dokumente nach Klasse, Modus, Quellenrolle und zeitlicher Aussagekraft pr
 
 ## Kerninhalt
 
-> **Quellengebundener Abschnitt:** [`docs/adr/0635-wiki-pilot.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/adr/0635-wiki-pilot.md#quellen--und-autorit%C3%A4tshierarchie) · ADR / Entscheidung · `wiki.document-status.authority-hierarchy`
+> **Quellengebundener Abschnitt:** [`docs/adr/0635-wiki-pilot.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/adr/0635-wiki-pilot.md#quellen--und-autorit%C3%A4tshierarchie) · ADR / Entscheidung · `wiki.document-status.authority-hierarchy`
 
 ### Quellen- und Autoritätshierarchie
 
@@ -42,10 +42,10 @@ pauschal als formal verifiziert bezeichnet.
 
 | Prüfgegenstand | Validierter Stand |
 |---|---|
-| Repository-Head | `51a92c498f358c6f3d3935bc470d3adbbcd93743` |
-| Buildstand | `2026-12-02T01:20:18Z` |
-| Dokumentvertrag | `sha256:9cb4aa2d82b1861710d890d68b590fdb9b560d88ef3a5359194a66fefca3c11e` |
-| Quelldigest | `sha256:f6b5e9c5000941b3790fc1a3d44644a43d452a7c13d21b42a98a7e735de0a6c0` |
+| Repository-Head | `926f80172e1bc06dc565d666621d14caf2e2269a` |
+| Buildstand | `2026-12-03T18:24:53Z` |
+| Dokumentvertrag | `sha256:b3993d1c0ae1766146f946f8989cf1e465b087bd1f66d28c96c95812d5af2871` |
+| Quelldigest | `sha256:2c38177df04ee8946e966449c17f0dc909171fea493dc21dc9bd70f14e6397b7` |
 | Primärquellen-Coverage | `92/92` aktive Dokumente exakt zugeordnet |
 | Content-Coverage | `10/10` Seiten mit `63` gebundenen Blöcken |
 | Driftstatus | Manifest, Quellenklassen, Selektoren, Digests und lokale Links beim Build ohne Finding validiert |
@@ -54,98 +54,98 @@ pauschal als formal verifiziert bezeichnet.
 
 | Quelle | Primäre Wiki-Seite | Klasse | Pflegemodus |
 |---|---|---|---|
-| [`.claude/CLAUDE.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/.claude/CLAUDE.md) | [Betrieb und Diagnose](Operations) | Betrieb | manuell gepflegt |
-| [`CHANGELOG.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/CHANGELOG.md) | [Dokumentstatus und Quellen](Document-Status) | Historie | manuell gepflegt |
-| [`CONTRIBUTING.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/CONTRIBUTING.md) | [Start und Systemüberblick](Home) | Betrieb | manuell gepflegt |
-| [`MANIFESTO.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/MANIFESTO.md) | [Start und Systemüberblick](Home) | Zielarchitektur | manuell gepflegt |
-| [`README.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/README.md) | [Start und Systemüberblick](Home) | Runtime-Referenz | manuell gepflegt |
-| [`SECURITY.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/SECURITY.md) | [Security, Evidence und Compliance-Grenzen](Security) | Betrieb | manuell gepflegt |
-| [`docs/AI_ACT_COMPLIANCE.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/AI_ACT_COMPLIANCE.md) | [Security, Evidence und Compliance-Grenzen](Security) | Betrieb | manuell gepflegt |
-| [`docs/AI_ACT_TECHNICAL_DOC.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/AI_ACT_TECHNICAL_DOC.md) | [Security, Evidence und Compliance-Grenzen](Security) | Runtime-Referenz | manuell gepflegt |
-| [`docs/CAPABILITY_MATRIX.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/CAPABILITY_MATRIX.md) | [Gates, Controls und Evidence](Assurance) | Runtime-Referenz | deterministisch generiert |
-| [`docs/CI_RUNNER_OPERATIONS.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/CI_RUNNER_OPERATIONS.md) | [Betrieb und Diagnose](Operations) | Betrieb | manuell gepflegt |
-| [`docs/COMPLIANCE_FRAMEWORK_MAPPINGS.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/COMPLIANCE_FRAMEWORK_MAPPINGS.md) | [Security, Evidence und Compliance-Grenzen](Security) | Betrieb | manuell gepflegt |
-| [`docs/CONTAINER_RELEASE_OPERATIONS.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/CONTAINER_RELEASE_OPERATIONS.md) | [Betrieb und Diagnose](Operations) | Betrieb | manuell gepflegt |
-| [`docs/DASHBOARD.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/DASHBOARD.md) | [Betrieb und Diagnose](Operations) | Runtime-Referenz | manuell gepflegt |
-| [`docs/DSGVO_VVT.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/DSGVO_VVT.md) | [Security, Evidence und Compliance-Grenzen](Security) | Betrieb | manuell gepflegt |
-| [`docs/EXTENSION_CONTRACT.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/EXTENSION_CONTRACT.md) | [Komponentenreferenz](Components) | Runtime-Referenz | manuell gepflegt |
-| [`docs/GATE_COMPLIANCE_MATRIX.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/GATE_COMPLIANCE_MATRIX.md) | [Gates, Controls und Evidence](Assurance) | Runtime-Referenz | manuell gepflegt |
-| [`docs/INSTALL.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/INSTALL.md) | [Betrieb und Diagnose](Operations) | Betrieb | manuell gepflegt |
-| [`docs/INSTALL_REFERENCE.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/INSTALL_REFERENCE.md) | [Betrieb und Diagnose](Operations) | Betrieb | manuell gepflegt |
-| [`docs/OPERATING_RULES.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/OPERATING_RULES.md) | [Betrieb und Diagnose](Operations) | Betrieb | manuell gepflegt |
-| [`docs/PRODUCT_BOUNDARY_HANDOVER_PROMPT.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/PRODUCT_BOUNDARY_HANDOVER_PROMPT.md) | [Betrieb und Diagnose](Operations) | Betrieb | manuell gepflegt |
-| [`docs/PRODUCT_VALUE_AND_EVIDENCE.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/PRODUCT_VALUE_AND_EVIDENCE.md) | [Start und Systemüberblick](Home) | Runtime-Referenz | manuell gepflegt |
-| [`docs/PROMPT_CONTRACT_AUDIT.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/PROMPT_CONTRACT_AUDIT.md) | [Architektur und Verantwortungsgrenzen](Architecture) | Historie | manuell gepflegt |
-| [`docs/README.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/README.md) | [Start und Systemüberblick](Home) | Runtime-Referenz | manuell gepflegt |
-| [`docs/README_technical.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/README_technical.md) | [Komponentenreferenz](Components) | Runtime-Referenz | manuell gepflegt |
-| [`docs/RUNTIME_REFERENCE.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/RUNTIME_REFERENCE.md) | [Konfiguration und effektive Prioritäten](Configuration) | Runtime-Referenz | deterministisch generiert |
-| [`docs/SAMUEL_ARCHITECTURE_V2.1.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/SAMUEL_ARCHITECTURE_V2.1.md) | [Architektur und Verantwortungsgrenzen](Architecture) | Zielarchitektur | manuell gepflegt |
-| [`docs/SAMUEL_DESIGN_DECISIONS.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/SAMUEL_DESIGN_DECISIONS.md) | [Entscheidungen und Issue-Navigation](Decisions) | ADR / Entscheidung | manuell gepflegt |
-| [`docs/STATE_STORE.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/STATE_STORE.md) | [Komponentenreferenz](Components) | Runtime-Referenz | manuell gepflegt |
-| [`docs/TECHNICAL_OVERVIEW.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/TECHNICAL_OVERVIEW.md) | [Architektur und Verantwortungsgrenzen](Architecture) | Runtime-Referenz | manuell gepflegt |
-| [`docs/VERSIONING.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/VERSIONING.md) | [Betrieb und Diagnose](Operations) | Betrieb | manuell gepflegt |
-| [`docs/adr/0399-score-authority.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/adr/0399-score-authority.md) | [Entscheidungen und Issue-Navigation](Decisions) | ADR / Entscheidung | manuell gepflegt |
-| [`docs/adr/0422-local-dashboard-identity.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/adr/0422-local-dashboard-identity.md) | [Entscheidungen und Issue-Navigation](Decisions) | ADR / Entscheidung | manuell gepflegt |
-| [`docs/adr/0482-runtime-state-store.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/adr/0482-runtime-state-store.md) | [Entscheidungen und Issue-Navigation](Decisions) | ADR / Entscheidung | manuell gepflegt |
-| [`docs/adr/0583-installed-cli-entrypoint.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/adr/0583-installed-cli-entrypoint.md) | [Entscheidungen und Issue-Navigation](Decisions) | ADR / Entscheidung | manuell gepflegt |
-| [`docs/adr/0618-worktree-manager.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/adr/0618-worktree-manager.md) | [Entscheidungen und Issue-Navigation](Decisions) | ADR / Entscheidung | manuell gepflegt |
-| [`docs/adr/0619-candidate-sandbox.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/adr/0619-candidate-sandbox.md) | [Entscheidungen und Issue-Navigation](Decisions) | ADR / Entscheidung | manuell gepflegt |
-| [`docs/adr/0620-preflight-gate-state.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/adr/0620-preflight-gate-state.md) | [Entscheidungen und Issue-Navigation](Decisions) | ADR / Entscheidung | manuell gepflegt |
-| [`docs/adr/0635-wiki-pilot.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/adr/0635-wiki-pilot.md) | [Entscheidungen und Issue-Navigation](Decisions) | ADR / Entscheidung | manuell gepflegt |
-| [`docs/adr/0643-repository-wiki-materialization.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/adr/0643-repository-wiki-materialization.md) | [Entscheidungen und Issue-Navigation](Decisions) | ADR / Entscheidung | manuell gepflegt |
-| [`docs/adr/0649-wiki-content-projection.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/adr/0649-wiki-content-projection.md) | [Entscheidungen und Issue-Navigation](Decisions) | ADR / Entscheidung | manuell gepflegt |
-| [`docs/adr/0678-product-boundary-and-integration-profile.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/adr/0678-product-boundary-and-integration-profile.md) | [Entscheidungen und Issue-Navigation](Decisions) | ADR / Entscheidung | manuell gepflegt |
-| [`docs/adr/0693-health-readiness-qualification.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/adr/0693-health-readiness-qualification.md) | [Entscheidungen und Issue-Navigation](Decisions) | ADR / Entscheidung | manuell gepflegt |
-| [`docs/adr/0706-atomic-release-layout.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/adr/0706-atomic-release-layout.md) | [Entscheidungen und Issue-Navigation](Decisions) | ADR / Entscheidung | manuell gepflegt |
-| [`docs/adr/README.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/adr/README.md) | [Entscheidungen und Issue-Navigation](Decisions) | ADR / Entscheidung | deterministisch generiert |
-| [`docs/agents/AGENT_CONFIGURATION_REFERENCE.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/agents/AGENT_CONFIGURATION_REFERENCE.md) | [Betrieb und Diagnose](Operations) | Runtime-Referenz | manuell gepflegt |
-| [`docs/agents/AGENT_PROMPTS_AND_INSTRUCTIONS.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/agents/AGENT_PROMPTS_AND_INSTRUCTIONS.md) | [Betrieb und Diagnose](Operations) | Runtime-Referenz | manuell gepflegt |
-| [`docs/audits/INDEX.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/audits/INDEX.md) | [Security, Evidence und Compliance-Grenzen](Security) | Historie | manuell gepflegt |
-| [`docs/audits/completed/BACKLOG_STORY_MATERIALIZATION.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/audits/completed/BACKLOG_STORY_MATERIALIZATION.md) | [Dokumentstatus und Quellen](Document-Status) | Historie | manuell gepflegt |
-| [`docs/audits/completed/EXTERNAL_CHALLENGE_RECONCILIATION.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/audits/completed/EXTERNAL_CHALLENGE_RECONCILIATION.md) | [Dokumentstatus und Quellen](Document-Status) | Historie | manuell gepflegt |
-| [`docs/audits/completed/ISSUE_COMMENT_RECONCILIATION.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/audits/completed/ISSUE_COMMENT_RECONCILIATION.md) | [Dokumentstatus und Quellen](Document-Status) | Historie | manuell gepflegt |
-| [`docs/audits/completed/P4_CHALLENGE_RECONCILIATION.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/audits/completed/P4_CHALLENGE_RECONCILIATION.md) | [Dokumentstatus und Quellen](Document-Status) | Historie | manuell gepflegt |
-| [`docs/audits/completed/SAMUEL_AUDIT_ERRATA_2026-09-27.json.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/audits/completed/SAMUEL_AUDIT_ERRATA_2026-09-27.json.md) | [Dokumentstatus und Quellen](Document-Status) | Historie | manuell gepflegt |
-| [`docs/audits/completed/SAMUEL_AUDIT_INTEGRITY_RECONCILIATION_2026-09-27.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/audits/completed/SAMUEL_AUDIT_INTEGRITY_RECONCILIATION_2026-09-27.md) | [Dokumentstatus und Quellen](Document-Status) | Historie | manuell gepflegt |
-| [`docs/audits/completed/SAMUEL_AUDIT_SOURCE_INDEX_2026-09-26.json.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/audits/completed/SAMUEL_AUDIT_SOURCE_INDEX_2026-09-26.json.md) | [Dokumentstatus und Quellen](Document-Status) | Historie | manuell gepflegt |
-| [`docs/audits/completed/SAMUEL_TARGETED_FALSIFICATION_CHALLENGE_2026-09-28.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/audits/completed/SAMUEL_TARGETED_FALSIFICATION_CHALLENGE_2026-09-28.md) | [Dokumentstatus und Quellen](Document-Status) | Historie | manuell gepflegt |
-| [`docs/audits/completed/SAMUEL_TARGETED_FALSIFICATION_RESULTS_2026-09-28.json.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/audits/completed/SAMUEL_TARGETED_FALSIFICATION_RESULTS_2026-09-28.json.md) | [Dokumentstatus und Quellen](Document-Status) | Historie | manuell gepflegt |
-| [`docs/audits/historical/BACKLOG_AUDIT_INDEX.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/audits/historical/BACKLOG_AUDIT_INDEX.md) | [Dokumentstatus und Quellen](Document-Status) | Historie | manuell gepflegt |
-| [`docs/audits/historical/BACKLOG_CHALLENGE_BUNDLE.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/audits/historical/BACKLOG_CHALLENGE_BUNDLE.md) | [Dokumentstatus und Quellen](Document-Status) | Historie | manuell gepflegt |
-| [`docs/audits/historical/P1_CHALLENGE_PACKAGE.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/audits/historical/P1_CHALLENGE_PACKAGE.md) | [Dokumentstatus und Quellen](Document-Status) | Historie | manuell gepflegt |
-| [`docs/audits/historical/P2_AUDIT_PACKAGE.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/audits/historical/P2_AUDIT_PACKAGE.md) | [Dokumentstatus und Quellen](Document-Status) | Historie | manuell gepflegt |
-| [`docs/audits/historical/P2_CHALLENGE_PACKAGE.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/audits/historical/P2_CHALLENGE_PACKAGE.md) | [Dokumentstatus und Quellen](Document-Status) | Historie | manuell gepflegt |
-| [`docs/audits/historical/P3_CHALLENGE_PACKAGE.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/audits/historical/P3_CHALLENGE_PACKAGE.md) | [Dokumentstatus und Quellen](Document-Status) | Historie | manuell gepflegt |
-| [`docs/audits/historical/P4_CHALLENGE_PACKAGE.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/audits/historical/P4_CHALLENGE_PACKAGE.md) | [Dokumentstatus und Quellen](Document-Status) | Historie | manuell gepflegt |
-| [`docs/audits/historical/P5_CHALLENGE_PACKAGE.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/audits/historical/P5_CHALLENGE_PACKAGE.md) | [Dokumentstatus und Quellen](Document-Status) | Historie | manuell gepflegt |
-| [`docs/audits/historical/P6_CHALLENGE_PACKAGE.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/audits/historical/P6_CHALLENGE_PACKAGE.md) | [Dokumentstatus und Quellen](Document-Status) | Historie | manuell gepflegt |
-| [`docs/audits/historical/P7_CHALLENGE_PACKAGE.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/audits/historical/P7_CHALLENGE_PACKAGE.md) | [Dokumentstatus und Quellen](Document-Status) | Historie | manuell gepflegt |
-| [`docs/audits/historical/P8_CHALLENGE_PACKAGE.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/audits/historical/P8_CHALLENGE_PACKAGE.md) | [Dokumentstatus und Quellen](Document-Status) | Historie | manuell gepflegt |
-| [`docs/audits/historical/RELEASE_LINEAGE_DRIFT_AUDIT.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/audits/historical/RELEASE_LINEAGE_DRIFT_AUDIT.md) | [Dokumentstatus und Quellen](Document-Status) | Historie | manuell gepflegt |
-| [`docs/audits/historical/checkpoint.json.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/audits/historical/checkpoint.json.md) | [Dokumentstatus und Quellen](Document-Status) | Historie | manuell gepflegt |
-| [`docs/audits/historical/verification-ledger.jsonl.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/audits/historical/verification-ledger.jsonl.md) | [Dokumentstatus und Quellen](Document-Status) | Historie | manuell gepflegt |
-| [`docs/audits/partial/D0_BOOTSTRAP_CONTRACT_AUDIT.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/audits/partial/D0_BOOTSTRAP_CONTRACT_AUDIT.md) | [Dokumentstatus und Quellen](Document-Status) | Historie | manuell gepflegt |
-| [`docs/audits/partial/EXECUTION_CONFORMANCE_AUDIT.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/audits/partial/EXECUTION_CONFORMANCE_AUDIT.md) | [Dokumentstatus und Quellen](Document-Status) | Historie | manuell gepflegt |
-| [`docs/audits/partial/OPERATIONAL_CONTRACTS.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/audits/partial/OPERATIONAL_CONTRACTS.md) | [Dokumentstatus und Quellen](Document-Status) | Historie | manuell gepflegt |
-| [`docs/audits/partial/POST_AUDIT_CONSOLIDATION.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/audits/partial/POST_AUDIT_CONSOLIDATION.md) | [Dokumentstatus und Quellen](Document-Status) | Historie | manuell gepflegt |
-| [`docs/audits/partial/REMEDIATION_MATRIX.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/audits/partial/REMEDIATION_MATRIX.md) | [Dokumentstatus und Quellen](Document-Status) | Historie | manuell gepflegt |
-| [`docs/audits/partial/SAMUEL_FULL_AUTHORITY_HISTORY_DRIFT_AUDIT_2026-09-26.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/audits/partial/SAMUEL_FULL_AUTHORITY_HISTORY_DRIFT_AUDIT_2026-09-26.md) | [Dokumentstatus und Quellen](Document-Status) | Historie | manuell gepflegt |
-| [`docs/audits/partial/SAMUEL_GOLDEN_PREPARATION_ISSUE_LEDGER.json.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/audits/partial/SAMUEL_GOLDEN_PREPARATION_ISSUE_LEDGER.json.md) | [Dokumentstatus und Quellen](Document-Status) | Historie | manuell gepflegt |
-| [`docs/audits/partial/SAMUEL_GOLDEN_PREPARATION_RECONCILIATION.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/audits/partial/SAMUEL_GOLDEN_PREPARATION_RECONCILIATION.md) | [Dokumentstatus und Quellen](Document-Status) | Historie | manuell gepflegt |
-| [`docs/audits/partial/SAMUEL_WORKING_DECISIONS_v8.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/audits/partial/SAMUEL_WORKING_DECISIONS_v8.md) | [Dokumentstatus und Quellen](Document-Status) | Historie | manuell gepflegt |
-| [`docs/github/GITHUB_SYNC_READINESS.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/github/GITHUB_SYNC_READINESS.md) | [Betrieb und Diagnose](Operations) | Betrieb | manuell gepflegt |
-| [`docs/governance/CURRENT_ENGINEERING_WORKFLOW.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/governance/CURRENT_ENGINEERING_WORKFLOW.md) | [Betrieb und Diagnose](Operations) | Betrieb | manuell gepflegt |
-| [`docs/governance/DRIFT_HISTORY_AND_LESSONS.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/governance/DRIFT_HISTORY_AND_LESSONS.md) | [Security, Evidence und Compliance-Grenzen](Security) | Historie | manuell gepflegt |
-| [`docs/governance/PROCESS_DEVIATIONS_AND_SHORTCUTS.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/governance/PROCESS_DEVIATIONS_AND_SHORTCUTS.md) | [Security, Evidence und Compliance-Grenzen](Security) | Historie | manuell gepflegt |
-| [`docs/runbooks/TEST_AND_QUALIFICATION_RUNBOOK.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/runbooks/TEST_AND_QUALIFICATION_RUNBOOK.md) | [Betrieb und Diagnose](Operations) | Betrieb | manuell gepflegt |
-| [`docs/status/CURRENT_PRODUCT_STATUS.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/status/CURRENT_PRODUCT_STATUS.md) | [Betrieb und Diagnose](Operations) | Runtime-Referenz | manuell gepflegt |
-| [`docs/status/ISSUE_IMPLEMENTATION_MATRIX.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/status/ISSUE_IMPLEMENTATION_MATRIX.md) | [Entscheidungen und Issue-Navigation](Decisions) | Betrieb | manuell gepflegt |
-| [`docs/status/ISSUE_WORKSTREAM_MAP.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/status/ISSUE_WORKSTREAM_MAP.md) | [Entscheidungen und Issue-Navigation](Decisions) | Betrieb | manuell gepflegt |
-| [`technische Beschreibungen/README.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/technische%20Beschreibungen/README.md) | [Pipeline von Issue bis PR](Pipeline) | Runtime-Referenz | manuell gepflegt |
-| [`technische Beschreibungen/pipeline_evaluation.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/technische%20Beschreibungen/pipeline_evaluation.md) | [Pipeline von Issue bis PR](Pipeline) | Runtime-Referenz | manuell gepflegt |
-| [`technische Beschreibungen/pipeline_issue_to_llm.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/technische%20Beschreibungen/pipeline_issue_to_llm.md) | [Pipeline von Issue bis PR](Pipeline) | Runtime-Referenz | manuell gepflegt |
-| [`technische Beschreibungen/pipeline_planning.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/technische%20Beschreibungen/pipeline_planning.md) | [Pipeline von Issue bis PR](Pipeline) | Runtime-Referenz | manuell gepflegt |
-| [`technische Beschreibungen/pipeline_pr_gates.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/technische%20Beschreibungen/pipeline_pr_gates.md) | [Pipeline von Issue bis PR](Pipeline) | Runtime-Referenz | manuell gepflegt |
+| [`.claude/CLAUDE.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/.claude/CLAUDE.md) | [Betrieb und Diagnose](Operations) | Betrieb | manuell gepflegt |
+| [`CHANGELOG.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/CHANGELOG.md) | [Dokumentstatus und Quellen](Document-Status) | Historie | manuell gepflegt |
+| [`CONTRIBUTING.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/CONTRIBUTING.md) | [Start und Systemüberblick](Home) | Betrieb | manuell gepflegt |
+| [`MANIFESTO.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/MANIFESTO.md) | [Start und Systemüberblick](Home) | Zielarchitektur | manuell gepflegt |
+| [`README.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/README.md) | [Start und Systemüberblick](Home) | Runtime-Referenz | manuell gepflegt |
+| [`SECURITY.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/SECURITY.md) | [Security, Evidence und Compliance-Grenzen](Security) | Betrieb | manuell gepflegt |
+| [`docs/AI_ACT_COMPLIANCE.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/AI_ACT_COMPLIANCE.md) | [Security, Evidence und Compliance-Grenzen](Security) | Betrieb | manuell gepflegt |
+| [`docs/AI_ACT_TECHNICAL_DOC.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/AI_ACT_TECHNICAL_DOC.md) | [Security, Evidence und Compliance-Grenzen](Security) | Runtime-Referenz | manuell gepflegt |
+| [`docs/CAPABILITY_MATRIX.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/CAPABILITY_MATRIX.md) | [Gates, Controls und Evidence](Assurance) | Runtime-Referenz | deterministisch generiert |
+| [`docs/CI_RUNNER_OPERATIONS.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/CI_RUNNER_OPERATIONS.md) | [Betrieb und Diagnose](Operations) | Betrieb | manuell gepflegt |
+| [`docs/COMPLIANCE_FRAMEWORK_MAPPINGS.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/COMPLIANCE_FRAMEWORK_MAPPINGS.md) | [Security, Evidence und Compliance-Grenzen](Security) | Betrieb | manuell gepflegt |
+| [`docs/CONTAINER_RELEASE_OPERATIONS.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/CONTAINER_RELEASE_OPERATIONS.md) | [Betrieb und Diagnose](Operations) | Betrieb | manuell gepflegt |
+| [`docs/DASHBOARD.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/DASHBOARD.md) | [Betrieb und Diagnose](Operations) | Runtime-Referenz | manuell gepflegt |
+| [`docs/DSGVO_VVT.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/DSGVO_VVT.md) | [Security, Evidence und Compliance-Grenzen](Security) | Betrieb | manuell gepflegt |
+| [`docs/EXTENSION_CONTRACT.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/EXTENSION_CONTRACT.md) | [Komponentenreferenz](Components) | Runtime-Referenz | manuell gepflegt |
+| [`docs/GATE_COMPLIANCE_MATRIX.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/GATE_COMPLIANCE_MATRIX.md) | [Gates, Controls und Evidence](Assurance) | Runtime-Referenz | manuell gepflegt |
+| [`docs/INSTALL.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/INSTALL.md) | [Betrieb und Diagnose](Operations) | Betrieb | manuell gepflegt |
+| [`docs/INSTALL_REFERENCE.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/INSTALL_REFERENCE.md) | [Betrieb und Diagnose](Operations) | Betrieb | manuell gepflegt |
+| [`docs/OPERATING_RULES.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/OPERATING_RULES.md) | [Betrieb und Diagnose](Operations) | Betrieb | manuell gepflegt |
+| [`docs/PRODUCT_BOUNDARY_HANDOVER_PROMPT.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/PRODUCT_BOUNDARY_HANDOVER_PROMPT.md) | [Betrieb und Diagnose](Operations) | Betrieb | manuell gepflegt |
+| [`docs/PRODUCT_VALUE_AND_EVIDENCE.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/PRODUCT_VALUE_AND_EVIDENCE.md) | [Start und Systemüberblick](Home) | Runtime-Referenz | manuell gepflegt |
+| [`docs/PROMPT_CONTRACT_AUDIT.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/PROMPT_CONTRACT_AUDIT.md) | [Architektur und Verantwortungsgrenzen](Architecture) | Historie | manuell gepflegt |
+| [`docs/README.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/README.md) | [Start und Systemüberblick](Home) | Runtime-Referenz | manuell gepflegt |
+| [`docs/README_technical.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/README_technical.md) | [Komponentenreferenz](Components) | Runtime-Referenz | manuell gepflegt |
+| [`docs/RUNTIME_REFERENCE.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/RUNTIME_REFERENCE.md) | [Konfiguration und effektive Prioritäten](Configuration) | Runtime-Referenz | deterministisch generiert |
+| [`docs/SAMUEL_ARCHITECTURE_V2.1.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/SAMUEL_ARCHITECTURE_V2.1.md) | [Architektur und Verantwortungsgrenzen](Architecture) | Zielarchitektur | manuell gepflegt |
+| [`docs/SAMUEL_DESIGN_DECISIONS.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/SAMUEL_DESIGN_DECISIONS.md) | [Entscheidungen und Issue-Navigation](Decisions) | ADR / Entscheidung | manuell gepflegt |
+| [`docs/STATE_STORE.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/STATE_STORE.md) | [Komponentenreferenz](Components) | Runtime-Referenz | manuell gepflegt |
+| [`docs/TECHNICAL_OVERVIEW.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/TECHNICAL_OVERVIEW.md) | [Architektur und Verantwortungsgrenzen](Architecture) | Runtime-Referenz | manuell gepflegt |
+| [`docs/VERSIONING.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/VERSIONING.md) | [Betrieb und Diagnose](Operations) | Betrieb | manuell gepflegt |
+| [`docs/adr/0399-score-authority.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/adr/0399-score-authority.md) | [Entscheidungen und Issue-Navigation](Decisions) | ADR / Entscheidung | manuell gepflegt |
+| [`docs/adr/0422-local-dashboard-identity.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/adr/0422-local-dashboard-identity.md) | [Entscheidungen und Issue-Navigation](Decisions) | ADR / Entscheidung | manuell gepflegt |
+| [`docs/adr/0482-runtime-state-store.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/adr/0482-runtime-state-store.md) | [Entscheidungen und Issue-Navigation](Decisions) | ADR / Entscheidung | manuell gepflegt |
+| [`docs/adr/0583-installed-cli-entrypoint.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/adr/0583-installed-cli-entrypoint.md) | [Entscheidungen und Issue-Navigation](Decisions) | ADR / Entscheidung | manuell gepflegt |
+| [`docs/adr/0618-worktree-manager.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/adr/0618-worktree-manager.md) | [Entscheidungen und Issue-Navigation](Decisions) | ADR / Entscheidung | manuell gepflegt |
+| [`docs/adr/0619-candidate-sandbox.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/adr/0619-candidate-sandbox.md) | [Entscheidungen und Issue-Navigation](Decisions) | ADR / Entscheidung | manuell gepflegt |
+| [`docs/adr/0620-preflight-gate-state.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/adr/0620-preflight-gate-state.md) | [Entscheidungen und Issue-Navigation](Decisions) | ADR / Entscheidung | manuell gepflegt |
+| [`docs/adr/0635-wiki-pilot.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/adr/0635-wiki-pilot.md) | [Entscheidungen und Issue-Navigation](Decisions) | ADR / Entscheidung | manuell gepflegt |
+| [`docs/adr/0643-repository-wiki-materialization.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/adr/0643-repository-wiki-materialization.md) | [Entscheidungen und Issue-Navigation](Decisions) | ADR / Entscheidung | manuell gepflegt |
+| [`docs/adr/0649-wiki-content-projection.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/adr/0649-wiki-content-projection.md) | [Entscheidungen und Issue-Navigation](Decisions) | ADR / Entscheidung | manuell gepflegt |
+| [`docs/adr/0678-product-boundary-and-integration-profile.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/adr/0678-product-boundary-and-integration-profile.md) | [Entscheidungen und Issue-Navigation](Decisions) | ADR / Entscheidung | manuell gepflegt |
+| [`docs/adr/0693-health-readiness-qualification.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/adr/0693-health-readiness-qualification.md) | [Entscheidungen und Issue-Navigation](Decisions) | ADR / Entscheidung | manuell gepflegt |
+| [`docs/adr/0706-atomic-release-layout.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/adr/0706-atomic-release-layout.md) | [Entscheidungen und Issue-Navigation](Decisions) | ADR / Entscheidung | manuell gepflegt |
+| [`docs/adr/README.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/adr/README.md) | [Entscheidungen und Issue-Navigation](Decisions) | ADR / Entscheidung | deterministisch generiert |
+| [`docs/agents/AGENT_CONFIGURATION_REFERENCE.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/agents/AGENT_CONFIGURATION_REFERENCE.md) | [Betrieb und Diagnose](Operations) | Runtime-Referenz | manuell gepflegt |
+| [`docs/agents/AGENT_PROMPTS_AND_INSTRUCTIONS.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/agents/AGENT_PROMPTS_AND_INSTRUCTIONS.md) | [Betrieb und Diagnose](Operations) | Runtime-Referenz | manuell gepflegt |
+| [`docs/audits/INDEX.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/audits/INDEX.md) | [Security, Evidence und Compliance-Grenzen](Security) | Historie | manuell gepflegt |
+| [`docs/audits/completed/BACKLOG_STORY_MATERIALIZATION.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/audits/completed/BACKLOG_STORY_MATERIALIZATION.md) | [Dokumentstatus und Quellen](Document-Status) | Historie | manuell gepflegt |
+| [`docs/audits/completed/EXTERNAL_CHALLENGE_RECONCILIATION.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/audits/completed/EXTERNAL_CHALLENGE_RECONCILIATION.md) | [Dokumentstatus und Quellen](Document-Status) | Historie | manuell gepflegt |
+| [`docs/audits/completed/ISSUE_COMMENT_RECONCILIATION.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/audits/completed/ISSUE_COMMENT_RECONCILIATION.md) | [Dokumentstatus und Quellen](Document-Status) | Historie | manuell gepflegt |
+| [`docs/audits/completed/P4_CHALLENGE_RECONCILIATION.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/audits/completed/P4_CHALLENGE_RECONCILIATION.md) | [Dokumentstatus und Quellen](Document-Status) | Historie | manuell gepflegt |
+| [`docs/audits/completed/SAMUEL_AUDIT_ERRATA_2026-09-27.json.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/audits/completed/SAMUEL_AUDIT_ERRATA_2026-09-27.json.md) | [Dokumentstatus und Quellen](Document-Status) | Historie | manuell gepflegt |
+| [`docs/audits/completed/SAMUEL_AUDIT_INTEGRITY_RECONCILIATION_2026-09-27.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/audits/completed/SAMUEL_AUDIT_INTEGRITY_RECONCILIATION_2026-09-27.md) | [Dokumentstatus und Quellen](Document-Status) | Historie | manuell gepflegt |
+| [`docs/audits/completed/SAMUEL_AUDIT_SOURCE_INDEX_2026-09-26.json.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/audits/completed/SAMUEL_AUDIT_SOURCE_INDEX_2026-09-26.json.md) | [Dokumentstatus und Quellen](Document-Status) | Historie | manuell gepflegt |
+| [`docs/audits/completed/SAMUEL_TARGETED_FALSIFICATION_CHALLENGE_2026-09-28.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/audits/completed/SAMUEL_TARGETED_FALSIFICATION_CHALLENGE_2026-09-28.md) | [Dokumentstatus und Quellen](Document-Status) | Historie | manuell gepflegt |
+| [`docs/audits/completed/SAMUEL_TARGETED_FALSIFICATION_RESULTS_2026-09-28.json.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/audits/completed/SAMUEL_TARGETED_FALSIFICATION_RESULTS_2026-09-28.json.md) | [Dokumentstatus und Quellen](Document-Status) | Historie | manuell gepflegt |
+| [`docs/audits/historical/BACKLOG_AUDIT_INDEX.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/audits/historical/BACKLOG_AUDIT_INDEX.md) | [Dokumentstatus und Quellen](Document-Status) | Historie | manuell gepflegt |
+| [`docs/audits/historical/BACKLOG_CHALLENGE_BUNDLE.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/audits/historical/BACKLOG_CHALLENGE_BUNDLE.md) | [Dokumentstatus und Quellen](Document-Status) | Historie | manuell gepflegt |
+| [`docs/audits/historical/P1_CHALLENGE_PACKAGE.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/audits/historical/P1_CHALLENGE_PACKAGE.md) | [Dokumentstatus und Quellen](Document-Status) | Historie | manuell gepflegt |
+| [`docs/audits/historical/P2_AUDIT_PACKAGE.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/audits/historical/P2_AUDIT_PACKAGE.md) | [Dokumentstatus und Quellen](Document-Status) | Historie | manuell gepflegt |
+| [`docs/audits/historical/P2_CHALLENGE_PACKAGE.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/audits/historical/P2_CHALLENGE_PACKAGE.md) | [Dokumentstatus und Quellen](Document-Status) | Historie | manuell gepflegt |
+| [`docs/audits/historical/P3_CHALLENGE_PACKAGE.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/audits/historical/P3_CHALLENGE_PACKAGE.md) | [Dokumentstatus und Quellen](Document-Status) | Historie | manuell gepflegt |
+| [`docs/audits/historical/P4_CHALLENGE_PACKAGE.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/audits/historical/P4_CHALLENGE_PACKAGE.md) | [Dokumentstatus und Quellen](Document-Status) | Historie | manuell gepflegt |
+| [`docs/audits/historical/P5_CHALLENGE_PACKAGE.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/audits/historical/P5_CHALLENGE_PACKAGE.md) | [Dokumentstatus und Quellen](Document-Status) | Historie | manuell gepflegt |
+| [`docs/audits/historical/P6_CHALLENGE_PACKAGE.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/audits/historical/P6_CHALLENGE_PACKAGE.md) | [Dokumentstatus und Quellen](Document-Status) | Historie | manuell gepflegt |
+| [`docs/audits/historical/P7_CHALLENGE_PACKAGE.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/audits/historical/P7_CHALLENGE_PACKAGE.md) | [Dokumentstatus und Quellen](Document-Status) | Historie | manuell gepflegt |
+| [`docs/audits/historical/P8_CHALLENGE_PACKAGE.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/audits/historical/P8_CHALLENGE_PACKAGE.md) | [Dokumentstatus und Quellen](Document-Status) | Historie | manuell gepflegt |
+| [`docs/audits/historical/RELEASE_LINEAGE_DRIFT_AUDIT.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/audits/historical/RELEASE_LINEAGE_DRIFT_AUDIT.md) | [Dokumentstatus und Quellen](Document-Status) | Historie | manuell gepflegt |
+| [`docs/audits/historical/checkpoint.json.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/audits/historical/checkpoint.json.md) | [Dokumentstatus und Quellen](Document-Status) | Historie | manuell gepflegt |
+| [`docs/audits/historical/verification-ledger.jsonl.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/audits/historical/verification-ledger.jsonl.md) | [Dokumentstatus und Quellen](Document-Status) | Historie | manuell gepflegt |
+| [`docs/audits/partial/D0_BOOTSTRAP_CONTRACT_AUDIT.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/audits/partial/D0_BOOTSTRAP_CONTRACT_AUDIT.md) | [Dokumentstatus und Quellen](Document-Status) | Historie | manuell gepflegt |
+| [`docs/audits/partial/EXECUTION_CONFORMANCE_AUDIT.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/audits/partial/EXECUTION_CONFORMANCE_AUDIT.md) | [Dokumentstatus und Quellen](Document-Status) | Historie | manuell gepflegt |
+| [`docs/audits/partial/OPERATIONAL_CONTRACTS.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/audits/partial/OPERATIONAL_CONTRACTS.md) | [Dokumentstatus und Quellen](Document-Status) | Historie | manuell gepflegt |
+| [`docs/audits/partial/POST_AUDIT_CONSOLIDATION.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/audits/partial/POST_AUDIT_CONSOLIDATION.md) | [Dokumentstatus und Quellen](Document-Status) | Historie | manuell gepflegt |
+| [`docs/audits/partial/REMEDIATION_MATRIX.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/audits/partial/REMEDIATION_MATRIX.md) | [Dokumentstatus und Quellen](Document-Status) | Historie | manuell gepflegt |
+| [`docs/audits/partial/SAMUEL_FULL_AUTHORITY_HISTORY_DRIFT_AUDIT_2026-09-26.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/audits/partial/SAMUEL_FULL_AUTHORITY_HISTORY_DRIFT_AUDIT_2026-09-26.md) | [Dokumentstatus und Quellen](Document-Status) | Historie | manuell gepflegt |
+| [`docs/audits/partial/SAMUEL_GOLDEN_PREPARATION_ISSUE_LEDGER.json.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/audits/partial/SAMUEL_GOLDEN_PREPARATION_ISSUE_LEDGER.json.md) | [Dokumentstatus und Quellen](Document-Status) | Historie | manuell gepflegt |
+| [`docs/audits/partial/SAMUEL_GOLDEN_PREPARATION_RECONCILIATION.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/audits/partial/SAMUEL_GOLDEN_PREPARATION_RECONCILIATION.md) | [Dokumentstatus und Quellen](Document-Status) | Historie | manuell gepflegt |
+| [`docs/audits/partial/SAMUEL_WORKING_DECISIONS_v8.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/audits/partial/SAMUEL_WORKING_DECISIONS_v8.md) | [Dokumentstatus und Quellen](Document-Status) | Historie | manuell gepflegt |
+| [`docs/github/GITHUB_SYNC_READINESS.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/github/GITHUB_SYNC_READINESS.md) | [Betrieb und Diagnose](Operations) | Betrieb | manuell gepflegt |
+| [`docs/governance/CURRENT_ENGINEERING_WORKFLOW.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/governance/CURRENT_ENGINEERING_WORKFLOW.md) | [Betrieb und Diagnose](Operations) | Betrieb | manuell gepflegt |
+| [`docs/governance/DRIFT_HISTORY_AND_LESSONS.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/governance/DRIFT_HISTORY_AND_LESSONS.md) | [Security, Evidence und Compliance-Grenzen](Security) | Historie | manuell gepflegt |
+| [`docs/governance/PROCESS_DEVIATIONS_AND_SHORTCUTS.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/governance/PROCESS_DEVIATIONS_AND_SHORTCUTS.md) | [Security, Evidence und Compliance-Grenzen](Security) | Historie | manuell gepflegt |
+| [`docs/runbooks/TEST_AND_QUALIFICATION_RUNBOOK.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/runbooks/TEST_AND_QUALIFICATION_RUNBOOK.md) | [Betrieb und Diagnose](Operations) | Betrieb | manuell gepflegt |
+| [`docs/status/CURRENT_PRODUCT_STATUS.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/status/CURRENT_PRODUCT_STATUS.md) | [Betrieb und Diagnose](Operations) | Runtime-Referenz | manuell gepflegt |
+| [`docs/status/ISSUE_IMPLEMENTATION_MATRIX.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/status/ISSUE_IMPLEMENTATION_MATRIX.md) | [Entscheidungen und Issue-Navigation](Decisions) | Betrieb | manuell gepflegt |
+| [`docs/status/ISSUE_WORKSTREAM_MAP.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/status/ISSUE_WORKSTREAM_MAP.md) | [Entscheidungen und Issue-Navigation](Decisions) | Betrieb | manuell gepflegt |
+| [`technische Beschreibungen/README.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/technische%20Beschreibungen/README.md) | [Pipeline von Issue bis PR](Pipeline) | Runtime-Referenz | manuell gepflegt |
+| [`technische Beschreibungen/pipeline_evaluation.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/technische%20Beschreibungen/pipeline_evaluation.md) | [Pipeline von Issue bis PR](Pipeline) | Runtime-Referenz | manuell gepflegt |
+| [`technische Beschreibungen/pipeline_issue_to_llm.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/technische%20Beschreibungen/pipeline_issue_to_llm.md) | [Pipeline von Issue bis PR](Pipeline) | Runtime-Referenz | manuell gepflegt |
+| [`technische Beschreibungen/pipeline_planning.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/technische%20Beschreibungen/pipeline_planning.md) | [Pipeline von Issue bis PR](Pipeline) | Runtime-Referenz | manuell gepflegt |
+| [`technische Beschreibungen/pipeline_pr_gates.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/technische%20Beschreibungen/pipeline_pr_gates.md) | [Pipeline von Issue bis PR](Pipeline) | Runtime-Referenz | manuell gepflegt |
 
 ## Verwandte Wiki-Seiten
 
@@ -158,13 +158,14 @@ pauschal als formal verifiziert bezeichnet.
 
 ### Changelog
 
-- **Quelle:** [`CHANGELOG.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/CHANGELOG.md)
+- **Quelle:** [`CHANGELOG.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/CHANGELOG.md)
 - **Klasse:** Historie
 - **Pflegemodus:** manuell gepflegt
 - **Rolle:** primäre Quelle dieser Wiki-Projektion; die Wiki-Seite ist nicht autoritativ
 
 **Inhaltsweg:**
 
+- [[2.0.0a49] - 2026-12-03](../CHANGELOG.md#200a49---2026-12-03)
 - [[2.0.0a48] - 2026-12-02](../CHANGELOG.md#200a48---2026-12-02)
 - [[2.0.0a47] - 2026-12-01](../CHANGELOG.md#200a47---2026-12-01)
 - [[2.0.0a46] - 2026-11-30](../CHANGELOG.md#200a46---2026-11-30)
@@ -211,243 +212,243 @@ pauschal als formal verifiziert bezeichnet.
 - [[2.0.0a3] - 2026-08-27](../CHANGELOG.md#200a3---2026-08-27)
 - [[2.0.0a2] - 2026-08-26](../CHANGELOG.md#200a2---2026-08-26)
 - [[2.0.0a1] - 2026-08-25](../CHANGELOG.md#200a1---2026-08-25)
-- [How this file is generated](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/CHANGELOG.md#how-this-file-is-generated)
+- [How this file is generated](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/CHANGELOG.md#how-this-file-is-generated)
 - [[2.0.0-alpha] - 2026-04-17](../CHANGELOG.md#200-alpha---2026-04-17)
 
 ### Public-safe audit summary: BACKLOG_STORY_MATERIALIZATION.md
 
-- **Quelle:** [`docs/audits/completed/BACKLOG_STORY_MATERIALIZATION.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/audits/completed/BACKLOG_STORY_MATERIALIZATION.md)
+- **Quelle:** [`docs/audits/completed/BACKLOG_STORY_MATERIALIZATION.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/audits/completed/BACKLOG_STORY_MATERIALIZATION.md)
 - **Klasse:** Historie
 - **Pflegemodus:** manuell gepflegt
 - **Rolle:** primäre Quelle dieser Wiki-Projektion; die Wiki-Seite ist nicht autoritativ
 
 **Inhaltsweg:**
 
-- [Safe finding and remaining work](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/audits/completed/BACKLOG_STORY_MATERIALIZATION.md#safe-finding-and-remaining-work)
+- [Safe finding and remaining work](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/audits/completed/BACKLOG_STORY_MATERIALIZATION.md#safe-finding-and-remaining-work)
 
 ### Public-safe audit summary: EXTERNAL_CHALLENGE_RECONCILIATION.md
 
-- **Quelle:** [`docs/audits/completed/EXTERNAL_CHALLENGE_RECONCILIATION.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/audits/completed/EXTERNAL_CHALLENGE_RECONCILIATION.md)
+- **Quelle:** [`docs/audits/completed/EXTERNAL_CHALLENGE_RECONCILIATION.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/audits/completed/EXTERNAL_CHALLENGE_RECONCILIATION.md)
 - **Klasse:** Historie
 - **Pflegemodus:** manuell gepflegt
 - **Rolle:** primäre Quelle dieser Wiki-Projektion; die Wiki-Seite ist nicht autoritativ
 
 **Inhaltsweg:**
 
-- [Safe finding and remaining work](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/audits/completed/EXTERNAL_CHALLENGE_RECONCILIATION.md#safe-finding-and-remaining-work)
+- [Safe finding and remaining work](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/audits/completed/EXTERNAL_CHALLENGE_RECONCILIATION.md#safe-finding-and-remaining-work)
 
 ### Public-safe audit summary: ISSUE_COMMENT_RECONCILIATION.md
 
-- **Quelle:** [`docs/audits/completed/ISSUE_COMMENT_RECONCILIATION.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/audits/completed/ISSUE_COMMENT_RECONCILIATION.md)
+- **Quelle:** [`docs/audits/completed/ISSUE_COMMENT_RECONCILIATION.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/audits/completed/ISSUE_COMMENT_RECONCILIATION.md)
 - **Klasse:** Historie
 - **Pflegemodus:** manuell gepflegt
 - **Rolle:** primäre Quelle dieser Wiki-Projektion; die Wiki-Seite ist nicht autoritativ
 
 **Inhaltsweg:**
 
-- [Safe finding and remaining work](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/audits/completed/ISSUE_COMMENT_RECONCILIATION.md#safe-finding-and-remaining-work)
+- [Safe finding and remaining work](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/audits/completed/ISSUE_COMMENT_RECONCILIATION.md#safe-finding-and-remaining-work)
 
 ### Public-safe audit summary: P4_CHALLENGE_RECONCILIATION.md
 
-- **Quelle:** [`docs/audits/completed/P4_CHALLENGE_RECONCILIATION.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/audits/completed/P4_CHALLENGE_RECONCILIATION.md)
+- **Quelle:** [`docs/audits/completed/P4_CHALLENGE_RECONCILIATION.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/audits/completed/P4_CHALLENGE_RECONCILIATION.md)
 - **Klasse:** Historie
 - **Pflegemodus:** manuell gepflegt
 - **Rolle:** primäre Quelle dieser Wiki-Projektion; die Wiki-Seite ist nicht autoritativ
 
 **Inhaltsweg:**
 
-- [Safe finding and remaining work](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/audits/completed/P4_CHALLENGE_RECONCILIATION.md#safe-finding-and-remaining-work)
+- [Safe finding and remaining work](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/audits/completed/P4_CHALLENGE_RECONCILIATION.md#safe-finding-and-remaining-work)
 
 ### Public-safe audit summary: SAMUEL_AUDIT_ERRATA_2026-09-27.json
 
-- **Quelle:** [`docs/audits/completed/SAMUEL_AUDIT_ERRATA_2026-09-27.json.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/audits/completed/SAMUEL_AUDIT_ERRATA_2026-09-27.json.md)
+- **Quelle:** [`docs/audits/completed/SAMUEL_AUDIT_ERRATA_2026-09-27.json.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/audits/completed/SAMUEL_AUDIT_ERRATA_2026-09-27.json.md)
 - **Klasse:** Historie
 - **Pflegemodus:** manuell gepflegt
 - **Rolle:** primäre Quelle dieser Wiki-Projektion; die Wiki-Seite ist nicht autoritativ
 
 **Inhaltsweg:**
 
-- [Safe finding and remaining work](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/audits/completed/SAMUEL_AUDIT_ERRATA_2026-09-27.json.md#safe-finding-and-remaining-work)
+- [Safe finding and remaining work](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/audits/completed/SAMUEL_AUDIT_ERRATA_2026-09-27.json.md#safe-finding-and-remaining-work)
 
 ### Public-safe audit summary: SAMUEL_AUDIT_INTEGRITY_RECONCILIATION_2026-09-27.md
 
-- **Quelle:** [`docs/audits/completed/SAMUEL_AUDIT_INTEGRITY_RECONCILIATION_2026-09-27.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/audits/completed/SAMUEL_AUDIT_INTEGRITY_RECONCILIATION_2026-09-27.md)
+- **Quelle:** [`docs/audits/completed/SAMUEL_AUDIT_INTEGRITY_RECONCILIATION_2026-09-27.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/audits/completed/SAMUEL_AUDIT_INTEGRITY_RECONCILIATION_2026-09-27.md)
 - **Klasse:** Historie
 - **Pflegemodus:** manuell gepflegt
 - **Rolle:** primäre Quelle dieser Wiki-Projektion; die Wiki-Seite ist nicht autoritativ
 
 **Inhaltsweg:**
 
-- [Safe finding and remaining work](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/audits/completed/SAMUEL_AUDIT_INTEGRITY_RECONCILIATION_2026-09-27.md#safe-finding-and-remaining-work)
+- [Safe finding and remaining work](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/audits/completed/SAMUEL_AUDIT_INTEGRITY_RECONCILIATION_2026-09-27.md#safe-finding-and-remaining-work)
 
 ### Public-safe audit summary: SAMUEL_AUDIT_SOURCE_INDEX_2026-09-26.json
 
-- **Quelle:** [`docs/audits/completed/SAMUEL_AUDIT_SOURCE_INDEX_2026-09-26.json.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/audits/completed/SAMUEL_AUDIT_SOURCE_INDEX_2026-09-26.json.md)
+- **Quelle:** [`docs/audits/completed/SAMUEL_AUDIT_SOURCE_INDEX_2026-09-26.json.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/audits/completed/SAMUEL_AUDIT_SOURCE_INDEX_2026-09-26.json.md)
 - **Klasse:** Historie
 - **Pflegemodus:** manuell gepflegt
 - **Rolle:** primäre Quelle dieser Wiki-Projektion; die Wiki-Seite ist nicht autoritativ
 
 **Inhaltsweg:**
 
-- [Safe finding and remaining work](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/audits/completed/SAMUEL_AUDIT_SOURCE_INDEX_2026-09-26.json.md#safe-finding-and-remaining-work)
+- [Safe finding and remaining work](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/audits/completed/SAMUEL_AUDIT_SOURCE_INDEX_2026-09-26.json.md#safe-finding-and-remaining-work)
 
 ### Public-safe audit summary: SAMUEL_TARGETED_FALSIFICATION_CHALLENGE_2026-09-28.md
 
-- **Quelle:** [`docs/audits/completed/SAMUEL_TARGETED_FALSIFICATION_CHALLENGE_2026-09-28.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/audits/completed/SAMUEL_TARGETED_FALSIFICATION_CHALLENGE_2026-09-28.md)
+- **Quelle:** [`docs/audits/completed/SAMUEL_TARGETED_FALSIFICATION_CHALLENGE_2026-09-28.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/audits/completed/SAMUEL_TARGETED_FALSIFICATION_CHALLENGE_2026-09-28.md)
 - **Klasse:** Historie
 - **Pflegemodus:** manuell gepflegt
 - **Rolle:** primäre Quelle dieser Wiki-Projektion; die Wiki-Seite ist nicht autoritativ
 
 **Inhaltsweg:**
 
-- [Safe finding and remaining work](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/audits/completed/SAMUEL_TARGETED_FALSIFICATION_CHALLENGE_2026-09-28.md#safe-finding-and-remaining-work)
+- [Safe finding and remaining work](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/audits/completed/SAMUEL_TARGETED_FALSIFICATION_CHALLENGE_2026-09-28.md#safe-finding-and-remaining-work)
 
 ### Public-safe audit summary: SAMUEL_TARGETED_FALSIFICATION_RESULTS_2026-09-28.json
 
-- **Quelle:** [`docs/audits/completed/SAMUEL_TARGETED_FALSIFICATION_RESULTS_2026-09-28.json.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/audits/completed/SAMUEL_TARGETED_FALSIFICATION_RESULTS_2026-09-28.json.md)
+- **Quelle:** [`docs/audits/completed/SAMUEL_TARGETED_FALSIFICATION_RESULTS_2026-09-28.json.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/audits/completed/SAMUEL_TARGETED_FALSIFICATION_RESULTS_2026-09-28.json.md)
 - **Klasse:** Historie
 - **Pflegemodus:** manuell gepflegt
 - **Rolle:** primäre Quelle dieser Wiki-Projektion; die Wiki-Seite ist nicht autoritativ
 
 **Inhaltsweg:**
 
-- [Safe finding and remaining work](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/audits/completed/SAMUEL_TARGETED_FALSIFICATION_RESULTS_2026-09-28.json.md#safe-finding-and-remaining-work)
+- [Safe finding and remaining work](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/audits/completed/SAMUEL_TARGETED_FALSIFICATION_RESULTS_2026-09-28.json.md#safe-finding-and-remaining-work)
 
 ### Public-safe audit summary: BACKLOG_AUDIT_INDEX.md
 
-- **Quelle:** [`docs/audits/historical/BACKLOG_AUDIT_INDEX.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/audits/historical/BACKLOG_AUDIT_INDEX.md)
+- **Quelle:** [`docs/audits/historical/BACKLOG_AUDIT_INDEX.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/audits/historical/BACKLOG_AUDIT_INDEX.md)
 - **Klasse:** Historie
 - **Pflegemodus:** manuell gepflegt
 - **Rolle:** primäre Quelle dieser Wiki-Projektion; die Wiki-Seite ist nicht autoritativ
 
 **Inhaltsweg:**
 
-- [Safe finding and remaining work](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/audits/historical/BACKLOG_AUDIT_INDEX.md#safe-finding-and-remaining-work)
+- [Safe finding and remaining work](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/audits/historical/BACKLOG_AUDIT_INDEX.md#safe-finding-and-remaining-work)
 
 ### Public-safe audit summary: BACKLOG_CHALLENGE_BUNDLE.md
 
-- **Quelle:** [`docs/audits/historical/BACKLOG_CHALLENGE_BUNDLE.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/audits/historical/BACKLOG_CHALLENGE_BUNDLE.md)
+- **Quelle:** [`docs/audits/historical/BACKLOG_CHALLENGE_BUNDLE.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/audits/historical/BACKLOG_CHALLENGE_BUNDLE.md)
 - **Klasse:** Historie
 - **Pflegemodus:** manuell gepflegt
 - **Rolle:** primäre Quelle dieser Wiki-Projektion; die Wiki-Seite ist nicht autoritativ
 
 **Inhaltsweg:**
 
-- [Safe finding and remaining work](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/audits/historical/BACKLOG_CHALLENGE_BUNDLE.md#safe-finding-and-remaining-work)
+- [Safe finding and remaining work](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/audits/historical/BACKLOG_CHALLENGE_BUNDLE.md#safe-finding-and-remaining-work)
 
 ### Public-safe audit summary: P1_CHALLENGE_PACKAGE.md
 
-- **Quelle:** [`docs/audits/historical/P1_CHALLENGE_PACKAGE.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/audits/historical/P1_CHALLENGE_PACKAGE.md)
+- **Quelle:** [`docs/audits/historical/P1_CHALLENGE_PACKAGE.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/audits/historical/P1_CHALLENGE_PACKAGE.md)
 - **Klasse:** Historie
 - **Pflegemodus:** manuell gepflegt
 - **Rolle:** primäre Quelle dieser Wiki-Projektion; die Wiki-Seite ist nicht autoritativ
 
 **Inhaltsweg:**
 
-- [Safe finding and remaining work](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/audits/historical/P1_CHALLENGE_PACKAGE.md#safe-finding-and-remaining-work)
+- [Safe finding and remaining work](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/audits/historical/P1_CHALLENGE_PACKAGE.md#safe-finding-and-remaining-work)
 
 ### Public-safe audit summary: P2_AUDIT_PACKAGE.md
 
-- **Quelle:** [`docs/audits/historical/P2_AUDIT_PACKAGE.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/audits/historical/P2_AUDIT_PACKAGE.md)
+- **Quelle:** [`docs/audits/historical/P2_AUDIT_PACKAGE.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/audits/historical/P2_AUDIT_PACKAGE.md)
 - **Klasse:** Historie
 - **Pflegemodus:** manuell gepflegt
 - **Rolle:** primäre Quelle dieser Wiki-Projektion; die Wiki-Seite ist nicht autoritativ
 
 **Inhaltsweg:**
 
-- [Safe finding and remaining work](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/audits/historical/P2_AUDIT_PACKAGE.md#safe-finding-and-remaining-work)
+- [Safe finding and remaining work](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/audits/historical/P2_AUDIT_PACKAGE.md#safe-finding-and-remaining-work)
 
 ### Public-safe audit summary: P2_CHALLENGE_PACKAGE.md
 
-- **Quelle:** [`docs/audits/historical/P2_CHALLENGE_PACKAGE.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/audits/historical/P2_CHALLENGE_PACKAGE.md)
+- **Quelle:** [`docs/audits/historical/P2_CHALLENGE_PACKAGE.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/audits/historical/P2_CHALLENGE_PACKAGE.md)
 - **Klasse:** Historie
 - **Pflegemodus:** manuell gepflegt
 - **Rolle:** primäre Quelle dieser Wiki-Projektion; die Wiki-Seite ist nicht autoritativ
 
 **Inhaltsweg:**
 
-- [Safe finding and remaining work](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/audits/historical/P2_CHALLENGE_PACKAGE.md#safe-finding-and-remaining-work)
+- [Safe finding and remaining work](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/audits/historical/P2_CHALLENGE_PACKAGE.md#safe-finding-and-remaining-work)
 
 ### Public-safe audit summary: P3_CHALLENGE_PACKAGE.md
 
-- **Quelle:** [`docs/audits/historical/P3_CHALLENGE_PACKAGE.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/audits/historical/P3_CHALLENGE_PACKAGE.md)
+- **Quelle:** [`docs/audits/historical/P3_CHALLENGE_PACKAGE.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/audits/historical/P3_CHALLENGE_PACKAGE.md)
 - **Klasse:** Historie
 - **Pflegemodus:** manuell gepflegt
 - **Rolle:** primäre Quelle dieser Wiki-Projektion; die Wiki-Seite ist nicht autoritativ
 
 **Inhaltsweg:**
 
-- [Safe finding and remaining work](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/audits/historical/P3_CHALLENGE_PACKAGE.md#safe-finding-and-remaining-work)
+- [Safe finding and remaining work](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/audits/historical/P3_CHALLENGE_PACKAGE.md#safe-finding-and-remaining-work)
 
 ### Public-safe audit summary: P4_CHALLENGE_PACKAGE.md
 
-- **Quelle:** [`docs/audits/historical/P4_CHALLENGE_PACKAGE.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/audits/historical/P4_CHALLENGE_PACKAGE.md)
+- **Quelle:** [`docs/audits/historical/P4_CHALLENGE_PACKAGE.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/audits/historical/P4_CHALLENGE_PACKAGE.md)
 - **Klasse:** Historie
 - **Pflegemodus:** manuell gepflegt
 - **Rolle:** primäre Quelle dieser Wiki-Projektion; die Wiki-Seite ist nicht autoritativ
 
 **Inhaltsweg:**
 
-- [Safe finding and remaining work](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/audits/historical/P4_CHALLENGE_PACKAGE.md#safe-finding-and-remaining-work)
+- [Safe finding and remaining work](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/audits/historical/P4_CHALLENGE_PACKAGE.md#safe-finding-and-remaining-work)
 
 ### Public-safe audit summary: P5_CHALLENGE_PACKAGE.md
 
-- **Quelle:** [`docs/audits/historical/P5_CHALLENGE_PACKAGE.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/audits/historical/P5_CHALLENGE_PACKAGE.md)
+- **Quelle:** [`docs/audits/historical/P5_CHALLENGE_PACKAGE.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/audits/historical/P5_CHALLENGE_PACKAGE.md)
 - **Klasse:** Historie
 - **Pflegemodus:** manuell gepflegt
 - **Rolle:** primäre Quelle dieser Wiki-Projektion; die Wiki-Seite ist nicht autoritativ
 
 **Inhaltsweg:**
 
-- [Safe finding and remaining work](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/audits/historical/P5_CHALLENGE_PACKAGE.md#safe-finding-and-remaining-work)
+- [Safe finding and remaining work](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/audits/historical/P5_CHALLENGE_PACKAGE.md#safe-finding-and-remaining-work)
 
 ### Public-safe audit summary: P6_CHALLENGE_PACKAGE.md
 
-- **Quelle:** [`docs/audits/historical/P6_CHALLENGE_PACKAGE.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/audits/historical/P6_CHALLENGE_PACKAGE.md)
+- **Quelle:** [`docs/audits/historical/P6_CHALLENGE_PACKAGE.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/audits/historical/P6_CHALLENGE_PACKAGE.md)
 - **Klasse:** Historie
 - **Pflegemodus:** manuell gepflegt
 - **Rolle:** primäre Quelle dieser Wiki-Projektion; die Wiki-Seite ist nicht autoritativ
 
 **Inhaltsweg:**
 
-- [Safe finding and remaining work](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/audits/historical/P6_CHALLENGE_PACKAGE.md#safe-finding-and-remaining-work)
+- [Safe finding and remaining work](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/audits/historical/P6_CHALLENGE_PACKAGE.md#safe-finding-and-remaining-work)
 
 ### Public-safe audit summary: P7_CHALLENGE_PACKAGE.md
 
-- **Quelle:** [`docs/audits/historical/P7_CHALLENGE_PACKAGE.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/audits/historical/P7_CHALLENGE_PACKAGE.md)
+- **Quelle:** [`docs/audits/historical/P7_CHALLENGE_PACKAGE.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/audits/historical/P7_CHALLENGE_PACKAGE.md)
 - **Klasse:** Historie
 - **Pflegemodus:** manuell gepflegt
 - **Rolle:** primäre Quelle dieser Wiki-Projektion; die Wiki-Seite ist nicht autoritativ
 
 **Inhaltsweg:**
 
-- [Safe finding and remaining work](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/audits/historical/P7_CHALLENGE_PACKAGE.md#safe-finding-and-remaining-work)
+- [Safe finding and remaining work](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/audits/historical/P7_CHALLENGE_PACKAGE.md#safe-finding-and-remaining-work)
 
 ### Public-safe audit summary: P8_CHALLENGE_PACKAGE.md
 
-- **Quelle:** [`docs/audits/historical/P8_CHALLENGE_PACKAGE.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/audits/historical/P8_CHALLENGE_PACKAGE.md)
+- **Quelle:** [`docs/audits/historical/P8_CHALLENGE_PACKAGE.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/audits/historical/P8_CHALLENGE_PACKAGE.md)
 - **Klasse:** Historie
 - **Pflegemodus:** manuell gepflegt
 - **Rolle:** primäre Quelle dieser Wiki-Projektion; die Wiki-Seite ist nicht autoritativ
 
 **Inhaltsweg:**
 
-- [Safe finding and remaining work](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/audits/historical/P8_CHALLENGE_PACKAGE.md#safe-finding-and-remaining-work)
+- [Safe finding and remaining work](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/audits/historical/P8_CHALLENGE_PACKAGE.md#safe-finding-and-remaining-work)
 
 ### Public-safe audit summary: RELEASE_LINEAGE_DRIFT_AUDIT.md
 
-- **Quelle:** [`docs/audits/historical/RELEASE_LINEAGE_DRIFT_AUDIT.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/audits/historical/RELEASE_LINEAGE_DRIFT_AUDIT.md)
+- **Quelle:** [`docs/audits/historical/RELEASE_LINEAGE_DRIFT_AUDIT.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/audits/historical/RELEASE_LINEAGE_DRIFT_AUDIT.md)
 - **Klasse:** Historie
 - **Pflegemodus:** manuell gepflegt
 - **Rolle:** primäre Quelle dieser Wiki-Projektion; die Wiki-Seite ist nicht autoritativ
 
 **Inhaltsweg:**
 
-- [Safe finding and remaining work](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/audits/historical/RELEASE_LINEAGE_DRIFT_AUDIT.md#safe-finding-and-remaining-work)
+- [Safe finding and remaining work](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/audits/historical/RELEASE_LINEAGE_DRIFT_AUDIT.md#safe-finding-and-remaining-work)
 
 ### Public-safe evidence manifest: checkpoint.json
 
-- **Quelle:** [`docs/audits/historical/checkpoint.json.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/audits/historical/checkpoint.json.md)
+- **Quelle:** [`docs/audits/historical/checkpoint.json.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/audits/historical/checkpoint.json.md)
 - **Klasse:** Historie
 - **Pflegemodus:** manuell gepflegt
 - **Rolle:** primäre Quelle dieser Wiki-Projektion; die Wiki-Seite ist nicht autoritativ
@@ -458,7 +459,7 @@ pauschal als formal verifiziert bezeichnet.
 
 ### Public-safe evidence manifest: verification-ledger.jsonl
 
-- **Quelle:** [`docs/audits/historical/verification-ledger.jsonl.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/audits/historical/verification-ledger.jsonl.md)
+- **Quelle:** [`docs/audits/historical/verification-ledger.jsonl.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/audits/historical/verification-ledger.jsonl.md)
 - **Klasse:** Historie
 - **Pflegemodus:** manuell gepflegt
 - **Rolle:** primäre Quelle dieser Wiki-Projektion; die Wiki-Seite ist nicht autoritativ
@@ -469,102 +470,102 @@ pauschal als formal verifiziert bezeichnet.
 
 ### Public-safe audit summary: D0_BOOTSTRAP_CONTRACT_AUDIT.md
 
-- **Quelle:** [`docs/audits/partial/D0_BOOTSTRAP_CONTRACT_AUDIT.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/audits/partial/D0_BOOTSTRAP_CONTRACT_AUDIT.md)
+- **Quelle:** [`docs/audits/partial/D0_BOOTSTRAP_CONTRACT_AUDIT.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/audits/partial/D0_BOOTSTRAP_CONTRACT_AUDIT.md)
 - **Klasse:** Historie
 - **Pflegemodus:** manuell gepflegt
 - **Rolle:** primäre Quelle dieser Wiki-Projektion; die Wiki-Seite ist nicht autoritativ
 
 **Inhaltsweg:**
 
-- [Safe finding and remaining work](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/audits/partial/D0_BOOTSTRAP_CONTRACT_AUDIT.md#safe-finding-and-remaining-work)
+- [Safe finding and remaining work](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/audits/partial/D0_BOOTSTRAP_CONTRACT_AUDIT.md#safe-finding-and-remaining-work)
 
 ### Public-safe audit summary: EXECUTION_CONFORMANCE_AUDIT.md
 
-- **Quelle:** [`docs/audits/partial/EXECUTION_CONFORMANCE_AUDIT.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/audits/partial/EXECUTION_CONFORMANCE_AUDIT.md)
+- **Quelle:** [`docs/audits/partial/EXECUTION_CONFORMANCE_AUDIT.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/audits/partial/EXECUTION_CONFORMANCE_AUDIT.md)
 - **Klasse:** Historie
 - **Pflegemodus:** manuell gepflegt
 - **Rolle:** primäre Quelle dieser Wiki-Projektion; die Wiki-Seite ist nicht autoritativ
 
 **Inhaltsweg:**
 
-- [Safe finding and remaining work](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/audits/partial/EXECUTION_CONFORMANCE_AUDIT.md#safe-finding-and-remaining-work)
+- [Safe finding and remaining work](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/audits/partial/EXECUTION_CONFORMANCE_AUDIT.md#safe-finding-and-remaining-work)
 
 ### Public-safe audit summary: OPERATIONAL_CONTRACTS.md
 
-- **Quelle:** [`docs/audits/partial/OPERATIONAL_CONTRACTS.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/audits/partial/OPERATIONAL_CONTRACTS.md)
+- **Quelle:** [`docs/audits/partial/OPERATIONAL_CONTRACTS.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/audits/partial/OPERATIONAL_CONTRACTS.md)
 - **Klasse:** Historie
 - **Pflegemodus:** manuell gepflegt
 - **Rolle:** primäre Quelle dieser Wiki-Projektion; die Wiki-Seite ist nicht autoritativ
 
 **Inhaltsweg:**
 
-- [Safe finding and remaining work](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/audits/partial/OPERATIONAL_CONTRACTS.md#safe-finding-and-remaining-work)
+- [Safe finding and remaining work](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/audits/partial/OPERATIONAL_CONTRACTS.md#safe-finding-and-remaining-work)
 
 ### Public-safe audit summary: POST_AUDIT_CONSOLIDATION.md
 
-- **Quelle:** [`docs/audits/partial/POST_AUDIT_CONSOLIDATION.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/audits/partial/POST_AUDIT_CONSOLIDATION.md)
+- **Quelle:** [`docs/audits/partial/POST_AUDIT_CONSOLIDATION.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/audits/partial/POST_AUDIT_CONSOLIDATION.md)
 - **Klasse:** Historie
 - **Pflegemodus:** manuell gepflegt
 - **Rolle:** primäre Quelle dieser Wiki-Projektion; die Wiki-Seite ist nicht autoritativ
 
 **Inhaltsweg:**
 
-- [Safe finding and remaining work](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/audits/partial/POST_AUDIT_CONSOLIDATION.md#safe-finding-and-remaining-work)
+- [Safe finding and remaining work](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/audits/partial/POST_AUDIT_CONSOLIDATION.md#safe-finding-and-remaining-work)
 
 ### Public-safe audit summary: REMEDIATION_MATRIX.md
 
-- **Quelle:** [`docs/audits/partial/REMEDIATION_MATRIX.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/audits/partial/REMEDIATION_MATRIX.md)
+- **Quelle:** [`docs/audits/partial/REMEDIATION_MATRIX.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/audits/partial/REMEDIATION_MATRIX.md)
 - **Klasse:** Historie
 - **Pflegemodus:** manuell gepflegt
 - **Rolle:** primäre Quelle dieser Wiki-Projektion; die Wiki-Seite ist nicht autoritativ
 
 **Inhaltsweg:**
 
-- [Safe finding and remaining work](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/audits/partial/REMEDIATION_MATRIX.md#safe-finding-and-remaining-work)
+- [Safe finding and remaining work](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/audits/partial/REMEDIATION_MATRIX.md#safe-finding-and-remaining-work)
 
 ### Public-safe audit summary: SAMUEL_FULL_AUTHORITY_HISTORY_DRIFT_AUDIT_2026-09-26.md
 
-- **Quelle:** [`docs/audits/partial/SAMUEL_FULL_AUTHORITY_HISTORY_DRIFT_AUDIT_2026-09-26.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/audits/partial/SAMUEL_FULL_AUTHORITY_HISTORY_DRIFT_AUDIT_2026-09-26.md)
+- **Quelle:** [`docs/audits/partial/SAMUEL_FULL_AUTHORITY_HISTORY_DRIFT_AUDIT_2026-09-26.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/audits/partial/SAMUEL_FULL_AUTHORITY_HISTORY_DRIFT_AUDIT_2026-09-26.md)
 - **Klasse:** Historie
 - **Pflegemodus:** manuell gepflegt
 - **Rolle:** primäre Quelle dieser Wiki-Projektion; die Wiki-Seite ist nicht autoritativ
 
 **Inhaltsweg:**
 
-- [Safe finding and remaining work](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/audits/partial/SAMUEL_FULL_AUTHORITY_HISTORY_DRIFT_AUDIT_2026-09-26.md#safe-finding-and-remaining-work)
+- [Safe finding and remaining work](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/audits/partial/SAMUEL_FULL_AUTHORITY_HISTORY_DRIFT_AUDIT_2026-09-26.md#safe-finding-and-remaining-work)
 
 ### Public-safe audit summary: SAMUEL_GOLDEN_PREPARATION_ISSUE_LEDGER.json
 
-- **Quelle:** [`docs/audits/partial/SAMUEL_GOLDEN_PREPARATION_ISSUE_LEDGER.json.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/audits/partial/SAMUEL_GOLDEN_PREPARATION_ISSUE_LEDGER.json.md)
+- **Quelle:** [`docs/audits/partial/SAMUEL_GOLDEN_PREPARATION_ISSUE_LEDGER.json.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/audits/partial/SAMUEL_GOLDEN_PREPARATION_ISSUE_LEDGER.json.md)
 - **Klasse:** Historie
 - **Pflegemodus:** manuell gepflegt
 - **Rolle:** primäre Quelle dieser Wiki-Projektion; die Wiki-Seite ist nicht autoritativ
 
 **Inhaltsweg:**
 
-- [Safe finding and remaining work](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/audits/partial/SAMUEL_GOLDEN_PREPARATION_ISSUE_LEDGER.json.md#safe-finding-and-remaining-work)
+- [Safe finding and remaining work](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/audits/partial/SAMUEL_GOLDEN_PREPARATION_ISSUE_LEDGER.json.md#safe-finding-and-remaining-work)
 
 ### Public-safe audit summary: SAMUEL_GOLDEN_PREPARATION_RECONCILIATION.md
 
-- **Quelle:** [`docs/audits/partial/SAMUEL_GOLDEN_PREPARATION_RECONCILIATION.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/audits/partial/SAMUEL_GOLDEN_PREPARATION_RECONCILIATION.md)
+- **Quelle:** [`docs/audits/partial/SAMUEL_GOLDEN_PREPARATION_RECONCILIATION.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/audits/partial/SAMUEL_GOLDEN_PREPARATION_RECONCILIATION.md)
 - **Klasse:** Historie
 - **Pflegemodus:** manuell gepflegt
 - **Rolle:** primäre Quelle dieser Wiki-Projektion; die Wiki-Seite ist nicht autoritativ
 
 **Inhaltsweg:**
 
-- [Safe finding and remaining work](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/audits/partial/SAMUEL_GOLDEN_PREPARATION_RECONCILIATION.md#safe-finding-and-remaining-work)
+- [Safe finding and remaining work](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/audits/partial/SAMUEL_GOLDEN_PREPARATION_RECONCILIATION.md#safe-finding-and-remaining-work)
 
 ### Public-safe audit summary: SAMUEL_WORKING_DECISIONS_v8.md
 
-- **Quelle:** [`docs/audits/partial/SAMUEL_WORKING_DECISIONS_v8.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/audits/partial/SAMUEL_WORKING_DECISIONS_v8.md)
+- **Quelle:** [`docs/audits/partial/SAMUEL_WORKING_DECISIONS_v8.md`](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/audits/partial/SAMUEL_WORKING_DECISIONS_v8.md)
 - **Klasse:** Historie
 - **Pflegemodus:** manuell gepflegt
 - **Rolle:** primäre Quelle dieser Wiki-Projektion; die Wiki-Seite ist nicht autoritativ
 
 **Inhaltsweg:**
 
-- [Safe finding and remaining work](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/51a92c498f358c6f3d3935bc470d3adbbcd93743/docs/audits/partial/SAMUEL_WORKING_DECISIONS_v8.md#safe-finding-and-remaining-work)
+- [Safe finding and remaining work](https://github.com/Alexander-Benesch/S.A.M.U.E.L./blob/926f80172e1bc06dc565d666621d14caf2e2269a/docs/audits/partial/SAMUEL_WORKING_DECISIONS_v8.md#safe-finding-and-remaining-work)
 
 ## Aussagegrenze
 
